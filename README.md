@@ -90,10 +90,12 @@ None of these are required. Install them from Foundry's setup screen under **Add
 
 ## Credits and content
 
-The Last Caravan is © Ted S. Bushman / Greywild Games. Imprint and vehicle sheets designed by Carson Wright. Blades in the Dark™ is a trademark of One Seven Design; the Forged in the Dark rules are used under the Creative Commons Attribution 3.0 Unported license. This system is a fan work and is not affiliated with Greywild Games or One Seven Design.
+The Last Caravan is © Ted S. Bushman/Greywild Games. Imprint and vehicle sheets designed by Carson Wright. Blades in the Dark™ is a trademark of One Seven Design; the Forged in the Dark rules are used under the Creative Commons Attribution 3.0 Unported license. This system is a fan work and is not affiliated with Greywild Games or One Seven Design.
 
 The compendium packs reproduce game text from the rulebook and character sheets (special abilities, item and vehicle tables, faction benefits, NPC statistics). The rulebook and other books as appropriate are required to use this system.
 
 The imprint portraits and tokens in `ui/imprints/` are cropped from the imprint illustrations in the rulebook, *Lost Highway* and *Westward Bound*, the NPC portraits and tokens in `ui/npcs/` from illustrations in the same three books, the faction emblems in `ui/factions/` from *Lost Highway*'s Movers and Shakers Trail, the gear icon `ui/gear/backpack.webp` comes from the imprint sheets, the background `ui/background.webp` is The Last Caravan artwork, the "Game Paused" icon `ui/pause.webp` is the car sketch from page 9 of the rulebook, and the default map `ui/scene-background.webp` is the wrinkled-paper texture from page 31 of the rulebook; all carry the same restriction.
 
 Icons: the default image for travelers, NPCs and imprints without art, `ui/actors/character.svg`, is [Character](https://game-icons.net/1x1/delapouite/character.html) by Delapouite from [game-icons.net](https://game-icons.net), licensed [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); `ui/actors/character-token.svg` is a recoloured version used for their tokens. The remaining icons are original or carried over from the Tribes in the Dark system.
+
+This system was created with the assistance of Claude combined with manual coding and editing. No art or text presented in the running system was generated with AI.
