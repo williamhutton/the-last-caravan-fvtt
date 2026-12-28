@@ -1,0 +1,174 @@
+{
+  "_id": "8KT64s82p3eUW0jq",
+  "_key": "!tables!8KT64s82p3eUW0jq",
+  "name": "Human Weapons: Improvised Weapons",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>Roll or choose a reward item. Drag the result onto a sheet to take it.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "bWUjHDups0GAYrps",
+  "sort": 1600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "LCWxwhB9faKGQ59S",
+      "_key": "!tables.results!8KT64s82p3eUW0jq.LCWxwhB9faKGQ59S",
+      "type": "document",
+      "name": "Anchor on a rope",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.2m5gZJQuavRcjzee",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "DOizSQq3EwsjP5N0",
+      "_key": "!tables.results!8KT64s82p3eUW0jq.DOizSQq3EwsjP5N0",
+      "type": "document",
+      "name": "Broken liquor bottle",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.zyxhKuZSBufoWZ3k",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "IfGHgnFaTRzo6MtJ",
+      "_key": "!tables.results!8KT64s82p3eUW0jq.IfGHgnFaTRzo6MtJ",
+      "type": "document",
+      "name": "Choking gas pipe",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.M37HLQSNbiENoIT9",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "iJ5BGgW7GLBNriVW",
+      "_key": "!tables.results!8KT64s82p3eUW0jq.iJ5BGgW7GLBNriVW",
+      "type": "document",
+      "name": "Dart set",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.mW0PvnKDSu2uuNrL",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "gdMNYW13pQDS8p9p",
+      "_key": "!tables.results!8KT64s82p3eUW0jq.gdMNYW13pQDS8p9p",
+      "type": "document",
+      "name": "Mailbox hammer",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.znivL2fG6zyXMrqE",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "hL6To0Hi7LoUMUnc",
+      "_key": "!tables.results!8KT64s82p3eUW0jq.hL6To0Hi7LoUMUnc",
+      "type": "document",
+      "name": "Modified boombox",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.MwsPXwG8uhPknawt",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

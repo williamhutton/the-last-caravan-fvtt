@@ -1,0 +1,38 @@
+{
+  "_id": "ADRivWhFmv9bvv6D",
+  "_key": "!items!ADRivWhFmv9bvv6D",
+  "name": "Impressive Display",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Gizmo",
+    "requires": "westwardBound",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "per": "",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>Use talk buttons, fireworks, or another clever signal to communicate a difficult idea or convince a dismissive being that you're worth treating as intelligent.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

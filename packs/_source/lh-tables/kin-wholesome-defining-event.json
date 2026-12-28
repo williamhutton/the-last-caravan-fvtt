@@ -1,0 +1,168 @@
+{
+  "_id": "CYxC4Ioi8M2P8PZB",
+  "_key": "!tables!CYxC4Ioi8M2P8PZB",
+  "name": "Kin (Wholesome): Defining Event",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>Roll a defining event and take the linked philosophy, or mix and match.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "H9MH92ZrpZztozhB",
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "syemxyvzmKrPOfUM",
+      "_key": "!tables.results!CYxC4Ioi8M2P8PZB.syemxyvzmKrPOfUM",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Our legendary bad luck peaked when the house burned down.",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "B2mVQIpjRLLmQU6F",
+      "_key": "!tables.results!CYxC4Ioi8M2P8PZB.B2mVQIpjRLLmQU6F",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A UFO encounter divided us into believers and skeptics.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "6myHIAx9OWEs88l7",
+      "_key": "!tables.results!CYxC4Ioi8M2P8PZB.6myHIAx9OWEs88l7",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A political or economic legacy made us who we are.",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "qdGCnlHvFpppGXmf",
+      "_key": "!tables.results!CYxC4Ioi8M2P8PZB.qdGCnlHvFpppGXmf",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "The move to America rearranged our values and culture.",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "FDcsuo0y4PlGmpz3",
+      "_key": "!tables.results!CYxC4Ioi8M2P8PZB.FDcsuo0y4PlGmpz3",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Religious or political orthodoxy caused family or personal conflict.",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "DvnLd430VkRAD6Tp",
+      "_key": "!tables.results!CYxC4Ioi8M2P8PZB.DvnLd430VkRAD6Tp",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "An unexpected kid became our whole family's problem.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

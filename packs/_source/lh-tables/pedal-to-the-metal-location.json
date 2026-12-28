@@ -1,0 +1,168 @@
+{
+  "_id": "hg7CIabiPbj4biSf",
+  "_key": "!tables!hg7CIabiPbj4biSf",
+  "name": "Pedal to the Metal: Location",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "k2M7K85scOfKwKjA",
+  "sort": 2100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "aZn8hStuNUfpWuMB",
+      "_key": "!tables.results!hg7CIabiPbj4biSf.aZn8hStuNUfpWuMB",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "14-lane highway",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "54TKZCoaEXRbfMID",
+      "_key": "!tables.results!hg7CIabiPbj4biSf.54TKZCoaEXRbfMID",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Mountain switchbacks",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "BIo9tNg299rNpkvF",
+      "_key": "!tables.results!hg7CIabiPbj4biSf.BIo9tNg299rNpkvF",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Winding backroads",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "2An9as6bojpCDiDO",
+      "_key": "!tables.results!hg7CIabiPbj4biSf.2An9as6bojpCDiDO",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Massive cable-stayed bridge",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "BciUMnDxOUQYukoi",
+      "_key": "!tables.results!hg7CIabiPbj4biSf.BciUMnDxOUQYukoi",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Endless desert or prairie road",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "V4dDMPM0EoAYwJMK",
+      "_key": "!tables.results!hg7CIabiPbj4biSf.V4dDMPM0EoAYwJMK",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Sprawling shopping mall lots",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

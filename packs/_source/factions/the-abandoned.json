@@ -1,0 +1,48 @@
+{
+  "_id": "a76TVVgSEBKeZXCA",
+  "_key": "!actors!a76TVVgSEBKeZXCA",
+  "name": "The Abandoned",
+  "type": "faction",
+  "img": "systems/tlc/ui/factions/the-abandoned.webp",
+  "system": {
+    "tier": 2,
+    "side": "alien",
+    "major": true,
+    "rapport": 0,
+    "tokens": {
+      "value": 0,
+      "max": 2
+    },
+    "summary": "Ek-ik-mak warriors left behind by their commanders, building their own future.",
+    "goals": "Scavenge warsites and small communities for food\nFind homes for the Ek-ik-mak in remote places\nClaim self-determination and sovereignty\nServe their own interests in the war to come",
+    "persons": "Ko-titek, who disavowed Aern\nRotarak, a symbol of Ek-ik-mak solidarity",
+    "assets": "The Reef-Borne Archive\nWorldbreaker Legion",
+    "benefits": "<p><b>Born Raconteurs.</b> Once per Region, an Abandoned traveling with the caravan recounts an epic tale: distribute 3 heroism among the travelers.</p><p><b>Imposing Presence.</b> When an Abandoned NPC is present, allies gain +1d to Be the Boss rolls and deal +1 harm.</p>",
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "The Abandoned",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/tlc/ui/factions/the-abandoned.webp"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

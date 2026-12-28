@@ -1,0 +1,38 @@
+{
+  "_id": "H0gFfmRB1HAavphj",
+  "_key": "!items!H0gFfmRB1HAavphj",
+  "name": "That Reminds Me",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Verdant",
+    "requires": "lostHighway",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "per": "",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>When you add a tick to a clock while working alongside a human, connect a scientific or social concept with its Aernian equivalent to add <b>1 additional tick</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

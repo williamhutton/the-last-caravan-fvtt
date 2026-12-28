@@ -1,0 +1,38 @@
+{
+  "_id": "8JWX4DrHkXptj35q",
+  "_key": "!items!8JWX4DrHkXptj35q",
+  "name": "You Want a Piece of This?",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Lapdog",
+    "requires": "westwardBound",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "per": "",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>When facing a much larger enemy, if you spend heroism to gain +1d to Fight Under Pressure or to increase fear, add double the dice or fear.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

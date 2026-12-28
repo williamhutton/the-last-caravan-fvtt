@@ -1,0 +1,106 @@
+{
+  "_id": "T0zTid8HOjSPH00u",
+  "_key": "!items!T0zTid8HOjSPH00u",
+  "name": "Bounder",
+  "type": "imprint",
+  "img": "systems/tlc/ui/imprints/bounder.webp",
+  "system": {
+    "requires": "westwardBound",
+    "key": "bounder",
+    "tagline": "a high-octane buddy and imperceptible blur",
+    "color": "#6fb19a",
+    "token": "systems/tlc/ui/imprints/bounder-token.webp",
+    "gambitSet": "westward",
+    "gambits": {
+      "boss": 0,
+      "science": 0,
+      "drive": 0,
+      "fight": 1,
+      "harmonize": 0,
+      "lie": 1,
+      "rig": 0,
+      "search": 0,
+      "sneak": 0,
+      "aim": 0,
+      "talk": 0,
+      "distract": 0,
+      "teeth": 0,
+      "chase": 0,
+      "dig": 0,
+      "friends": 0,
+      "sniff": 0,
+      "bolt": 2,
+      "buttons": 0,
+      "understand": 0
+    },
+    "trackLabel": "fear",
+    "harmMax": 8,
+    "turningPoint": 4,
+    "hardTruth": false,
+    "inventorySlots": false,
+    "inventoryBase": 7,
+    "startingHeroism": 1,
+    "inadequacyLabel": "Misbehavior",
+    "triggers": [
+      "Do a big jump or a dead sprint",
+      "Act without thinking",
+      "Play with someone"
+    ],
+    "abilities": [
+      {
+        "id": "51QPF4zF9voL8riY",
+        "uuid": "Compendium.tlc.wb-abilities.Item.51QPF4zF9voL8riY",
+        "name": "Zoomies",
+        "type": "ability"
+      },
+      {
+        "id": "OorxHpnwEn8msqwX",
+        "uuid": "Compendium.tlc.wb-abilities.Item.OorxHpnwEn8msqwX",
+        "name": "Am I More Your Speed?",
+        "type": "ability"
+      },
+      {
+        "id": "gu2onQJ49racBj47",
+        "uuid": "Compendium.tlc.wb-abilities.Item.gu2onQJ49racBj47",
+        "name": "I've Got the Need",
+        "type": "ability"
+      },
+      {
+        "id": "IOwSktZVvrfbxHwO",
+        "uuid": "Compendium.tlc.wb-abilities.Item.IOwSktZVvrfbxHwO",
+        "name": "Now You See It… Now You Don't!",
+        "type": "ability"
+      },
+      {
+        "id": "PPxj14QxhUu7pXKA",
+        "uuid": "Compendium.tlc.wb-abilities.Item.PPxj14QxhUu7pXKA",
+        "name": "Spring Loaded",
+        "type": "ability"
+      },
+      {
+        "id": "kSvZFtnxV9tBGMpc",
+        "uuid": "Compendium.tlc.wb-abilities.Item.kSvZFtnxV9tBGMpc",
+        "name": "WEEEEEEEEEEEEE!",
+        "type": "ability"
+      }
+    ],
+    "transformsInto": "",
+    "starterItems": "",
+    "description": "<p>Walks aren't what you're built for. Left to your own devices, you won't just break the screen door — you'll break the sound barrier.</p><i>Westward Bound</i> imprint. Dogs take fear instead of harm. Start with these 4 gambit dots and add 5 more (only one gambit may reach 3), choose 2 special abilities, a Misbehavior and a Calling."
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

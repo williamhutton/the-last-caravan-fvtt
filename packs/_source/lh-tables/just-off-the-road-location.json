@@ -1,0 +1,168 @@
+{
+  "_id": "P8mxPgHVAudLCxxY",
+  "_key": "!tables!P8mxPgHVAudLCxxY",
+  "name": "Just Off the Road: Location",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "k2M7K85scOfKwKjA",
+  "sort": 1600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "M07SeCWWE7IeY5Jf",
+      "_key": "!tables.results!P8mxPgHVAudLCxxY.M07SeCWWE7IeY5Jf",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Abandoned farmhouse",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "kHeg75xCWAGJVp8p",
+      "_key": "!tables.results!P8mxPgHVAudLCxxY.kHeg75xCWAGJVp8p",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Forlorn radio tower",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "fLyoclrmGbxeEai3",
+      "_key": "!tables.results!P8mxPgHVAudLCxxY.fLyoclrmGbxeEai3",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Hollowed-out highway rest stop",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "2sxw6auxp8OHHgHy",
+      "_key": "!tables.results!P8mxPgHVAudLCxxY.2sxw6auxp8OHHgHy",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Derelict hotel",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "TUwQsBhDzgOAmsBJ",
+      "_key": "!tables.results!P8mxPgHVAudLCxxY.TUwQsBhDzgOAmsBJ",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "House of someone you knew",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "CcWrYJ5H3paKRzo9",
+      "_key": "!tables.results!P8mxPgHVAudLCxxY.CcWrYJ5H3paKRzo9",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Empty church",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

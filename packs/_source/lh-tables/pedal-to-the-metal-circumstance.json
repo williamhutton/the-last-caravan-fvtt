@@ -1,0 +1,168 @@
+{
+  "_id": "bmYhdILA9fm4wKdh",
+  "_key": "!tables!bmYhdILA9fm4wKdh",
+  "name": "Pedal to the Metal: Circumstance",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "k2M7K85scOfKwKjA",
+  "sort": 2200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "9caggoX27dYEQG51",
+      "_key": "!tables.results!bmYhdILA9fm4wKdh.9caggoX27dYEQG51",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A kid on a motorbike took the wrong exit — his family wants to find him fast.",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "KsJqSvnnhmGAfnDB",
+      "_key": "!tables.results!bmYhdILA9fm4wKdh.KsJqSvnnhmGAfnDB",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Get down the mountain before the Harmonic storm catches you.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "9Nw3EilDYnaXhtvg",
+      "_key": "!tables.results!bmYhdILA9fm4wKdh.9Nw3EilDYnaXhtvg",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Follow the Ek-ik-mak who stole your dog and don't lose them in the trees.",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "un6te8McQop0YrkR",
+      "_key": "!tables.results!bmYhdILA9fm4wKdh.un6te8McQop0YrkR",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A gravitational vortex forces survivors to drag their cars along the road with ropes.",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "D1VOJPdab95tS8P3",
+      "_key": "!tables.results!bmYhdILA9fm4wKdh.D1VOJPdab95tS8P3",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Avoid or involve yourself in a faction conflict miles ahead.",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "Ydf5KbyiE7yD0U3b",
+      "_key": "!tables.results!bmYhdILA9fm4wKdh.Ydf5KbyiE7yD0U3b",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Face enemies in a wheel-screeching, quick-turning combat.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

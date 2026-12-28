@@ -1,0 +1,38 @@
+{
+  "_id": "HC69ignpPlezMRvz",
+  "_key": "!items!HC69ignpPlezMRvz",
+  "name": "ET Phone Home",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Freak",
+    "requires": "westwardBound",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "per": "",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>Temporarily transform your tongue or eyeball into a Farsong Device, allowing you to hear from and speak to any alien tech within a half-mile radius.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

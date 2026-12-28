@@ -1,0 +1,40 @@
+{
+  "_id": "Bce23DF4I401sIMT",
+  "_key": "!items!Bce23DF4I401sIMT",
+  "name": "Singer's blade",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "alien",
+    "size": 2,
+    "uses": {
+      "spent": 0,
+      "max": 4
+    },
+    "refill": "normal",
+    "tags": "Alien*, Melee",
+    "traits": "Close, Harm 2, Stuns if you have 1 or more dots in Harmonize With Alien Stuff",
+    "harm": 2,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Alien Weapons: Melee</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 7600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

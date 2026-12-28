@@ -1,0 +1,103 @@
+{
+  "_id": "0ud2CjDZ42lganC1",
+  "_key": "!items!0ud2CjDZ42lganC1",
+  "name": "Stargazer",
+  "type": "imprint",
+  "img": "systems/tlc/ui/imprints/stargazer.webp",
+  "system": {
+    "requires": "",
+    "key": "stargazer",
+    "tagline": "a curious researcher and scientist",
+    "color": "#9db6f6",
+    "token": "systems/tlc/ui/imprints/stargazer-token.webp",
+    "gambitSet": "standard",
+    "gambits": {
+      "boss": 0,
+      "science": 2,
+      "drive": 0,
+      "fight": 0,
+      "harmonize": 1,
+      "lie": 0,
+      "rig": 1,
+      "search": 0,
+      "sneak": 0,
+      "aim": 0,
+      "talk": 0,
+      "distract": 0,
+      "teeth": 0,
+      "chase": 0,
+      "dig": 0,
+      "friends": 0,
+      "sniff": 0
+    },
+    "trackLabel": "harm",
+    "harmMax": 8,
+    "turningPoint": 4,
+    "hardTruth": false,
+    "inventorySlots": true,
+    "inventoryBase": 7,
+    "startingHeroism": 1,
+    "inadequacyLabel": "",
+    "triggers": [
+      "Experiment with alien technology you don't fully understand",
+      "Analyze a situation through a scientific lens",
+      "Teach another traveler about something complicated"
+    ],
+    "abilities": [
+      {
+        "id": "AEETCS83YtYSlHnl",
+        "uuid": "Compendium.tlc.abilities.Item.AEETCS83YtYSlHnl",
+        "name": "Gosh, I Hope This Works",
+        "type": "ability"
+      },
+      {
+        "id": "Jb0BCYoUnCBwGdmQ",
+        "uuid": "Compendium.tlc.abilities.Item.Jb0BCYoUnCBwGdmQ",
+        "name": "An Ear for the Beyond",
+        "type": "ability"
+      },
+      {
+        "id": "Xr3P1tKf09bc2z3g",
+        "uuid": "Compendium.tlc.abilities.Item.Xr3P1tKf09bc2z3g",
+        "name": "Collector",
+        "type": "ability"
+      },
+      {
+        "id": "hZrvCvMVtZWeWMRI",
+        "uuid": "Compendium.tlc.abilities.Item.hZrvCvMVtZWeWMRI",
+        "name": "Crafting Knowledge (Stargazer)",
+        "type": "ability"
+      },
+      {
+        "id": "sGN8CiuD0yXS6IFs",
+        "uuid": "Compendium.tlc.abilities.Item.sGN8CiuD0yXS6IFs",
+        "name": "Expertise",
+        "type": "ability"
+      },
+      {
+        "id": "tzlomwzC3mSQ50qp",
+        "uuid": "Compendium.tlc.abilities.Item.tzlomwzC3mSQ50qp",
+        "name": "In the Zone",
+        "type": "ability"
+      }
+    ],
+    "transformsInto": "",
+    "starterItems": "N95 medical mask, Geiger counter, Measurement tools, Specialist field kit, UV lamp, Water purifier kit",
+    "description": "<p>Stargazers have devoted themselves to science and hard problems. Play one if you want to learn about the aliens and work with their technology.</p><p>Recommended first ability: <b>Gosh, I Hope This Works</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

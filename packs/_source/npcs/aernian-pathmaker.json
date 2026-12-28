@@ -1,0 +1,246 @@
+{
+  "_id": "DosVghorzvDPOzPi",
+  "_key": "!actors!DosVghorzvDPOzPi",
+  "name": "Aernian Pathmaker",
+  "type": "npc",
+  "img": "systems/tlc/ui/npcs/aernian-pathmaker.webp",
+  "system": {
+    "faction": "Anthemic Throne / other alien faction",
+    "tier": 4,
+    "health": {
+      "value": 0,
+      "max": 4
+    },
+    "armor": 0,
+    "inventorySize": 4,
+    "abilities": "",
+    "kind": "alien",
+    "description": "<p>A mobile Aernian scout with light weapons, mobility devices and communication gear. Elites may carry gliders.</p>"
+  },
+  "items": [
+    {
+      "_id": "UXQEcD2iT1EqCTrj",
+      "_key": "!actors.items!DosVghorzvDPOzPi.UXQEcD2iT1EqCTrj",
+      "name": "Burner pistol",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "alien",
+        "size": 1,
+        "uses": {
+          "spent": 0,
+          "max": 3
+        },
+        "refill": "rare",
+        "tags": "Alien*, Firearm",
+        "traits": "Burning, Harm 1, Near",
+        "harm": 1,
+        "armor": 0,
+        "heal": 0,
+        "targets": 0,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "oFM8JVk8bUYiKU89",
+      "_key": "!actors.items!DosVghorzvDPOzPi.oFM8JVk8bUYiKU89",
+      "name": "Grappling hook",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "alien",
+        "size": 2,
+        "uses": {
+          "spent": 0,
+          "max": 4
+        },
+        "refill": "normal",
+        "tags": "Alien*, Firearm",
+        "traits": "Harm 1, Near, Pull",
+        "harm": 1,
+        "armor": 0,
+        "heal": 0,
+        "targets": 0,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "F7wWtuR6KE1Ez8hR",
+      "_key": "!actors.items!DosVghorzvDPOzPi.F7wWtuR6KE1Ez8hR",
+      "name": "Radiant glider",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "alien",
+        "size": 2,
+        "uses": {
+          "spent": 0,
+          "max": 3
+        },
+        "refill": "rare",
+        "tags": "Alien*",
+        "traits": "",
+        "harm": 0,
+        "armor": 0,
+        "heal": 0,
+        "targets": 0,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 300,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "qj0BedQ1e7GAruEM",
+      "_key": "!actors.items!DosVghorzvDPOzPi.qj0BedQ1e7GAruEM",
+      "name": "Shredder gun",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "alien",
+        "size": 2,
+        "uses": {
+          "spent": 0,
+          "max": 3
+        },
+        "refill": "rare",
+        "tags": "",
+        "traits": "Harm 2, Near, Shred 1, Ignores cover",
+        "harm": 2,
+        "armor": 0,
+        "heal": 0,
+        "targets": 0,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 400,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "NbRAiaoFIHhfwBey",
+      "_key": "!actors.items!DosVghorzvDPOzPi.NbRAiaoFIHhfwBey",
+      "name": "Sonar and heat scanner",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "alien",
+        "size": 1,
+        "uses": {
+          "spent": 0,
+          "max": 3
+        },
+        "refill": "rare",
+        "tags": "Alien*",
+        "traits": "Detects Near lifeforms",
+        "harm": 0,
+        "armor": 0,
+        "heal": 0,
+        "targets": 0,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 500,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Aernian Pathmaker",
+    "actorLink": false,
+    "texture": {
+      "src": "systems/tlc/ui/npcs/aernian-pathmaker-token.webp"
+    },
+    "disposition": -1,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

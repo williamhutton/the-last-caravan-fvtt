@@ -1,0 +1,38 @@
+{
+  "_id": "Jb0BCYoUnCBwGdmQ",
+  "_key": "!items!Jb0BCYoUnCBwGdmQ",
+  "name": "An Ear for the Beyond",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Stargazer",
+    "requires": "",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "per": "",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>You may <b>Harmonize With Alien Stuff</b> to perceive the surface thoughts, feelings, and memories of an alien speaker. On a critical success, you perceive a complete memory and its context.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

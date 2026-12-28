@@ -1,0 +1,40 @@
+{
+  "_id": "9sCLvVvYS4BaL2SC",
+  "_key": "!items!9sCLvVvYS4BaL2SC",
+  "name": "Shardseed",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "alien",
+    "size": 4,
+    "uses": {
+      "spent": 0,
+      "max": 0
+    },
+    "refill": "unlimited",
+    "tags": "Alien*",
+    "traits": "Harmonize to shape the Shardseed into an object of any complexity weighing up to 5 tons.",
+    "harm": 0,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Alien Artifacts: Artifacts</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

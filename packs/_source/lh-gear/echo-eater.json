@@ -1,0 +1,40 @@
+{
+  "_id": "LU9D6PeMJI6Mj1t9",
+  "_key": "!items!LU9D6PeMJI6Mj1t9",
+  "name": "Echo Eater",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "alien",
+    "size": 4,
+    "uses": {
+      "spent": 0,
+      "max": 3
+    },
+    "refill": "rare",
+    "tags": "Alien*",
+    "traits": "Occult and taboo, this machine can create silence and disable Harmonic devices within 500 feet.",
+    "harm": 0,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Alien Artifacts: Artifacts</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "_id": "sLq8U524B2QZCimB",
+  "_key": "!tables!sLq8U524B2QZCimB",
+  "name": "Utilities: Tools",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>Roll or choose a reward item. Drag the result onto a sheet to take it.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "bWUjHDups0GAYrps",
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "xCKqCqSUq067po7t",
+      "_key": "!tables.results!sLq8U524B2QZCimB.xCKqCqSUq067po7t",
+      "type": "document",
+      "name": "Cooler",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.H5NN0nRQFi0Rhjb8",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "MmrpJN2logHBeOBo",
+      "_key": "!tables.results!sLq8U524B2QZCimB.MmrpJN2logHBeOBo",
+      "type": "document",
+      "name": "Hand drill",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.awEIFtr4bK9AKUK3",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "x1O0FlKpx8Aiou7c",
+      "_key": "!tables.results!sLq8U524B2QZCimB.x1O0FlKpx8Aiou7c",
+      "type": "document",
+      "name": "Portable gas stove",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.JHgpL2JOF5yJnSin",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "PTv92rgXU8QsSMlA",
+      "_key": "!tables.results!sLq8U524B2QZCimB.PTv92rgXU8QsSMlA",
+      "type": "document",
+      "name": "Reciprocating saw",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.FOhBDMf2EVS1UaGw",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "GpsTJCKA8oMQyQJ7",
+      "_key": "!tables.results!sLq8U524B2QZCimB.GpsTJCKA8oMQyQJ7",
+      "type": "document",
+      "name": "Soldering iron",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.ptVpbzazva9idmkH",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "RuW97LPsQ8Ts2cAA",
+      "_key": "!tables.results!sLq8U524B2QZCimB.RuW97LPsQ8Ts2cAA",
+      "type": "document",
+      "name": "Travel-brewing coffeemaker",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.FTnpgf3sg9DZMgni",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

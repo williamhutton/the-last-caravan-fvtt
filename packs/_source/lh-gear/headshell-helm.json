@@ -1,0 +1,40 @@
+{
+  "_id": "B4H4J7fUpuY9UeGy",
+  "_key": "!items!B4H4J7fUpuY9UeGy",
+  "name": "Headshell helm",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "alien",
+    "size": 3,
+    "uses": {
+      "spent": 0,
+      "max": 4
+    },
+    "refill": "expended",
+    "tags": "Alien*, Military*",
+    "traits": "Armor 2, Makes the Abandoned and all Ek-ik-mak hostile",
+    "harm": 0,
+    "armor": 2,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Alien Artifacts: Gear</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

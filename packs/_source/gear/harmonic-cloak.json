@@ -1,0 +1,40 @@
+{
+  "_id": "E5lVewAdmJuFGXoC",
+  "_key": "!items!E5lVewAdmJuFGXoC",
+  "name": "Harmonic cloak",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "alien",
+    "size": 2,
+    "uses": {
+      "spent": 0,
+      "max": 2
+    },
+    "refill": "expended",
+    "tags": "Alien*",
+    "traits": "Stealth",
+    "harm": 0,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 9300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "_id": "WZQF4oE3l433sQDu",
+  "_key": "!items!WZQF4oE3l433sQDu",
+  "name": "Symbol of Endurance",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Innocent (Changed)",
+    "requires": "",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 1
+    },
+    "per": "travel",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>Once during each Travel Phase, you may increase the caravan's noise by 2 to do one of the following:</p><ul><li>Automatically gain 2 supply</li><li>Craft a weapon at no cost</li></ul>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

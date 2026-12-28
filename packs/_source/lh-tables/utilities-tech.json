@@ -1,0 +1,174 @@
+{
+  "_id": "f8lr0st5OVOByjnC",
+  "_key": "!tables!f8lr0st5OVOByjnC",
+  "name": "Utilities: Tech",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>Roll or choose a reward item. Drag the result onto a sheet to take it.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "bWUjHDups0GAYrps",
+  "sort": 1100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "ACcdJVgpv9ZWEHHn",
+      "_key": "!tables.results!f8lr0st5OVOByjnC.ACcdJVgpv9ZWEHHn",
+      "type": "document",
+      "name": "Digital archive",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.udUcxwvOHNs2uxBJ",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "kOQCoUSzhjFIMP3E",
+      "_key": "!tables.results!f8lr0st5OVOByjnC.kOQCoUSzhjFIMP3E",
+      "type": "document",
+      "name": "GPS tracker",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.idJWSR6oCBq2f0S9",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "YY0SEmBKBgMyyAL2",
+      "_key": "!tables.results!f8lr0st5OVOByjnC.YY0SEmBKBgMyyAL2",
+      "type": "document",
+      "name": "LiDAR contact lenses",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.9oLqHWhqiCxc1lJq",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "BG2SCKM0fuFgQArT",
+      "_key": "!tables.results!f8lr0st5OVOByjnC.BG2SCKM0fuFgQArT",
+      "type": "document",
+      "name": "Magnetic rope ladder",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.nb9aFC7G2B8UBWkB",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "SFWZPIuz3HEeWmHG",
+      "_key": "!tables.results!f8lr0st5OVOByjnC.SFWZPIuz3HEeWmHG",
+      "type": "document",
+      "name": "Motion-sensor camera",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.8eilwh3bc2is0w1j",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "AIBc8Fm8e16dQGKf",
+      "_key": "!tables.results!f8lr0st5OVOByjnC.AIBc8Fm8e16dQGKf",
+      "type": "document",
+      "name": "Police scanner",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.JeIYOPFBDDqlBLTw",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

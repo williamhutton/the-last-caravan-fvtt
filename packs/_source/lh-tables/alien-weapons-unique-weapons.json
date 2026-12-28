@@ -1,0 +1,174 @@
+{
+  "_id": "t6wCwBzxc7sDkMn3",
+  "_key": "!tables!t6wCwBzxc7sDkMn3",
+  "name": "Alien Weapons: Unique Weapons",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>Roll or choose a reward item. Drag the result onto a sheet to take it.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "bWUjHDups0GAYrps",
+  "sort": 1400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "TA9BS7aua6tBjZa3",
+      "_key": "!tables.results!t6wCwBzxc7sDkMn3.TA9BS7aua6tBjZa3",
+      "type": "document",
+      "name": "Caraldo songwright",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.XRkQqUm2CeKu0c1R",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "h6GzlRqOqyuWQKNx",
+      "_key": "!tables.results!t6wCwBzxc7sDkMn3.h6GzlRqOqyuWQKNx",
+      "type": "document",
+      "name": "Census-taker of Zargus",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.e4pvMQPtNLx37RcD",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "hYvTEWEzwM3x3ldn",
+      "_key": "!tables.results!t6wCwBzxc7sDkMn3.hYvTEWEzwM3x3ldn",
+      "type": "document",
+      "name": "Firefly cloud emitter",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.gMLYTb3B1tym8obJ",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "cuRQT2wwLI8A6EE7",
+      "_key": "!tables.results!t6wCwBzxc7sDkMn3.cuRQT2wwLI8A6EE7",
+      "type": "document",
+      "name": "Memetic virus",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.C51cz8UPZqEQ80OA",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "IyjaauWjflbhaEuy",
+      "_key": "!tables.results!t6wCwBzxc7sDkMn3.IyjaauWjflbhaEuy",
+      "type": "document",
+      "name": "Neural blaze",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.il0ObPaEwTHWksO6",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "q4i6Rk4dQZ2bku2Q",
+      "_key": "!tables.results!t6wCwBzxc7sDkMn3.q4i6Rk4dQZ2bku2Q",
+      "type": "document",
+      "name": "Redistributor",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.ODWh6ta7D8aIXOsV",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

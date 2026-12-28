@@ -1,0 +1,20 @@
+{
+  "_id": "nobSKuUrUDd3YKTl",
+  "_key": "!folders!nobSKuUrUDd3YKTl",
+  "name": "Callings and Hearts",
+  "type": "RollTable",
+  "sorting": "m",
+  "sort": 200,
+  "folder": null,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

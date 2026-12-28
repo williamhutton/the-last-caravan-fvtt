@@ -1,0 +1,168 @@
+{
+  "_id": "ehYEg3AK3r2Su3Ig",
+  "_key": "!tables!ehYEg3AK3r2Su3Ig",
+  "name": "Movers and Shakers: Abandoned Characters",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>NPCs from the Major Factions. Use their goals and motivations to inspire custom Detours and Tolls.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "N37UOQ59k6vbn8T2",
+  "sort": 3400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "IKagmVkKkY0WrDLf",
+      "_key": "!tables.results!ehYEg3AK3r2Su3Ig.IKagmVkKkY0WrDLf",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Former General Ko-titek wants a sanctuary for the Ek-ik-mak in waters like home.",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "8eDh2EtWsLlkz0eO",
+      "_key": "!tables.results!ehYEg3AK3r2Su3Ig.8eDh2EtWsLlkz0eO",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Ex-convict Rotarak demands reparations from the Aernians — barring that, she'll take revenge.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "dHU2cfq3iEgStQuy",
+      "_key": "!tables.results!ehYEg3AK3r2Su3Ig.dHU2cfq3iEgStQuy",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Mystic Ukatila is recovering scattered fragments of the Reef-Borne Archive.",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "f19AmmRBMiFCm1aD",
+      "_key": "!tables.results!ehYEg3AK3r2Su3Ig.f19AmmRBMiFCm1aD",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Worldbreaker twins Ko-chet and Letunaka are carving a path through the Rockies.",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "OugbPjYZazY1JEny",
+      "_key": "!tables.results!ehYEg3AK3r2Su3Ig.OugbPjYZazY1JEny",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Parents Chilekra, Ak-ito, and Rodal want a place to raise their 27 children.",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "0ne28NRAmRroqEOR",
+      "_key": "!tables.results!ehYEg3AK3r2Su3Ig.0ne28NRAmRroqEOR",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Wounded Ma-ritach needs to share the tale of his sister's bravery before he dies.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

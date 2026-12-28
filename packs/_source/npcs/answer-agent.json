@@ -1,0 +1,326 @@
+{
+  "_id": "6MgbOGuJjEx2j3rb",
+  "_key": "!actors!6MgbOGuJjEx2j3rb",
+  "name": "Answer Agent",
+  "type": "npc",
+  "img": "systems/tlc/ui/npcs/answer-agent.webp",
+  "system": {
+    "faction": "The Answer",
+    "tier": 2,
+    "health": {
+      "value": 0,
+      "max": 5
+    },
+    "armor": 1,
+    "inventorySize": 5,
+    "abilities": "",
+    "kind": "human",
+    "description": "<p>A cunning, restrained operative backed by the Answer's network.</p>"
+  },
+  "items": [
+    {
+      "_id": "Z1HSHTFRNOcI5sJF",
+      "_key": "!actors.items!6MgbOGuJjEx2j3rb.Z1HSHTFRNOcI5sJF",
+      "name": "Corroding reverberator",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "military",
+        "size": 2,
+        "uses": {
+          "spent": 0,
+          "max": 4
+        },
+        "refill": "rare",
+        "tags": "",
+        "traits": "Close, Harm 1 (each turn), Shred 1",
+        "harm": 1,
+        "armor": 0,
+        "heal": 0,
+        "targets": 0,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "8QTlCfCb46Y1xHqO",
+      "_key": "!actors.items!6MgbOGuJjEx2j3rb.8QTlCfCb46Y1xHqO",
+      "name": "Disruptor charge",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "military",
+        "size": 2,
+        "uses": {
+          "spent": 0,
+          "max": 0
+        },
+        "refill": "unlimited",
+        "tags": "Military*",
+        "traits": "Near, cuts out Aernian tech for 2 minutes",
+        "harm": 0,
+        "armor": 0,
+        "heal": 0,
+        "targets": 0,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "ho8TNYXW5gOHoApe",
+      "_key": "!actors.items!6MgbOGuJjEx2j3rb.ho8TNYXW5gOHoApe",
+      "name": "Flashbang grenade",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "military",
+        "size": 1,
+        "uses": {
+          "spent": 0,
+          "max": 1
+        },
+        "refill": "expended",
+        "tags": "Military*",
+        "traits": "Blinds, Near, Targets 5",
+        "harm": 0,
+        "armor": 0,
+        "heal": 0,
+        "targets": 5,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 300,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "6GCXRP86FdHzkq8k",
+      "_key": "!actors.items!6MgbOGuJjEx2j3rb.6GCXRP86FdHzkq8k",
+      "name": "Harmonic anti-grav backpack",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "alien",
+        "size": 0,
+        "uses": {
+          "spent": 0,
+          "max": 0
+        },
+        "refill": "unlimited",
+        "tags": "Alien*",
+        "traits": "+5 Inventory capacity, Limit 1 per traveler",
+        "harm": 0,
+        "armor": 0,
+        "heal": 0,
+        "targets": 0,
+        "capacity": 5,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 400,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "weYtlURvl6HUKpGI",
+      "_key": "!actors.items!6MgbOGuJjEx2j3rb.weYtlURvl6HUKpGI",
+      "name": "Nanotech armor",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "military",
+        "size": 2,
+        "uses": {
+          "spent": 0,
+          "max": 0
+        },
+        "refill": "unlimited",
+        "tags": "Military*, Programming*",
+        "traits": "Armor 2",
+        "harm": 0,
+        "armor": 2,
+        "heal": 0,
+        "targets": 0,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 500,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "Cw2UHJjGK53IaHLX",
+      "_key": "!actors.items!6MgbOGuJjEx2j3rb.Cw2UHJjGK53IaHLX",
+      "name": "Subwoofer railgun",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "alien",
+        "size": 5,
+        "uses": {
+          "spent": 0,
+          "max": 3
+        },
+        "refill": "rare",
+        "tags": "Alien*, Firearm",
+        "traits": "Harm 3, Near, Push, Targets 2",
+        "harm": 3,
+        "armor": 0,
+        "heal": 0,
+        "targets": 2,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 600,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "WJEVAmlEsnq3XAzq",
+      "_key": "!actors.items!6MgbOGuJjEx2j3rb.WJEVAmlEsnq3XAzq",
+      "name": "Whirring pistols",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "alien",
+        "size": 1,
+        "uses": {
+          "spent": 0,
+          "max": 2
+        },
+        "refill": "rare",
+        "tags": "Alien*, Firearm",
+        "traits": "Burning, Harm 1, Near",
+        "harm": 1,
+        "armor": 0,
+        "heal": 0,
+        "targets": 0,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 700,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Answer Agent",
+    "actorLink": false,
+    "texture": {
+      "src": "systems/tlc/ui/npcs/answer-agent-token.webp"
+    },
+    "disposition": -1,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

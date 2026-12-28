@@ -1,0 +1,40 @@
+{
+  "_id": "mW0PvnKDSu2uuNrL",
+  "_key": "!items!mW0PvnKDSu2uuNrL",
+  "name": "Dart set",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "military",
+    "size": 1,
+    "uses": {
+      "spent": 0,
+      "max": 3
+    },
+    "refill": "normal",
+    "tags": "",
+    "traits": "Harm 1, Near, Gain +1d after a successful attack",
+    "harm": 1,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Human Weapons: Improvised Weapons</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 9400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "_id": "KHOtJnKnO9XZDoNz",
+  "_key": "!items!KHOtJnKnO9XZDoNz",
+  "name": "Harmonic Sneeze",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Freak",
+    "requires": "westwardBound",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "per": "",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>Spend a heroism to do one of the following:</p><ul><li>Phase through solid walls up to a foot deep</li><li>Sneeze a javelin of pure Harmonic energy, dealing 1 fear to up to four things in a straight line</li></ul>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

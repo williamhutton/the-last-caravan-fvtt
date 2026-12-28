@@ -1,0 +1,38 @@
+{
+  "_id": "cVfDfMKIvTiaUEnz",
+  "_key": "!items!cVfDfMKIvTiaUEnz",
+  "name": "Tune Over a New Leaf",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Verdant",
+    "requires": "lostHighway",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "per": "",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>When you <b>Do Science</b> to interact with alien flora or fauna, add up to <b>+2d</b> from your dots in Harmonize With Alien Stuff.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

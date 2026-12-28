@@ -1,0 +1,168 @@
+{
+  "_id": "lpLM3Z2LOhHThiwV",
+  "_key": "!tables!lpLM3Z2LOhHThiwV",
+  "name": "Just Off the Road: Discovery",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "k2M7K85scOfKwKjA",
+  "sort": 1800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "oa0SlCfc166XBfZD",
+      "_key": "!tables.results!lpLM3Z2LOhHThiwV.oa0SlCfc166XBfZD",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Canned food (2 supply)",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "phx8C8t0C6xTzHp3",
+      "_key": "!tables.results!lpLM3Z2LOhHThiwV.phx8C8t0C6xTzHp3",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A stripped vehicle (2 fuel)",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "Tmy4AQJXS0lZGQdf",
+      "_key": "!tables.results!lpLM3Z2LOhHThiwV.Tmy4AQJXS0lZGQdf",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Message for a faction leader",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "wRCtDcYvPlO6RlCo",
+      "_key": "!tables.results!lpLM3Z2LOhHThiwV.wRCtDcYvPlO6RlCo",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Talkative survivor of a colony pod crash site (2 rumors)",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "5wSQHKXbiKV0wOuS",
+      "_key": "!tables.results!lpLM3Z2LOhHThiwV.5wSQHKXbiKV0wOuS",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Old storage boxes (2 utilities)",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "juo601BlUNLfmaLm",
+      "_key": "!tables.results!lpLM3Z2LOhHThiwV.juo601BlUNLfmaLm",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Someone you know",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_id": "5OCF4rS2FHogHBjm",
+  "_key": "!items!5OCF4rS2FHogHBjm",
+  "name": "Crafting Knowledge (Wrench)",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Wrench",
+    "requires": "",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "per": "",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>Choose a type of knowledge: <b>Military</b>, <b>Structure</b>, or <b>Vehicle</b>. You can now craft items with this tag. You may take this ability again and choose a different type.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 3200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

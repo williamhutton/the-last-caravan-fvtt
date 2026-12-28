@@ -1,0 +1,38 @@
+{
+  "_id": "qMM9QRUzzjgCrOdW",
+  "_key": "!items!qMM9QRUzzjgCrOdW",
+  "name": "Get Behind Me!",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Bruiser",
+    "requires": "",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 1
+    },
+    "per": "encounter",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>Once per Encounter, you may take 1 harm and choose up to two members of your caravan. As long as they remain within arm's length, you <b>gain 1 armor</b> and take any harm they would take.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

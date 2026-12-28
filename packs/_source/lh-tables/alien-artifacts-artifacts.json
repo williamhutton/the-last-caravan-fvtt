@@ -1,0 +1,174 @@
+{
+  "_id": "uD9RA3JUDIqNXmZd",
+  "_key": "!tables!uD9RA3JUDIqNXmZd",
+  "name": "Alien Artifacts: Artifacts",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>Roll or choose a reward item. Drag the result onto a sheet to take it.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "bWUjHDups0GAYrps",
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "sKjfVLYDot8b3Uu3",
+      "_key": "!tables.results!uD9RA3JUDIqNXmZd.sKjfVLYDot8b3Uu3",
+      "type": "document",
+      "name": "Countermelody Lexicon",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.NvAVEb6h0FefAKS0",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "K9CyX7paiurB2AMe",
+      "_key": "!tables.results!uD9RA3JUDIqNXmZd.K9CyX7paiurB2AMe",
+      "type": "document",
+      "name": "Echo Eater",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.LU9D6PeMJI6Mj1t9",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "cNLE4hk8KDOuAHxy",
+      "_key": "!tables.results!uD9RA3JUDIqNXmZd.cNLE4hk8KDOuAHxy",
+      "type": "document",
+      "name": "The First Songbook",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.YKEho1EnCbSb1uBC",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "oYmzMz3vgz9b3qHw",
+      "_key": "!tables.results!uD9RA3JUDIqNXmZd.oYmzMz3vgz9b3qHw",
+      "type": "document",
+      "name": "Makota's Shell",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.3BELw5gIiGKyPf8x",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "3RKHSehgMyUgEwAs",
+      "_key": "!tables.results!uD9RA3JUDIqNXmZd.3RKHSehgMyUgEwAs",
+      "type": "document",
+      "name": "Shardseed",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.9sCLvVvYS4BaL2SC",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "mSCgJHBpKGfML0UW",
+      "_key": "!tables.results!uD9RA3JUDIqNXmZd.mSCgJHBpKGfML0UW",
+      "type": "document",
+      "name": "Wandering Gardener",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "description": "",
+      "documentUuid": "Compendium.tlc.lh-gear.Item.v4K8DoA7DBfV9rH9",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

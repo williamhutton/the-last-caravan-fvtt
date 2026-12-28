@@ -1,0 +1,38 @@
+{
+  "_id": "CqvhudtBW8dzswJg",
+  "_key": "!items!CqvhudtBW8dzswJg",
+  "name": "You're Our Hero",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Innocent",
+    "requires": "",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 1
+    },
+    "per": "region",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>Once per Region, <b>take 2 hard truth</b> and choose another traveler. For the rest of this Encounter, that traveler <b>adds 1 to the result of one die</b> each time they make a gambit roll.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 3700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

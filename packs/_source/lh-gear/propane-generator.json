@@ -1,0 +1,40 @@
+{
+  "_id": "2ZRj641SqXo5qvk7",
+  "_key": "!items!2ZRj641SqXo5qvk7",
+  "name": "Propane generator",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "uncommon",
+    "size": 5,
+    "uses": {
+      "spent": 0,
+      "max": 3
+    },
+    "refill": "normal",
+    "tags": "",
+    "traits": "Power electric devices until the start of the next Travel Phase",
+    "harm": 0,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Utilities: Rare Finds</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

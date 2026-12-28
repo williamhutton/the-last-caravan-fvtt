@@ -1,0 +1,168 @@
+{
+  "_id": "8gZQk13K1b9BNlFn",
+  "_key": "!tables!8gZQk13K1b9BNlFn",
+  "name": "Movers and Shakers: Rostrum Characters",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>NPCs from the Major Factions. Use their goals and motivations to inspire custom Detours and Tolls.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "N37UOQ59k6vbn8T2",
+  "sort": 3800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "Uoh9CQ4oQQyeXZKI",
+      "_key": "!tables.results!8gZQk13K1b9BNlFn.Uoh9CQ4oQQyeXZKI",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Ex-Governor Josiah Rostrum wants a human future and a nuke to enforce it.",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "3bBo1yp5DIxART1C",
+      "_key": "!tables.results!8gZQk13K1b9BNlFn.3bBo1yp5DIxART1C",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "General Polly Anne Baker needs to whip Rostrum volunteers into a real army.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "EFzuNiCZDmd2fQqx",
+      "_key": "!tables.results!8gZQk13K1b9BNlFn.EFzuNiCZDmd2fQqx",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Radio host Barry Caldwell dreams that his words will inspire passion and zeal.",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "W8Dp43kH0hXEznV4",
+      "_key": "!tables.results!8gZQk13K1b9BNlFn.W8Dp43kH0hXEznV4",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Henry Armstrong is fighting to protect his hometown — and everyone's hometowns.",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "qckFYCCeoLrntDwI",
+      "_key": "!tables.results!8gZQk13K1b9BNlFn.qckFYCCeoLrntDwI",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Choctaw Paramedic John Worship won't stop until everybody's taken care of.",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "sB960G69XQfDzRHk",
+      "_key": "!tables.results!8gZQk13K1b9BNlFn.sB960G69XQfDzRHk",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Nine-year-old Callie Waters is learning the trumpet to play in Josiah's parade.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

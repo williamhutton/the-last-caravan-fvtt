@@ -1,0 +1,38 @@
+{
+  "_id": "o3dflVIPRxr5IiOC",
+  "_key": "!items!o3dflVIPRxr5IiOC",
+  "name": "MacGyver",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Wrench",
+    "requires": "",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 1
+    },
+    "per": "detour",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>Once per Detour, you may craft a human-alien hybrid item with a single <b>Rig & Repair</b>, regardless of whether you have the required crafting knowledge or materials. The item falls apart at the end of the Detour, but can be recreated.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 3400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

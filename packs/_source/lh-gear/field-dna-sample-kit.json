@@ -1,0 +1,40 @@
+{
+  "_id": "dvga2Lr9Y3r9AhgD",
+  "_key": "!items!dvga2Lr9Y3r9AhgD",
+  "name": "Field DNA sample kit",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "uncommon",
+    "size": 1,
+    "uses": {
+      "spent": 0,
+      "max": 4
+    },
+    "refill": "expended",
+    "tags": "",
+    "traits": "Do Science to gain a sample from target",
+    "harm": 0,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Utilities: Medical Items</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 5300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

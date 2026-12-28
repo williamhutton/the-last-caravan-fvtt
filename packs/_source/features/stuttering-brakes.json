@@ -1,0 +1,30 @@
+{
+  "_id": "3BqYl7Q8Pa6UPSoJ",
+  "_key": "!items!3BqYl7Q8Pa6UPSoJ",
+  "name": "Stuttering Brakes",
+  "type": "feature",
+  "img": "systems/tlc/ui/actors/vehicle.svg",
+  "system": {
+    "kind": "major",
+    "roll": 6,
+    "wearBonus": 0,
+    "storageBonus": 0,
+    "restriction": "",
+    "description": "<p>Sometimes, your brakes activate without your choice.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

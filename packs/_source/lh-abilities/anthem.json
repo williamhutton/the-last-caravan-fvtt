@@ -1,0 +1,38 @@
+{
+  "_id": "OINfUyGHqcqAXq0b",
+  "_key": "!items!OINfUyGHqcqAXq0b",
+  "name": "Anthem",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Singer",
+    "requires": "lostHighway",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 1
+    },
+    "per": "region",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>You are composing an Anthem — a personal Song of grief, hope, or anger that grows in the telling. Define its purpose. Once per Region when you make a gambit roll to Sing your Anthem, permanently add either a new trait to the Anthem (core book p. 75) or a cumulative <b>+1d</b> for each time you Sing it.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

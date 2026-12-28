@@ -1,0 +1,168 @@
+{
+  "_id": "paT7hgNbUHa7yFWh",
+  "_key": "!tables!paT7hgNbUHa7yFWh",
+  "name": "Calling (Duty)",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>Your calling pulls you out of yourself to help others: the opposite of your inadequacy.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "nobSKuUrUDd3YKTl",
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "H5vkdLc8KGBiULQp",
+      "_key": "!tables.results!paT7hgNbUHa7yFWh.H5vkdLc8KGBiULQp",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "I had a mentor who changed my life. I want to make them proud.",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "zXGmzeN49nA7OT0E",
+      "_key": "!tables.results!paT7hgNbUHa7yFWh.zXGmzeN49nA7OT0E",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Whoever saves a life, it is as if he had saved all mankind.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "tYQCdg6Si7GYuS3X",
+      "_key": "!tables.results!paT7hgNbUHa7yFWh.tYQCdg6Si7GYuS3X",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Call it pride, love, or pressure — my family's opinion of me matters.",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "AALr2Pfd7xTYjwtq",
+      "_key": "!tables.results!paT7hgNbUHa7yFWh.AALr2Pfd7xTYjwtq",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "I have unique skills and a responsibility to use them.",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "5kg40WGjX09rmEo5",
+      "_key": "!tables.results!paT7hgNbUHa7yFWh.5kg40WGjX09rmEo5",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "I think if Jesus were here, he'd help folks. That's good enough for me.",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "QxRTZz8k2JQNs1DH",
+      "_key": "!tables.results!paT7hgNbUHa7yFWh.QxRTZz8k2JQNs1DH",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "I believe in America and won't let the good parts of it die.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

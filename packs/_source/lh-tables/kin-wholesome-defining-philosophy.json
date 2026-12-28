@@ -1,0 +1,168 @@
+{
+  "_id": "8IzVFfZXRLeQcoxk",
+  "_key": "!tables!8IzVFfZXRLeQcoxk",
+  "name": "Kin (Wholesome): Defining Philosophy",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>Linked to the Kin (Wholesome) defining events.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "H9MH92ZrpZztozhB",
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "7cUfXDIJCfkdccHh",
+      "_key": "!tables.results!8IzVFfZXRLeQcoxk.7cUfXDIJCfkdccHh",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "An attitude of gratitude is more than just a platitude.",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "9cbDpjOPkXvWn3B2",
+      "_key": "!tables.results!8IzVFfZXRLeQcoxk.9cbDpjOPkXvWn3B2",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "There can be miracles when you believe.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "7lgzRBddGofbrKXt",
+      "_key": "!tables.results!8IzVFfZXRLeQcoxk.7lgzRBddGofbrKXt",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "We have a simple, effective policy: trust Uncle Serge.",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "Tpu1Cp908Mg06Ok4",
+      "_key": "!tables.results!8IzVFfZXRLeQcoxk.Tpu1Cp908Mg06Ok4",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Respect for your elders is everything.",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "GhwOcpFXM5UImtxU",
+      "_key": "!tables.results!8IzVFfZXRLeQcoxk.GhwOcpFXM5UImtxU",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A family who puzzles together, stays together.",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "RAlPnafHH5XQcI16",
+      "_key": "!tables.results!8IzVFfZXRLeQcoxk.RAlPnafHH5XQcI16",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "No one is alone.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

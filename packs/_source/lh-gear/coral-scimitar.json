@@ -1,0 +1,40 @@
+{
+  "_id": "oqTZjoxGyySSozsE",
+  "_key": "!items!oqTZjoxGyySSozsE",
+  "name": "Coral scimitar",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "alien",
+    "size": 2,
+    "uses": {
+      "spent": 0,
+      "max": 3
+    },
+    "refill": "rare",
+    "tags": "Alien*, Melee",
+    "traits": "Close, Harm 1, Immerse or fill with water: Harm 3, Near",
+    "harm": 1,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Alien Weapons: Melee</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 7300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

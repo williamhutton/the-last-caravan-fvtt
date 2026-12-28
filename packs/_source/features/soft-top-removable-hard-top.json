@@ -1,0 +1,30 @@
+{
+  "_id": "rH8VEcEaPdgH5VNW",
+  "_key": "!items!rH8VEcEaPdgH5VNW",
+  "name": "Soft Top / Removable Hard Top",
+  "type": "feature",
+  "img": "systems/tlc/ui/actors/vehicle.svg",
+  "system": {
+    "kind": "mod",
+    "roll": 0,
+    "wearBonus": 0,
+    "storageBonus": 0,
+    "restriction": "Truck & Offroader only",
+    "description": "<p>The top covers your trunk and storage area, allowing it to be used for sleeping or more secure storage. Your caravan's possessions and members are difficult for NPCs to assess or inspect.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "_id": "C1CRMinYlRHO4He3",
+  "_key": "!items!C1CRMinYlRHO4He3",
+  "name": "Divine Wind",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Singer",
+    "requires": "lostHighway",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "per": "",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>Take 6 harm to unleash a devastating Harmonic attack that distributes <b>6 harm</b> among any targets within hearing. Spend heroism to reduce the harm you take by an equal amount.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

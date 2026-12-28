@@ -1,0 +1,30 @@
+{
+  "_id": "ufolLsk6peueE6Uq",
+  "_key": "!items!ufolLsk6peueE6Uq",
+  "name": "Built-in Camper",
+  "type": "feature",
+  "img": "systems/tlc/ui/actors/vehicle.svg",
+  "system": {
+    "kind": "mod",
+    "roll": 0,
+    "wearBonus": 0,
+    "storageBonus": 0,
+    "restriction": "",
+    "description": "<p>The vehicle is expanded, and contains a living and sleeping area — maybe even a kitchen. Every Upkeep Phase, either heal 1 harm from or give 1 heroism to a member of the caravan.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "_id": "5l91afi2XMKC9WUD",
+  "_key": "!items!5l91afi2XMKC9WUD",
+  "name": "Wrench",
+  "type": "imprint",
+  "img": "systems/tlc/ui/imprints/wrench.webp",
+  "system": {
+    "requires": "",
+    "key": "wrench",
+    "tagline": "a handy tinkerer and repair person",
+    "color": "#ebc47f",
+    "token": "systems/tlc/ui/imprints/wrench-token.webp",
+    "gambitSet": "standard",
+    "gambits": {
+      "boss": 0,
+      "science": 0,
+      "drive": 2,
+      "fight": 0,
+      "harmonize": 0,
+      "lie": 0,
+      "rig": 2,
+      "search": 0,
+      "sneak": 0,
+      "aim": 0,
+      "talk": 0,
+      "distract": 0,
+      "teeth": 0,
+      "chase": 0,
+      "dig": 0,
+      "friends": 0,
+      "sniff": 0
+    },
+    "trackLabel": "harm",
+    "harmMax": 8,
+    "turningPoint": 4,
+    "hardTruth": false,
+    "inventorySlots": true,
+    "inventoryBase": 7,
+    "startingHeroism": 1,
+    "inadequacyLabel": "",
+    "triggers": [
+      "Improvise using materials on hand",
+      "Use technical skill",
+      "Correct someone on their use of something you know a lot about"
+    ],
+    "abilities": [
+      {
+        "id": "FMxVJSwH5l8BFA1J",
+        "uuid": "Compendium.tlc.abilities.Item.FMxVJSwH5l8BFA1J",
+        "name": "She Can Take It",
+        "type": "ability"
+      },
+      {
+        "id": "5OCF4rS2FHogHBjm",
+        "uuid": "Compendium.tlc.abilities.Item.5OCF4rS2FHogHBjm",
+        "name": "Crafting Knowledge (Wrench)",
+        "type": "ability"
+      },
+      {
+        "id": "gHDVbAIzfhGfOIAB",
+        "uuid": "Compendium.tlc.abilities.Item.gHDVbAIzfhGfOIAB",
+        "name": "I'd Prefer You Tell Me the Odds",
+        "type": "ability"
+      },
+      {
+        "id": "o3dflVIPRxr5IiOC",
+        "uuid": "Compendium.tlc.abilities.Item.o3dflVIPRxr5IiOC",
+        "name": "MacGyver",
+        "type": "ability"
+      },
+      {
+        "id": "f0FLyV3LnqhhcPYa",
+        "uuid": "Compendium.tlc.abilities.Item.f0FLyV3LnqhhcPYa",
+        "name": "Mechanic",
+        "type": "ability"
+      },
+      {
+        "id": "aSUepvgJ0r9VbIbL",
+        "uuid": "Compendium.tlc.abilities.Item.aSUepvgJ0r9VbIbL",
+        "name": "Tinkerer",
+        "type": "ability"
+      }
+    ],
+    "transformsInto": "",
+    "starterItems": "Car parts, Duct tape, Jerky, Multitool, Spare tire, Toolbox",
+    "description": "<p>People turn to a Wrench when something needs fixing, rewiring, understanding or salvaging. Play one if you want to make things work.</p><p>Recommended first ability: <b>She Can Take It</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

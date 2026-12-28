@@ -1,0 +1,30 @@
+{
+  "_id": "dCEwPv5RQ2sgYQg9",
+  "_key": "!items!dCEwPv5RQ2sgYQg9",
+  "name": "CV/Ham Radio",
+  "type": "feature",
+  "img": "systems/tlc/ui/actors/vehicle.svg",
+  "system": {
+    "kind": "mod",
+    "roll": 0,
+    "wearBonus": 0,
+    "storageBonus": 0,
+    "restriction": "",
+    "description": "<p>This radio modification lets you receive longer range signals and transmit your own. Add a Radio update during each Travel Phase: the Atlas gives information, and the players may send radio messages.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "_id": "w06u7Q5A5FBK6aFp",
+  "_key": "!actors!w06u7Q5A5FBK6aFp",
+  "name": "Infantry",
+  "type": "npc",
+  "img": "systems/tlc/ui/npcs/infantry.webp",
+  "system": {
+    "faction": "Republic of Saint Francis / other human faction",
+    "tier": 4,
+    "health": {
+      "value": 0,
+      "max": 4
+    },
+    "armor": 0,
+    "inventorySize": 4,
+    "abilities": "",
+    "kind": "human",
+    "description": "<p>A disciplined soldier with standard gear and basic training.</p>"
+  },
+  "items": [
+    {
+      "_id": "Sar6SLoZqZ0bDSij",
+      "_key": "!actors.items!w06u7Q5A5FBK6aFp.Sar6SLoZqZ0bDSij",
+      "name": "Frag grenade",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "military",
+        "size": 1,
+        "uses": {
+          "spent": 0,
+          "max": 1
+        },
+        "refill": "expended",
+        "tags": "Military*",
+        "traits": "Harm 3, Near, Shred 2, Targets 3",
+        "harm": 3,
+        "armor": 0,
+        "heal": 0,
+        "targets": 3,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "565UDHnkrilNZCC2",
+      "_key": "!actors.items!w06u7Q5A5FBK6aFp.565UDHnkrilNZCC2",
+      "name": "Submachine gun",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "military",
+        "size": 3,
+        "uses": {
+          "spent": 0,
+          "max": 3
+        },
+        "refill": "normal",
+        "tags": "Firearm, Military*",
+        "traits": "Harm 2, Near, Targets 2",
+        "harm": 2,
+        "armor": 0,
+        "heal": 0,
+        "targets": 2,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "ELdzRSVcVtxlLG6b",
+      "_key": "!actors.items!w06u7Q5A5FBK6aFp.ELdzRSVcVtxlLG6b",
+      "name": "Tactical armor",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "military",
+        "size": 1,
+        "uses": {
+          "spent": 0,
+          "max": 2
+        },
+        "refill": "expended",
+        "tags": "Military*",
+        "traits": "Armor 1",
+        "harm": 0,
+        "armor": 1,
+        "heal": 0,
+        "targets": 0,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 300,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Infantry",
+    "actorLink": false,
+    "texture": {
+      "src": "systems/tlc/ui/npcs/infantry-token.webp"
+    },
+    "disposition": -1,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "_id": "5SIwq64Yb1ERRCph",
+  "_key": "!items!5SIwq64Yb1ERRCph",
+  "name": "Metal helmet",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "basic",
+    "size": 1,
+    "uses": {
+      "spent": 0,
+      "max": 2
+    },
+    "refill": "expended",
+    "tags": "Military*",
+    "traits": "Cancel up to 3 harm",
+    "harm": 0,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Personal Effects: Apparel</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

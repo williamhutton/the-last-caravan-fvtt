@@ -1,0 +1,49 @@
+<form class="{{cssClass}} faction-form" autocomplete="off">
+  <header class="sheet-header faction-header">
+    <img class="profile-img" src="{{actor.img}}" data-edit="img" title="{{actor.name}}" />
+    <div class="header-main">
+      <input class="line-input name-input big" name="name" type="text" value="{{actor.name}}" placeholder="{{localize 'TLC.Traveler.Name'}}" />
+      <div class="config-grid">
+        <label class="rollable" data-roll-type="clash" data-tooltip="{{localize 'TLC.Faction.ClashHint'}}">{{localize "TLC.Npc.Tier"}} <i class="fas fa-dice"></i></label>
+        <input type="number" name="system.tier" value="{{system.tier}}" min="0" />
+        <label>{{localize "TLC.Faction.Side.Title"}}</label>
+        <select name="system.side">{{#each sides}}<option value="{{this.key}}" {{#if this.selected}}selected{{/if}}>{{this.label}}</option>{{/each}}</select>
+        <label>{{localize "TLC.Rapport.Title"}}</label>
+        <select name="system.rapport" data-dtype="Number">{{#each rapportOptions}}<option value="{{this.v}}" {{#if this.selected}}selected{{/if}}>{{this.label}}</option>{{/each}}</select>
+        <label>{{localize "TLC.Faction.Tokens"}}</label>
+        {{tlcTrack key="system.tokens.value" value=system.tokens.value max=system.tokens.max shape="box"}}
+        <label>{{localize "TLC.Faction.Major"}}</label>
+        <input type="checkbox" name="system.major" {{checked system.major}} />
+      </div>
+    </div>
+  </header>
+  <div class="dot-rule"></div>
+
+  <section class="sheet-body single">
+    <div class="panel">
+      <input class="line-input wide" type="text" name="system.summary" value="{{system.summary}}" placeholder="{{localize 'TLC.Faction.Summary'}}" />
+    </div>
+    <div class="faction-grid">
+      <div class="panel">
+        <h3 class="panel-title">{{localize "TLC.Faction.Goals"}}</h3>
+        <textarea class="auto-grow" name="system.goals">{{system.goals}}</textarea>
+      </div>
+      <div class="panel">
+        <h3 class="panel-title">{{localize "TLC.Faction.Persons"}}</h3>
+        <textarea class="auto-grow" name="system.persons">{{system.persons}}</textarea>
+      </div>
+      <div class="panel">
+        <h3 class="panel-title">{{localize "TLC.Faction.Assets"}}</h3>
+        <textarea class="auto-grow" name="system.assets">{{system.assets}}</textarea>
+      </div>
+      <div class="panel">
+        <h3 class="panel-title">{{localize "TLC.Faction.Benefits"}}</h3>
+        {{editor enrichedBenefits target="system.benefits" button=true engine="prosemirror" editable=editable collaborate=false}}
+      </div>
+    </div>
+    <div class="panel notes-panel">
+      <h3 class="panel-title">{{localize "TLC.Notes"}}</h3>
+      {{editor enrichedDescription target="system.description" button=true engine="prosemirror" editable=editable collaborate=false}}
+    </div>
+  </section>
+</form>

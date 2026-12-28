@@ -1,0 +1,199 @@
+{
+  "id": "tlc",
+  "title": "The Last Caravan",
+  "description": "The Last Caravan: a cars-and-aliens roleplaying game by Ted S. Bushman (Greywild Games), built on a stripped-down Forged in the Dark engine. Unofficial Foundry VTT game system.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14.368",
+    "maximum": "14"
+  },
+  "authors": [
+    {
+      "name": "Wil Hutton"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "traveler": {
+        "htmlFields": ["description"]
+      },
+      "vehicle": {
+        "htmlFields": ["description"]
+      },
+      "npc": {
+        "htmlFields": ["description"]
+      },
+      "faction": {
+        "htmlFields": ["description", "benefits"]
+      },
+      "clock": {
+        "htmlFields": ["description"]
+      }
+    },
+    "Item": {
+      "imprint": {
+        "htmlFields": ["description"]
+      },
+      "ability": {
+        "htmlFields": ["description"]
+      },
+      "gear": {
+        "htmlFields": ["description"]
+      },
+      "feature": {
+        "htmlFields": ["description"]
+      }
+    }
+  },
+  "esmodules": ["module/tlc.mjs"],
+  "styles": ["css/tlc.css"],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "packs": [
+    {
+      "label": "Imprints",
+      "type": "Item",
+      "name": "imprints",
+      "path": "packs/imprints",
+      "banner": "systems/tlc/ui/background.webp",
+      "system": "tlc",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Special Abilities",
+      "type": "Item",
+      "name": "abilities",
+      "path": "packs/abilities",
+      "banner": "systems/tlc/ui/background.webp",
+      "system": "tlc",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Items",
+      "type": "Item",
+      "name": "gear",
+      "path": "packs/gear",
+      "banner": "systems/tlc/ui/background.webp",
+      "system": "tlc",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Vehicle Pros, Cons & Mods",
+      "type": "Item",
+      "name": "features",
+      "path": "packs/features",
+      "banner": "systems/tlc/ui/background.webp",
+      "system": "tlc",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Major Factions",
+      "type": "Actor",
+      "name": "factions",
+      "path": "packs/factions",
+      "banner": "systems/tlc/ui/background.webp",
+      "system": "tlc",
+      "ownership": { "PLAYER": "LIMITED", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "NPCs & Creatures",
+      "type": "Actor",
+      "name": "npcs",
+      "path": "packs/npcs",
+      "banner": "systems/tlc/ui/background.webp",
+      "system": "tlc",
+      "ownership": { "PLAYER": "NONE", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Lost Highway: Imprints",
+      "type": "Item",
+      "name": "lh-imprints",
+      "path": "packs/lh-imprints",
+      "banner": "systems/tlc/ui/background.webp",
+      "system": "tlc",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Lost Highway: Special Abilities",
+      "type": "Item",
+      "name": "lh-abilities",
+      "path": "packs/lh-abilities",
+      "banner": "systems/tlc/ui/background.webp",
+      "system": "tlc",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Lost Highway: Items",
+      "type": "Item",
+      "name": "lh-gear",
+      "path": "packs/lh-gear",
+      "banner": "systems/tlc/ui/background.webp",
+      "system": "tlc",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Lost Highway: Tables",
+      "type": "RollTable",
+      "name": "lh-tables",
+      "path": "packs/lh-tables",
+      "banner": "systems/tlc/ui/background.webp",
+      "system": "tlc",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Westward Bound: Imprints",
+      "type": "Item",
+      "name": "wb-imprints",
+      "path": "packs/wb-imprints",
+      "banner": "systems/tlc/ui/background.webp",
+      "system": "tlc",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    },
+    {
+      "label": "Westward Bound: Special Abilities",
+      "type": "Item",
+      "name": "wb-abilities",
+      "path": "packs/wb-abilities",
+      "banner": "systems/tlc/ui/background.webp",
+      "system": "tlc",
+      "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Travelers",
+      "sorting": "m",
+      "packs": ["imprints", "abilities", "gear"]
+    },
+    {
+      "name": "The Road",
+      "sorting": "m",
+      "packs": ["features", "factions", "npcs"]
+    },
+    {
+      "name": "Lost Highway",
+      "sorting": "m",
+      "packs": ["lh-imprints", "lh-abilities", "lh-gear", "lh-tables"]
+    },
+    {
+      "name": "Westward Bound",
+      "sorting": "m",
+      "packs": ["wb-imprints", "wb-abilities"]
+    }
+  ],
+  "background": "systems/tlc/ui/background.webp",
+  "socket": false,
+  "grid": {
+    "distance": 5,
+    "units": "ft"
+  },
+  "primaryTokenAttribute": "harm",
+  "secondaryTokenAttribute": "heroism",
+  "license": "LICENSE.md"
+}

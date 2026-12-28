@@ -1,0 +1,168 @@
+{
+  "_id": "KSyF83dWR8Ri5Dh5",
+  "_key": "!tables!KSyF83dWR8Ri5Dh5",
+  "name": "Movers and Shakers: Answer Characters",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>NPCs from the Major Factions. Use their goals and motivations to inspire custom Detours and Tolls.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "N37UOQ59k6vbn8T2",
+  "sort": 3500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "ipMxfex790REdCu3",
+      "_key": "!tables.results!KSyF83dWR8Ri5Dh5.ipMxfex790REdCu3",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Nobel prize-winner William Zhao wants a future decided by intelligence instead of strength.",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "kz9w3nfLYFGukNdZ",
+      "_key": "!tables.results!KSyF83dWR8Ri5Dh5.kz9w3nfLYFGukNdZ",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Industrial genius Jackie Provost wants to make the coolest toys Aern and Earth have ever seen.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "ZxR0IdHbRCFEBwAa",
+      "_key": "!tables.results!KSyF83dWR8Ri5Dh5.ZxR0IdHbRCFEBwAa",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Physicist-musician Johanna Becker is exhausted by pioneering a new field of study.",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "YfKNd0O9uHIdhGik",
+      "_key": "!tables.results!KSyF83dWR8Ri5Dh5.YfKNd0O9uHIdhGik",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Biologist Steven Peck wants to preserve Aern and heal Earth with Harmonic hybridization.",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "y4ItZfYwdOOz1NYM",
+      "_key": "!tables.results!KSyF83dWR8Ri5Dh5.y4ItZfYwdOOz1NYM",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Documentary producer Hilaire Toussaint is tearing her hair out keeping the Answer organized.",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "VfLEt4WRTVVaYfjU",
+      "_key": "!tables.results!KSyF83dWR8Ri5Dh5.VfLEt4WRTVVaYfjU",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Model UN star Eliza Montgomery promised her mom she would save the world.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

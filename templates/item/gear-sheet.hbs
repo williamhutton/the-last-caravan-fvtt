@@ -1,0 +1,29 @@
+<form class="{{cssClass}} gear-form" autocomplete="off">
+  <header class="items-header">
+    <img class="item-img" src="{{item.img}}" data-edit="img" title="{{item.name}}" />
+    <div class="header-fields">
+      <input class="line-input name-input big" name="name" type="text" value="{{item.name}}" />
+      <div class="stat-line">{{system.statLine}}{{#if system.tags}} · {{system.tags}}{{/if}}{{#if system.traits}} · {{system.traits}}{{/if}}</div>
+    </div>
+  </header>
+  <section class="sheet-body single">
+    <div class="config-grid gear-grid">
+      <label>{{localize "TLC.Gear.Size"}}</label><input type="number" name="system.size" value="{{system.size}}" min="0" />
+      <label>{{localize "TLC.Gear.UsesMax"}}</label><input type="number" name="system.uses.max" value="{{system.uses.max}}" min="0" />
+      <label>{{localize "TLC.Gear.UsesSpent"}}</label><input type="number" name="system.uses.spent" value="{{system.uses.spent}}" min="0" />
+      <label>{{localize "TLC.Gear.Refill.Title"}}</label>
+      <select name="system.refill">{{selectOptions config.refill selected=system.refill localize=true}}</select>
+      <label>{{localize "TLC.Gear.Category.Title"}}</label>
+      <select name="system.category">{{selectOptions config.gearCategories selected=system.category localize=true}}</select>
+      <label>{{localize "TLC.Gear.Tags"}}</label><input type="text" name="system.tags" value="{{system.tags}}" placeholder="Firearm, Military*" />
+      <label>{{localize "TLC.Gear.Traits"}}</label><input type="text" name="system.traits" value="{{system.traits}}" placeholder="Near, Loud, Jams" />
+      <label>{{localize "TLC.Gear.Harm"}}</label><input type="number" name="system.harm" value="{{system.harm}}" min="0" />
+      <label>{{localize "TLC.Gear.Armor"}}</label><input type="number" name="system.armor" value="{{system.armor}}" min="0" />
+      <label>{{localize "TLC.Gear.Heal"}}</label><input type="number" name="system.heal" value="{{system.heal}}" min="0" />
+      <label>{{localize "TLC.Gear.Targets"}}</label><input type="number" name="system.targets" value="{{system.targets}}" min="0" />
+      <label>{{localize "TLC.Gear.Capacity"}}</label><input type="number" name="system.capacity" value="{{system.capacity}}" />
+    </div>
+    <p class="hint">{{localize "TLC.Gear.SheetHint"}}</p>
+    {{> "systems/tlc/templates/item/parts/description.hbs"}}
+  </section>
+</form>

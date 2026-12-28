@@ -1,0 +1,40 @@
+{
+  "_id": "KPNA3leT7COW5mTQ",
+  "_key": "!items!KPNA3leT7COW5mTQ",
+  "name": "Frag grenade",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "military",
+    "size": 1,
+    "uses": {
+      "spent": 0,
+      "max": 1
+    },
+    "refill": "expended",
+    "tags": "Military*",
+    "traits": "Harm 3, Near, Shred 2, Targets 3",
+    "harm": 3,
+    "armor": 0,
+    "heal": 0,
+    "targets": 3,
+    "capacity": 0,
+    "armorActive": false,
+    "description": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 9400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

@@ -1,0 +1,82 @@
+<form class="{{cssClass}} imprint-form" style="--imprint: {{system.color}};" autocomplete="off">
+  <header class="items-header">
+    <img class="item-img" src="{{item.img}}" data-edit="img" title="{{item.name}}" />
+    <div class="header-fields">
+      <input class="line-input name-input big" name="name" type="text" value="{{item.name}}" />
+      <input class="line-input wide" name="system.tagline" type="text" value="{{system.tagline}}" placeholder="{{localize 'TLC.Imprint.Tagline'}}" />
+    </div>
+  </header>
+  <div class="dot-rule"></div>
+
+  <nav class="sheet-tabs tabs" data-group="primary">
+    <a class="item" data-tab="main">{{localize "TLC.Imprint.Tabs.Setup"}}</a>
+    <a class="item" data-tab="abilities">{{localize "TLC.Ability.Plural"}}</a>
+    <a class="item" data-tab="description">{{localize "TLC.Description"}}</a>
+  </nav>
+
+  <section class="sheet-body">
+    <div class="tab" data-group="primary" data-tab="main">
+      <div class="imprint-setup">
+        <div class="panel">
+          <h3 class="panel-title">{{localize "TLC.Imprint.Rules"}}</h3>
+          <div class="config-grid">
+            <label>{{localize "TLC.Imprint.Color"}}</label><input type="color" name="system.color" value="{{system.color}}" />
+            <label>{{localize "TLC.Imprint.Token"}}</label><input type="text" name="system.token" value="{{system.token}}" placeholder="systems/tlc/ui/imprints/….webp" />
+            <label>{{localize "TLC.Imprint.GambitSet.Title"}}</label>
+            <select name="system.gambitSet">{{selectOptions config.gambitSetLabels selected=system.gambitSet localize=true}}</select>
+            <label>{{localize "TLC.Harm.TrackLabel"}}</label>
+            <select name="system.trackLabel">{{selectOptions config.trackLabels selected=system.trackLabel localize=true}}</select>
+            <label>{{localize "TLC.Harm.Size"}}</label><input type="number" name="system.harmMax" value="{{system.harmMax}}" min="1" />
+            <label>{{localize "TLC.Harm.TurningPointAfter"}}</label><input type="number" name="system.turningPoint" value="{{system.turningPoint}}" min="0" />
+            <label>{{localize "TLC.HardTruth.Title"}}</label><input type="checkbox" name="system.hardTruth" {{checked system.hardTruth}} />
+            <label>{{localize "TLC.Inventory.UsesSlots"}}</label><input type="checkbox" name="system.inventorySlots" {{checked system.inventorySlots}} />
+            <label>{{localize "TLC.Inventory.Base"}}</label><input type="number" name="system.inventoryBase" value="{{system.inventoryBase}}" min="0" />
+            <label>{{localize "TLC.Imprint.StartingHeroism"}}</label><input type="number" name="system.startingHeroism" value="{{system.startingHeroism}}" min="0" />
+            <label>{{localize "TLC.Imprint.InadequacyLabel"}}</label><input type="text" name="system.inadequacyLabel" value="{{system.inadequacyLabel}}" placeholder="{{localize 'TLC.Traveler.Inadequacy'}}" />
+            <label>{{localize "TLC.Imprint.Key"}}</label><input type="text" name="system.key" value="{{system.key}}" />
+            <label>{{localize "TLC.Imprint.TransformsInto"}}</label><input type="text" name="system.transformsInto" value="{{system.transformsInto}}" />
+            <label>{{localize "TLC.Content.Requires"}}</label><input type="text" name="system.requires" value="{{system.requires}}" />
+          </div>
+        </div>
+        <div class="panel">
+          <h3 class="panel-title">{{localize "TLC.Imprint.StartingGambits"}}</h3>
+          <ol class="gambit-list">
+            {{#each gambits}}
+              <li class="gambit {{#unless this.inSet}}off-set{{/unless}}">
+                {{tlcTrack key=(concat "system.gambits." this.key) value=this.value max=@root.config.gambitMax}}
+                <span class="gambit-label">{{this.label}}</span>
+              </li>
+            {{/each}}
+          </ol>
+        </div>
+        <div class="panel">
+          <h3 class="panel-title">{{localize "TLC.Heroism.GainTitle"}}</h3>
+          <textarea name="triggersText" rows="5" placeholder="{{localize 'TLC.Imprint.TriggersHint'}}">{{triggersText}}</textarea>
+          <h3 class="panel-title">{{localize "TLC.Inventory.Suggested"}}</h3>
+          <textarea name="system.starterItems" rows="3">{{system.starterItems}}</textarea>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab" data-group="primary" data-tab="abilities">
+      <div class="panel">
+        <h3 class="panel-title">{{localize "TLC.Ability.Plural"}}</h3>
+        <ol class="linked-list">
+          {{#each system.abilities}}
+            <li>
+              <a class="link-open" data-uuid="{{this.uuid}}"><i class="fas fa-star"></i> {{this.name}}</a>
+              {{#if @root.editable}}<a class="link-delete" data-uuid="{{this.uuid}}"><i class="fas fa-times"></i></a>{{/if}}
+            </li>
+          {{else}}
+            <li class="hint">—</li>
+          {{/each}}
+        </ol>
+        <p class="panel-note">{{localize "TLC.Imprint.DropAbilities"}}</p>
+      </div>
+    </div>
+
+    <div class="tab" data-group="primary" data-tab="description">
+      {{> "systems/tlc/templates/item/parts/description.hbs"}}
+    </div>
+  </section>
+</form>

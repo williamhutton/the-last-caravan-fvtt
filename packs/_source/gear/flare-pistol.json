@@ -1,0 +1,40 @@
+{
+  "_id": "CitapzejOH0kFdRP",
+  "_key": "!items!CitapzejOH0kFdRP",
+  "name": "Flare pistol",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "imprint",
+    "size": 1,
+    "uses": {
+      "spent": 0,
+      "max": 3
+    },
+    "refill": "normal",
+    "tags": "Firearm",
+    "traits": "Blinds, Frightens, Harm 1, Near",
+    "harm": 1,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>Suggested starting item: Lookout.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 3200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

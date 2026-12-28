@@ -1,0 +1,38 @@
+{
+  "_id": "YF8WBBaGVYiO53tC",
+  "_key": "!items!YF8WBBaGVYiO53tC",
+  "name": "Elevated Etiquette",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Lapdog",
+    "requires": "westwardBound",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 1
+    },
+    "per": "detour",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>Once per Detour, you can either:</p><ul><li>Improve food presentation to impress</li><li>Shame an NPC for poor manners to cancel trouble caused by a hostile enemy</li></ul>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

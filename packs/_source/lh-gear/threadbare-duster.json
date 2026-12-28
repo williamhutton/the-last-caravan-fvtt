@@ -1,0 +1,40 @@
+{
+  "_id": "wPwigDdIx5rjhMGO",
+  "_key": "!items!wPwigDdIx5rjhMGO",
+  "name": "Threadbare duster",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "basic",
+    "size": 2,
+    "uses": {
+      "spent": 0,
+      "max": 3
+    },
+    "refill": "expended",
+    "tags": "",
+    "traits": "When you spend heroism to gain +1d to Talk It Out or Take Aim, take +2d instead",
+    "harm": 0,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Personal Effects: Apparel</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

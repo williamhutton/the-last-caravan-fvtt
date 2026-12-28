@@ -1,0 +1,40 @@
+{
+  "_id": "v3DOW0VSrN4gjR8Q",
+  "_key": "!items!v3DOW0VSrN4gjR8Q",
+  "name": "Antique bolt-action rifle",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "military",
+    "size": 2,
+    "uses": {
+      "spent": 0,
+      "max": 3
+    },
+    "refill": "normal",
+    "tags": "Firearm",
+    "traits": "Far, Deals 1 harm for each 4, 5, or 6 rolled (up to 3 harm), Inconsistent",
+    "harm": 1,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Human Weapons: Firearms</b>.</p><p>The attack roller deals 1 harm; adjust by the dice as the trait says.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 8500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

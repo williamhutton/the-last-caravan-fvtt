@@ -1,0 +1,166 @@
+{
+  "_id": "dNGvjB7bYxRkJq2M",
+  "_key": "!actors!dNGvjB7bYxRkJq2M",
+  "name": "Rostrum Captain",
+  "type": "npc",
+  "img": "systems/tlc/ui/npcs/rostrum-captain.webp",
+  "system": {
+    "faction": "The Rostrum",
+    "tier": 4,
+    "health": {
+      "value": 0,
+      "max": 4
+    },
+    "armor": 0,
+    "inventorySize": 3,
+    "abilities": "",
+    "kind": "human",
+    "description": "<p>An idiosyncratic militia officer: survivalist, patriot, all grit.</p>"
+  },
+  "items": [
+    {
+      "_id": "0bGmvMgaenvRAvJ1",
+      "_key": "!actors.items!dNGvjB7bYxRkJq2M.0bGmvMgaenvRAvJ1",
+      "name": "Molotov cocktail",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "military",
+        "size": 1,
+        "uses": {
+          "spent": 0,
+          "max": 1
+        },
+        "refill": "expended",
+        "tags": "",
+        "traits": "Burning, Near, Shred 1, Targets 4",
+        "harm": 0,
+        "armor": 0,
+        "heal": 0,
+        "targets": 4,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "3E5bZhvlac5Lgkz7",
+      "_key": "!actors.items!dNGvjB7bYxRkJq2M.3E5bZhvlac5Lgkz7",
+      "name": "Sawed-off shotgun",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "military",
+        "size": 3,
+        "uses": {
+          "spent": 0,
+          "max": 2
+        },
+        "refill": "rare",
+        "tags": "Firearm",
+        "traits": "Close, Harm 2, Loud, Messy, Targets 2",
+        "harm": 2,
+        "armor": 0,
+        "heal": 0,
+        "targets": 2,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "nQQzhOReFVLwmIQB",
+      "_key": "!actors.items!dNGvjB7bYxRkJq2M.nQQzhOReFVLwmIQB",
+      "name": "Utility knife",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "basic",
+        "size": 2,
+        "uses": {
+          "spent": 0,
+          "max": 4
+        },
+        "refill": "normal",
+        "tags": "",
+        "traits": "Close, Clumsy, Harm 1",
+        "harm": 1,
+        "armor": 0,
+        "heal": 0,
+        "targets": 0,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 300,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Rostrum Captain",
+    "actorLink": false,
+    "texture": {
+      "src": "systems/tlc/ui/npcs/rostrum-captain-token.webp"
+    },
+    "disposition": -1,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

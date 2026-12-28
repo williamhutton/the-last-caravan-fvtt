@@ -1,0 +1,40 @@
+{
+  "_id": "o3Wr41ZSavQcbd5r",
+  "_key": "!items!o3Wr41ZSavQcbd5r",
+  "name": "Smoke grenade",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "military",
+    "size": 1,
+    "uses": {
+      "spent": 0,
+      "max": 1
+    },
+    "refill": "expended",
+    "tags": "Military*",
+    "traits": "Near, -1d to Near attacks",
+    "harm": 0,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 8400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

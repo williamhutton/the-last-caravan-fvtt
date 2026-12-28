@@ -1,0 +1,168 @@
+{
+  "_id": "lmJFTx0Qfl3AkBpk",
+  "_key": "!tables!lmJFTx0Qfl3AkBpk",
+  "name": "Movers and Shakers: Republic of St. Francis Characters",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>NPCs from the Major Factions. Use their goals and motivations to inspire custom Detours and Tolls.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "N37UOQ59k6vbn8T2",
+  "sort": 3700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "NFCukhtVoVP2uDrt",
+      "_key": "!tables.results!lmJFTx0Qfl3AkBpk.NFCukhtVoVP2uDrt",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "President Andrea Hernandez is trying to preserve the United States of America.",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "lPhBeAfh0q4inLfZ",
+      "_key": "!tables.results!lmJFTx0Qfl3AkBpk.lPhBeAfh0q4inLfZ",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Alien architect Ruden Miian won't let his people's pride destroy humanity.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "6eq8SedtF5xTRFHr",
+      "_key": "!tables.results!lmJFTx0Qfl3AkBpk.6eq8SedtF5xTRFHr",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "General Roland Duke trained under veteran officers, and wonders if he can win alone.",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "PenK7pDNMhCc4FkT",
+      "_key": "!tables.results!lmJFTx0Qfl3AkBpk.PenK7pDNMhCc4FkT",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Captain Leilana Tauaalo is keeping an army supplied while embattled by heart disease.",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "AhpFzEnB5CUVWFbl",
+      "_key": "!tables.results!lmJFTx0Qfl3AkBpk.AhpFzEnB5CUVWFbl",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Mayor Tim Benson got elected on “no news is good news.” Now he toils for clean water.",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "aTCT2t6gRa3QQ99x",
+      "_key": "!tables.results!lmJFTx0Qfl3AkBpk.aTCT2t6gRa3QQ99x",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Marine Betty Wong wants to run D&D for her fireteam in the field but has no dice.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

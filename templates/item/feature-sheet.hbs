@@ -1,0 +1,19 @@
+<form class="{{cssClass}} feature-form" autocomplete="off">
+  <header class="items-header">
+    <img class="item-img" src="{{item.img}}" data-edit="img" title="{{item.name}}" />
+    <div class="header-fields">
+      <input class="line-input name-input big" name="name" type="text" value="{{item.name}}" />
+      <div class="config-grid">
+        <label>{{localize "TLC.Feature.Kind.Title"}}</label>
+        <select name="system.kind">{{selectOptions config.featureKinds selected=system.kind localize=true}}</select>
+        <label>{{localize "TLC.Feature.Roll"}}</label><input type="number" name="system.roll" value="{{system.roll}}" min="0" max="6" />
+        <label>{{localize "TLC.Vehicle.WearBonus"}}</label><input type="number" name="system.wearBonus" value="{{system.wearBonus}}" />
+        <label>{{localize "TLC.Vehicle.StorageBonus"}}</label><input type="number" name="system.storageBonus" value="{{system.storageBonus}}" />
+        <label>{{localize "TLC.Feature.Restriction"}}</label><input type="text" name="system.restriction" value="{{system.restriction}}" />
+      </div>
+    </div>
+  </header>
+  <section class="sheet-body single">
+    {{> "systems/tlc/templates/item/parts/description.hbs"}}
+  </section>
+</form>

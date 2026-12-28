@@ -1,0 +1,106 @@
+{
+  "_id": "Wye5xNDFUEbnVTQv",
+  "_key": "!items!Wye5xNDFUEbnVTQv",
+  "name": "Leader",
+  "type": "imprint",
+  "img": "systems/tlc/ui/imprints/leader.webp",
+  "system": {
+    "requires": "westwardBound",
+    "key": "leader",
+    "tagline": "a bold and enthusiastic vanguard",
+    "color": "#e16d22",
+    "token": "systems/tlc/ui/imprints/leader-token.webp",
+    "gambitSet": "westward",
+    "gambits": {
+      "boss": 0,
+      "science": 0,
+      "drive": 0,
+      "fight": 1,
+      "harmonize": 0,
+      "lie": 0,
+      "rig": 0,
+      "search": 0,
+      "sneak": 0,
+      "aim": 0,
+      "talk": 0,
+      "distract": 0,
+      "teeth": 2,
+      "chase": 0,
+      "dig": 0,
+      "friends": 1,
+      "sniff": 0,
+      "bolt": 0,
+      "buttons": 0,
+      "understand": 0
+    },
+    "trackLabel": "fear",
+    "harmMax": 8,
+    "turningPoint": 4,
+    "hardTruth": false,
+    "inventorySlots": false,
+    "inventoryBase": 7,
+    "startingHeroism": 1,
+    "inadequacyLabel": "Misbehavior",
+    "triggers": [
+      "Face trouble head on",
+      "Suggest something obvious",
+      "Help another dog — and steal the spotlight"
+    ],
+    "abilities": [
+      {
+        "id": "7zpeC78cFhhMLFQ3",
+        "uuid": "Compendium.tlc.wb-abilities.Item.7zpeC78cFhhMLFQ3",
+        "name": "I Love Danger!",
+        "type": "ability"
+      },
+      {
+        "id": "Zh3pVHpKScVtLG58",
+        "uuid": "Compendium.tlc.wb-abilities.Item.Zh3pVHpKScVtLG58",
+        "name": "Back Off",
+        "type": "ability"
+      },
+      {
+        "id": "pAae7ETfLyqYoutM",
+        "uuid": "Compendium.tlc.wb-abilities.Item.pAae7ETfLyqYoutM",
+        "name": "Big Entrance",
+        "type": "ability"
+      },
+      {
+        "id": "cE0sljNFJgldcGc8",
+        "uuid": "Compendium.tlc.wb-abilities.Item.cE0sljNFJgldcGc8",
+        "name": "Chief's Down!",
+        "type": "ability"
+      },
+      {
+        "id": "9JGJg5VLyDFWIXvu",
+        "uuid": "Compendium.tlc.wb-abilities.Item.9JGJg5VLyDFWIXvu",
+        "name": "Pep Talk",
+        "type": "ability"
+      },
+      {
+        "id": "0WwgeDYeW2wkJY8i",
+        "uuid": "Compendium.tlc.wb-abilities.Item.0WwgeDYeW2wkJY8i",
+        "name": "Playtime Is Over",
+        "type": "ability"
+      }
+    ],
+    "transformsInto": "",
+    "starterItems": "",
+    "description": "<p>Show dog, service dog, or just a big dog — you're the star of the show, eager to help and ready to lead, even into danger.</p><i>Westward Bound</i> imprint. Dogs take fear instead of harm. Start with these 4 gambit dots and add 5 more (only one gambit may reach 3), choose 2 special abilities, a Misbehavior and a Calling."
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

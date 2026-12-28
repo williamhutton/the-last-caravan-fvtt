@@ -1,0 +1,103 @@
+{
+  "_id": "Ca1U5UczTsUCPsNi",
+  "_key": "!items!Ca1U5UczTsUCPsNi",
+  "name": "Lookout",
+  "type": "imprint",
+  "img": "systems/tlc/ui/imprints/lookout.webp",
+  "system": {
+    "requires": "",
+    "key": "lookout",
+    "tagline": "a farsighted hunter and scout",
+    "color": "#b4aac6",
+    "token": "systems/tlc/ui/imprints/lookout-token.webp",
+    "gambitSet": "standard",
+    "gambits": {
+      "boss": 0,
+      "science": 0,
+      "drive": 0,
+      "fight": 0,
+      "harmonize": 0,
+      "lie": 0,
+      "rig": 0,
+      "search": 2,
+      "sneak": 1,
+      "aim": 1,
+      "talk": 0,
+      "distract": 0,
+      "teeth": 0,
+      "chase": 0,
+      "dig": 0,
+      "friends": 0,
+      "sniff": 0
+    },
+    "trackLabel": "harm",
+    "harmMax": 8,
+    "turningPoint": 4,
+    "hardTruth": false,
+    "inventorySlots": true,
+    "inventoryBase": 7,
+    "startingHeroism": 1,
+    "inadequacyLabel": "",
+    "triggers": [
+      "Engage with a problem from a distance",
+      "Weigh in about how to proceed",
+      "Make a path or opening for others"
+    ],
+    "abilities": [
+      {
+        "id": "s8Ed0nL5u25KLmnx",
+        "uuid": "Compendium.tlc.abilities.Item.s8Ed0nL5u25KLmnx",
+        "name": "Deadeye",
+        "type": "ability"
+      },
+      {
+        "id": "x6F1S59ZETXNoE50",
+        "uuid": "Compendium.tlc.abilities.Item.x6F1S59ZETXNoE50",
+        "name": "Buddy",
+        "type": "ability"
+      },
+      {
+        "id": "qa5Os5mVEVesmtFj",
+        "uuid": "Compendium.tlc.abilities.Item.qa5Os5mVEVesmtFj",
+        "name": "Camouflage Strike",
+        "type": "ability"
+      },
+      {
+        "id": "iaCfq5xHHLKiQtbt",
+        "uuid": "Compendium.tlc.abilities.Item.iaCfq5xHHLKiQtbt",
+        "name": "Offroader",
+        "type": "ability"
+      },
+      {
+        "id": "Y0idacSRoMiIipV5",
+        "uuid": "Compendium.tlc.abilities.Item.Y0idacSRoMiIipV5",
+        "name": "Topographer",
+        "type": "ability"
+      },
+      {
+        "id": "387Pm8G4JgUMTiwT",
+        "uuid": "Compendium.tlc.abilities.Item.387Pm8G4JgUMTiwT",
+        "name": "Xenotourist",
+        "type": "ability"
+      }
+    ],
+    "transformsInto": "",
+    "starterItems": "Climbing gear, Collapsible hunting blind, Flare pistol, Regional maps, Synthetic scent lures, Waders",
+    "description": "<p>A Lookout finds the route to safety as easily as a target in the crosshairs. Play one if you want to clear the way.</p><p>Recommended first ability: <b>Deadeye</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

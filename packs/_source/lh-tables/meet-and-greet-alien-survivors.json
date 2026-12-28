@@ -1,0 +1,168 @@
+{
+  "_id": "WFIGe3teCxU9LNEB",
+  "_key": "!tables!WFIGe3teCxU9LNEB",
+  "name": "Meet and Greet: Alien Survivors",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>Behaviors and goals.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "k2M7K85scOfKwKjA",
+  "sort": 2500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "ufCDEEbnBSOxz5zW",
+      "_key": "!tables.results!WFIGe3teCxU9LNEB.ufCDEEbnBSOxz5zW",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Starving, wounded Aernians in rags hide, covering their children's mouths. They speak no English.",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "hLKgVn7bWRTWeIh4",
+      "_key": "!tables.results!WFIGe3teCxU9LNEB.hLKgVn7bWRTWeIh4",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "An alien dressed in a trenchcoat, mismatched boots, and a ski mask tries to purchase supplies from local vendors.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "MLd0cTvNeLhMAebQ",
+      "_key": "!tables.results!WFIGe3teCxU9LNEB.MLd0cTvNeLhMAebQ",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Delicious, strange smells waft from a temporary camp. Disguised Aernians stand guard. “We're not from here.”",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "zsHXqfmHoEgJ72k6",
+      "_key": "!tables.results!WFIGe3teCxU9LNEB.zsHXqfmHoEgJ72k6",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "In a town where aliens seem accepted, an alien historian is using Song to project shared memories onto a screen.",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "shl7lCpHQwwWmvnM",
+      "_key": "!tables.results!WFIGe3teCxU9LNEB.shl7lCpHQwwWmvnM",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Disguised aliens attempt to steal a huge quantity of food in the middle of the night. Alarms sound as they flee.",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "2eMn6bTxQAA0eDnQ",
+      "_key": "!tables.results!WFIGe3teCxU9LNEB.2eMn6bTxQAA0eDnQ",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Aernians imprisoned by suspicious humans break free, attack their jailors, and attempt escape.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

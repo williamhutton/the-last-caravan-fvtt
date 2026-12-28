@@ -1,0 +1,30 @@
+{
+  "_id": "GwcsM4HOCKskX48n",
+  "_key": "!items!GwcsM4HOCKskX48n",
+  "name": "Bald Tires",
+  "type": "feature",
+  "img": "systems/tlc/ui/actors/vehicle.svg",
+  "system": {
+    "kind": "major",
+    "roll": 2,
+    "wearBonus": 0,
+    "storageBonus": 0,
+    "restriction": "",
+    "description": "<p>The vehicle slides easily on water, snow, ice, or hills.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

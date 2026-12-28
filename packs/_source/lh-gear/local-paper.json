@@ -1,0 +1,40 @@
+{
+  "_id": "XqIM7CP3zFTekzyb",
+  "_key": "!items!XqIM7CP3zFTekzyb",
+  "name": "Local paper",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "basic",
+    "size": 1,
+    "uses": {
+      "spent": 0,
+      "max": 3
+    },
+    "refill": "expended",
+    "tags": "",
+    "traits": "Double the number of rumors gained",
+    "harm": 0,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Personal Effects: Stuff in a Car</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

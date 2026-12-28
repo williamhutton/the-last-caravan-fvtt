@@ -1,0 +1,40 @@
+{
+  "_id": "YKEho1EnCbSb1uBC",
+  "_key": "!items!YKEho1EnCbSb1uBC",
+  "name": "The First Songbook",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "alien",
+    "size": 2,
+    "uses": {
+      "spent": 0,
+      "max": 0
+    },
+    "refill": "unlimited",
+    "tags": "Alien*",
+    "traits": "This ancient copy of a precious Aernian religious text is highly sought by the Unity and the Throne.",
+    "harm": 0,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Alien Artifacts: Artifacts</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

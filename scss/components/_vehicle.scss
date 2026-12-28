@@ -1,0 +1,399 @@
+@use "../utils/variables" as v;
+
+.tlc.actor.vehicle {
+  --imprint: #e3ecb4;
+
+  .vehicle-form {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+
+  .vehicle-header {
+    .vehicle-title {
+      font-family: v.$font-title;
+      font-size: 40px;
+      line-height: 1;
+    }
+
+    .tagline {
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+  }
+
+  .gauges {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 10px;
+
+    .gauge {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      flex: 1;
+      text-align: center;
+
+      h4 {
+        font-size: 13px;
+        font-weight: 800;
+        text-transform: uppercase;
+      }
+
+      .gauge-note {
+        font-size: 10px;
+        color: v.$gray-dark;
+      }
+
+      .tlc-clock {
+        width: 76px;
+        height: 76px;
+      }
+
+      .mod-target {
+        font-size: 11px;
+        width: 100%;
+        text-align: center;
+      }
+    }
+
+    .fuel .fuel-track {
+      flex-direction: column-reverse;
+      flex-wrap: nowrap;
+
+      .pip:first-child {
+        border-color: v.$fuel-red;
+      }
+    }
+
+    .supply .supply-track {
+      flex-direction: column-reverse;
+      flex-wrap: nowrap;
+      gap: 1px;
+    }
+  }
+
+  .vehicle-grid {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 10px;
+    align-items: start;
+
+    .frames {
+      grid-row: span 2;
+    }
+  }
+
+  .frame-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    .frame {
+      margin-bottom: 4px;
+      font-size: 12px;
+
+      label {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        background: v.$ink;
+        color: v.$paper;
+        border-radius: 12px;
+        padding: 1px 8px;
+        text-transform: lowercase;
+      }
+
+      &.selected label {
+        background: var(--imprint);
+        color: v.$ink;
+        outline: 2px solid v.$ink;
+      }
+
+      .frame-stats {
+        display: block;
+        text-align: right;
+        font-size: 10px;
+        color: v.$gray-dark;
+      }
+    }
+  }
+
+  .frame-derived {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    margin: 6px 0;
+  }
+
+  .notebook {
+    background:
+      linear-gradient(90deg, transparent 28px, #e8a0a0 28px, #e8a0a0 29px, transparent 29px),
+      repeating-linear-gradient(v.$notebook 0 21px, v.$notebook-line 21px 22px);
+    border-color: v.$gray-2;
+
+    .hand-title {
+      font-family: v.$font-hand;
+      font-size: 24px;
+      font-weight: 700;
+      padding-left: 34px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+
+      .title-control {
+        margin-left: auto;
+        font-size: 12px;
+      }
+    }
+
+    .item-list {
+      padding-left: 34px;
+    }
+
+    .item-name,
+    .hand-input {
+      font-family: v.$font-hand;
+      font-size: 19px;
+      font-weight: 500;
+    }
+
+    .hand-input {
+      border: none;
+      background: transparent;
+      flex: 1;
+    }
+
+    .item {
+      border-bottom: none;
+    }
+  }
+
+  .pros-cons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 10px;
+
+    .pc-col:first-child {
+      border-right: 2px solid v.$ink;
+    }
+
+    .pc-col .item-list {
+      padding-left: 4px;
+    }
+
+    .pc-col:first-child .item-list {
+      padding-left: 34px;
+    }
+
+    .pc-col:last-child .hand-title {
+      padding-left: 8px;
+    }
+
+    .kind-tag {
+      font-size: 10px;
+      text-transform: uppercase;
+      color: v.$gray-dark;
+    }
+
+    .pc-buttons {
+      grid-column: 1 / -1;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      padding-left: 34px;
+      margin-top: 6px;
+      font-size: 12px;
+    }
+  }
+
+  .storage-panel,
+  .mods-panel {
+    grid-column: 2;
+  }
+
+  .road-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    align-items: start;
+  }
+
+  .noise-panel {
+    .noise-track .pip {
+      width: 26px;
+      height: 26px;
+    }
+
+    .toll {
+      font-size: 12px;
+      margin: 6px 0 0;
+    }
+  }
+
+  .travel-panel {
+    grid-column: 1 / -1;
+
+    .travel-buttons {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 6px;
+
+      button {
+        font-size: 11px;
+        line-height: 1.2;
+        padding: 6px 2px;
+        min-height: 42px;
+      }
+    }
+  }
+
+  .upkeep-steps {
+    font-size: 12px;
+    margin: 0 0 6px;
+    padding-left: 18px;
+  }
+
+  .crew-reset-panel .reset-buttons {
+    display: flex;
+    gap: 6px;
+
+    button {
+      flex: 1;
+    }
+  }
+
+  .crew-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    .crew {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 3px 0;
+      border-bottom: 1px solid v.$gray;
+
+      img {
+        width: 28px;
+        height: 28px;
+        border: 1px solid v.$ink;
+        object-fit: cover;
+      }
+
+      a.actor-open {
+        font-weight: 700;
+      }
+
+      .crew-stat {
+        font-size: 12px;
+      }
+
+      .crew-remove {
+        margin-left: auto;
+      }
+
+      &.worsening .crew-stat:first-of-type {
+        color: v.$bad;
+        font-weight: 800;
+      }
+    }
+  }
+
+  .passenger-table {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1.4fr 20px;
+    gap: 3px 6px;
+    align-items: center;
+    font-size: 12px;
+
+    .th {
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: v.$gray-dark;
+    }
+  }
+
+  .caravan-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 10px;
+    align-items: start;
+  }
+
+  .factions-panel {
+    background: #f1f7d3;
+
+    .faction-table {
+      display: grid;
+      grid-template-columns: 1fr 140px 44px 18px;
+      gap: 3px 6px;
+      align-items: center;
+      font-size: 12px;
+
+      .th {
+        font-size: 10px;
+        font-weight: 800;
+        text-transform: uppercase;
+      }
+
+      .faction-name {
+        display: flex;
+        gap: 4px;
+        align-items: center;
+      }
+
+      select {
+        font-size: 11px;
+      }
+    }
+
+    .token-boxes {
+      display: flex;
+      gap: 3px;
+
+      .pip {
+        display: inline-block;
+        width: 14px;
+        height: 14px;
+        border: 2px solid v.$ink;
+        background: v.$paper;
+        cursor: pointer;
+
+        &.active {
+          background: v.$ink-soft;
+        }
+      }
+    }
+
+    .token-note {
+      font-style: normal;
+      color: v.$ink;
+    }
+  }
+
+  .regions-panel {
+    .region-list {
+      list-style: none;
+      margin: 0;
+      padding: 0 0 0 34px;
+
+      li {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        height: 22px;
+      }
+
+      input[type="checkbox"] {
+        margin: 0;
+      }
+    }
+  }
+}

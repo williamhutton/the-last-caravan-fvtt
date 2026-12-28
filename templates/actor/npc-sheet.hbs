@@ -1,0 +1,48 @@
+<form class="{{cssClass}} npc-form" autocomplete="off">
+  <header class="sheet-header npc-header">
+    <img class="profile-img" src="{{actor.img}}" data-edit="img" title="{{actor.name}}" />
+    <div class="header-main">
+      <input class="line-input name-input big" name="name" type="text" value="{{actor.name}}" placeholder="{{localize 'TLC.Traveler.Name'}}" />
+      <div class="config-grid">
+        <label>{{localize "TLC.Npc.Faction"}}</label><input type="text" name="system.faction" value="{{system.faction}}" />
+        <label>{{localize "TLC.Npc.Kind.Title"}}</label>
+        <select name="system.kind">{{#each kinds}}<option value="{{this.key}}" {{#if this.selected}}selected{{/if}}>{{this.label}}</option>{{/each}}</select>
+        <label class="rollable" data-roll-type="resist" data-tier="{{system.tier}}" data-tooltip="{{localize 'TLC.Npc.ResistHint'}}">{{localize "TLC.Npc.Tier"}} <i class="fas fa-dice"></i></label>
+        <input type="number" name="system.tier" value="{{system.tier}}" min="0" />
+      </div>
+    </div>
+  </header>
+  <div class="dot-rule"></div>
+
+  <section class="sheet-body single">
+    <div class="npc-stats">
+      <div class="panel">
+        <h3 class="panel-title">{{localize "TLC.Npc.Health"}} <span class="title-note">{{system.health.left}}/{{system.health.max}}</span></h3>
+        {{tlcTrack key="system.health.value" value=system.health.value max=system.health.max shape="box" cls="health-track"}}
+        {{#if system.health.down}}<p class="warning">{{localize "TLC.Npc.Down"}}</p>{{/if}}
+        <div class="config-grid small">
+          <label>{{localize "TLC.Npc.HealthMax"}}</label><input type="number" name="system.health.max" value="{{system.health.max}}" min="0" />
+          <label>{{localize "TLC.Gear.Armor"}}</label><input type="number" name="system.armor" value="{{system.armor}}" min="0" />
+          <label>{{localize "TLC.Npc.Inventory"}}</label><input type="number" name="system.inventorySize" value="{{system.inventorySize}}" min="0" />
+        </div>
+      </div>
+      <div class="panel">
+        <h3 class="panel-title">{{localize "TLC.Npc.Abilities"}}</h3>
+        <textarea class="auto-grow" name="system.abilities">{{system.abilities}}</textarea>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h3 class="panel-title">{{localize "TLC.Npc.Items"}}
+        {{#if editable}}<a class="item-create title-control" data-type="gear"><i class="fas fa-plus"></i></a>{{/if}}
+      </h3>
+      {{> "systems/tlc/templates/actor/parts/gear-list.hbs" gear=gear owner="npc"}}
+      <p class="panel-note">{{localize "TLC.Npc.LootNote"}}</p>
+    </div>
+
+    <div class="panel notes-panel">
+      <h3 class="panel-title">{{localize "TLC.Description"}}</h3>
+      {{editor enrichedDescription target="system.description" button=true engine="prosemirror" editable=editable collaborate=false}}
+    </div>
+  </section>
+</form>

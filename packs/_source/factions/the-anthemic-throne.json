@@ -1,0 +1,48 @@
+{
+  "_id": "vYOicG9kTP9wgfrT",
+  "_key": "!actors!vYOicG9kTP9wgfrT",
+  "name": "The Anthemic Throne",
+  "type": "faction",
+  "img": "systems/tlc/ui/factions/the-anthemic-throne.webp",
+  "system": {
+    "tier": 4,
+    "side": "alien",
+    "major": true,
+    "rapport": -2,
+    "tokens": {
+      "value": 0,
+      "max": 2
+    },
+    "summary": "The Aernians' nationalist, militant wing: organized, desperate and ready for war.",
+    "goals": "Assimilate all alien communities to the Throne\nDestroy the Republic of Saint Francis and its army\nRebuild a world that supports the Aernian way of life",
+    "persons": "Seven-Times-Lauded Idar Iskanda\nOnce-Lauded Nemrion Nalem",
+    "assets": "The Bahanel Assassins\nFleet Remnants\nThe Throne Army",
+    "benefits": "<p><b>Determined.</b> Travelers have -1d to Talk It Out rolls with Throne NPCs.</p><p>The caravan starts the game at -2 rapport with the Throne.</p>",
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "The Anthemic Throne",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/tlc/ui/factions/the-anthemic-throne.webp"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

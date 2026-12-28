@@ -1,0 +1,62 @@
+{
+  "_id": "a8jBPQPaZNmHiCVT",
+  "_key": "!items!a8jBPQPaZNmHiCVT",
+  "name": "Blank Imprint",
+  "type": "imprint",
+  "img": "systems/tlc/ui/actors/character.svg",
+  "system": {
+    "requires": "",
+    "key": "custom",
+    "tagline": "",
+    "color": "#c9c2b0",
+    "token": "",
+    "gambitSet": "standard",
+    "gambits": {
+      "boss": 0,
+      "science": 0,
+      "drive": 0,
+      "fight": 0,
+      "harmonize": 0,
+      "lie": 0,
+      "rig": 0,
+      "search": 0,
+      "sneak": 0,
+      "aim": 0,
+      "talk": 0,
+      "distract": 0,
+      "teeth": 0,
+      "chase": 0,
+      "dig": 0,
+      "friends": 0,
+      "sniff": 0
+    },
+    "trackLabel": "harm",
+    "harmMax": 8,
+    "turningPoint": 4,
+    "hardTruth": false,
+    "inventorySlots": true,
+    "inventoryBase": 7,
+    "startingHeroism": 1,
+    "inadequacyLabel": "",
+    "triggers": [],
+    "abilities": [],
+    "transformsInto": "",
+    "starterItems": "",
+    "description": "<p>A blank imprint for homebrew: set its gambit list, starting dots, heroism triggers and track here, then drag special abilities onto its Abilities tab.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "_id": "ATZBmn7bYz5AmonM",
+  "_key": "!items!ATZBmn7bYz5AmonM",
+  "name": "Calming Presence",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Bandage",
+    "requires": "",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 2
+    },
+    "per": "encounter",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>Twice per Encounter, you may spend 1 heroism to <b>cancel psychological harm or consequence</b> on a teammate. Describe how you keep them from distress.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

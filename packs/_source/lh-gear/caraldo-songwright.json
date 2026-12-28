@@ -1,0 +1,40 @@
+{
+  "_id": "XRkQqUm2CeKu0c1R",
+  "_key": "!items!XRkQqUm2CeKu0c1R",
+  "name": "Caraldo songwright",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "alien",
+    "size": 1,
+    "uses": {
+      "spent": 0,
+      "max": 4
+    },
+    "refill": "rare",
+    "tags": "Alien*",
+    "traits": "Close, Harm 0, Stuns, As a Travel Action Harmonize With Alien Stuff to permanently add one trait: Bleeding, Pull, Push, or Harm +1",
+    "harm": 0,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Alien Weapons: Unique Weapons</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 7900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "_id": "HsOrbWBNfsTcC4iI",
+  "_key": "!items!HsOrbWBNfsTcC4iI",
+  "name": "Snout",
+  "type": "imprint",
+  "img": "systems/tlc/ui/imprints/snout.webp",
+  "system": {
+    "requires": "westwardBound",
+    "key": "snout",
+    "tagline": "a keen detective with sharp senses",
+    "color": "#b58966",
+    "token": "systems/tlc/ui/imprints/snout-token.webp",
+    "gambitSet": "westward",
+    "gambits": {
+      "boss": 0,
+      "science": 0,
+      "drive": 0,
+      "fight": 0,
+      "harmonize": 0,
+      "lie": 0,
+      "rig": 0,
+      "search": 0,
+      "sneak": 0,
+      "aim": 0,
+      "talk": 0,
+      "distract": 0,
+      "teeth": 0,
+      "chase": 0,
+      "dig": 0,
+      "friends": 0,
+      "sniff": 2,
+      "bolt": 1,
+      "buttons": 0,
+      "understand": 1
+    },
+    "trackLabel": "fear",
+    "harmMax": 8,
+    "turningPoint": 4,
+    "hardTruth": false,
+    "inventorySlots": false,
+    "inventoryBase": 7,
+    "startingHeroism": 1,
+    "inadequacyLabel": "Misbehavior",
+    "triggers": [
+      "Go on the hunt",
+      "Analyze what your senses are telling you",
+      "Show another dog the way"
+    ],
+    "abilities": [
+      {
+        "id": "9gpNXJhz4bs5AN95",
+        "uuid": "Compendium.tlc.wb-abilities.Item.9gpNXJhz4bs5AN95",
+        "name": "The Hunt Is On!",
+        "type": "ability"
+      },
+      {
+        "id": "WfLCNdL0eTTdgAXX",
+        "uuid": "Compendium.tlc.wb-abilities.Item.WfLCNdL0eTTdgAXX",
+        "name": "Biggest Fish I Ever Saw",
+        "type": "ability"
+      },
+      {
+        "id": "IZ4NO4SIRag7nW5o",
+        "uuid": "Compendium.tlc.wb-abilities.Item.IZ4NO4SIRag7nW5o",
+        "name": "Canine Messenger Service",
+        "type": "ability"
+      },
+      {
+        "id": "WGwQPuABnxsQNwQB",
+        "uuid": "Compendium.tlc.wb-abilities.Item.WGwQPuABnxsQNwQB",
+        "name": "Dig Dig Dig",
+        "type": "ability"
+      },
+      {
+        "id": "1lk37cjyL0pi9uFH",
+        "uuid": "Compendium.tlc.wb-abilities.Item.1lk37cjyL0pi9uFH",
+        "name": "What Is That?",
+        "type": "ability"
+      },
+      {
+        "id": "DMAAFouDPa97AVND",
+        "uuid": "Compendium.tlc.wb-abilities.Item.DMAAFouDPa97AVND",
+        "name": "Zero In",
+        "type": "ability"
+      }
+    ],
+    "transformsInto": "",
+    "starterItems": "",
+    "description": "<p>You've got a nose and eyes for everything. There are secrets to be found, whether important clues, dangerous enemies, or tasty snacks.</p><i>Westward Bound</i> imprint. Dogs take fear instead of harm. Start with these 4 gambit dots and add 5 more (only one gambit may reach 3), choose 2 special abilities, a Misbehavior and a Calling."
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

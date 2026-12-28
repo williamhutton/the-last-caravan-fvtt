@@ -1,0 +1,21 @@
+<form class="{{cssClass}} clock-form" autocomplete="off">
+  <header class="sheet-header clock-header">
+    <input class="line-input name-input big clock-name" name="name" type="text" value="{{actor.name}}" placeholder="{{localize 'TLC.Clock.Name'}}" />
+    <div class="clock-big">
+      {{tlcClock system.progress.value system.progress.max key="system.progress.value"}}
+    </div>
+    <div class="clock-controls">
+      <a class="clock-untick" data-tooltip="{{localize 'TLC.Clock.Untick'}}"><i class="fas fa-minus"></i></a>
+      <a class="clock-tick" data-tooltip="{{localize 'TLC.Clock.Tick'}}"><i class="fas fa-plus"></i></a>
+      <a class="clock-clear" data-tooltip="{{localize 'TLC.Clock.Clear'}}"><i class="fas fa-rotate-left"></i></a>
+    </div>
+    <div class="clock-info">
+      <span>{{system.progress.value}} / </span>
+      <select name="system.progress.max" data-dtype="Number">{{selectOptions config.clockSizes selected=system.progress.max}}</select>
+    </div>
+    <p class="hint">{{localize "TLC.Clock.ImageHint"}}</p>
+  </header>
+  <section class="sheet-body single">
+    {{editor enrichedDescription target="system.description" button=true engine="prosemirror" editable=editable collaborate=false}}
+  </section>
+</form>

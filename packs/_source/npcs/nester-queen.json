@@ -1,0 +1,45 @@
+{
+  "_id": "RFXOpTQ9XHPYMwoQ",
+  "_key": "!actors!RFXOpTQ9XHPYMwoQ",
+  "name": "Nester Queen",
+  "type": "npc",
+  "img": "systems/tlc/ui/npcs/nester-queen.webp",
+  "system": {
+    "faction": "",
+    "tier": 1,
+    "health": {
+      "value": 0,
+      "max": 8
+    },
+    "armor": 1,
+    "inventorySize": 0,
+    "abilities": "Call Nesters\nChameleon Shift\nHypnotic Iridescent Wings\nPoison Spit",
+    "kind": "creature",
+    "description": "<p>A grizzly-sized winged Nester that controls others of its kind.</p>"
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Nester Queen",
+    "actorLink": false,
+    "texture": {
+      "src": "systems/tlc/ui/npcs/nester-queen-token.webp"
+    },
+    "disposition": -1,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 1600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

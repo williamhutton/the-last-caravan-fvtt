@@ -1,0 +1,168 @@
+{
+  "_id": "LgK6wXhnb6DXbB6q",
+  "_key": "!tables!LgK6wXhnb6DXbB6q",
+  "name": "Pedal to the Metal: Discovery",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "k2M7K85scOfKwKjA",
+  "sort": 2300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "LMj6XVjkifdVJYiF",
+      "_key": "!tables.results!LgK6wXhnb6DXbB6q.LMj6XVjkifdVJYiF",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A local who's got all the news (2 rumors)",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "CsGVqClSjTyQQ7oK",
+      "_key": "!tables.results!LgK6wXhnb6DXbB6q.CsGVqClSjTyQQ7oK",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Inspiring vista (each traveler gains 1 heroism)",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "DEJfSsCPxpd92IIq",
+      "_key": "!tables.results!LgK6wXhnb6DXbB6q.DEJfSsCPxpd92IIq",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Weird new road-trip friends (a passenger or safe escort)",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "emmaaFWgjVa8vflB",
+      "_key": "!tables.results!LgK6wXhnb6DXbB6q.emmaaFWgjVa8vflB",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Alien crafting parts",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "kOIL7h1KLtBA371M",
+      "_key": "!tables.results!LgK6wXhnb6DXbB6q.kOIL7h1KLtBA371M",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A damaged Military Vehicle",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "dAV09Za8B7yVXTn8",
+      "_key": "!tables.results!LgK6wXhnb6DXbB6q.dAV09Za8B7yVXTn8",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Broadcast device (deliver one message anywhere)",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

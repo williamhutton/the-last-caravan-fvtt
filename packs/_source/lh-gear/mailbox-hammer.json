@@ -1,0 +1,40 @@
+{
+  "_id": "znivL2fG6zyXMrqE",
+  "_key": "!items!znivL2fG6zyXMrqE",
+  "name": "Mailbox hammer",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "military",
+    "size": 4,
+    "uses": {
+      "spent": 0,
+      "max": 3
+    },
+    "refill": "expended",
+    "tags": "Melee",
+    "traits": "Close, Harm 3, Targets 2",
+    "harm": 3,
+    "armor": 0,
+    "heal": 0,
+    "targets": 2,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Human Weapons: Improvised Weapons</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 9500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

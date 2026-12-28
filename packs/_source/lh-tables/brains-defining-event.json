@@ -1,0 +1,168 @@
+{
+  "_id": "kaZBvfkbobEbAd2P",
+  "_key": "!tables!kaZBvfkbobEbAd2P",
+  "name": "Brains: Defining Event",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>Roll a defining event and take the linked philosophy, or mix and match.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "H9MH92ZrpZztozhB",
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "vurGT3kNWEzixTcY",
+      "_key": "!tables.results!kaZBvfkbobEbAd2P.vurGT3kNWEzixTcY",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A determined lead researcher led us down a strange path.",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "5BUxqvgB8i9C1yG2",
+      "_key": "!tables.results!kaZBvfkbobEbAd2P.5BUxqvgB8i9C1yG2",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A high-security government contract showed us terrifying secrets.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "H9FDrBBa1ELrRHYq",
+      "_key": "!tables.results!kaZBvfkbobEbAd2P.H9FDrBBa1ELrRHYq",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "We were doctors brought in to save soldiers and examine alien bodies.",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "D0GpKwB9aDVq8OTC",
+      "_key": "!tables.results!kaZBvfkbobEbAd2P.D0GpKwB9aDVq8OTC",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "The invasion ended our retirement — folks need to know the truth.",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "LSAnHDpuqbFxc7bj",
+      "_key": "!tables.results!kaZBvfkbobEbAd2P.LSAnHDpuqbFxc7bj",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "An alien encounter years before the invasion shook us all.",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "pPL68hGkwzdmqNNA",
+      "_key": "!tables.results!kaZBvfkbobEbAd2P.pPL68hGkwzdmqNNA",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "We're the top members of a subreddit, secret club, or thinktank.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

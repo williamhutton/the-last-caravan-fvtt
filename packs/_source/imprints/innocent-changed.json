@@ -1,0 +1,97 @@
+{
+  "_id": "g6gHK5kK42ochsUl",
+  "_key": "!items!g6gHK5kK42ochsUl",
+  "name": "Innocent (Changed)",
+  "type": "imprint",
+  "img": "systems/tlc/ui/imprints/innocentChanged.webp",
+  "system": {
+    "requires": "",
+    "key": "innocentChanged",
+    "tagline": "a changed person with unlocked potential",
+    "color": "#c56f88",
+    "token": "systems/tlc/ui/imprints/innocentChanged-token.webp",
+    "gambitSet": "standard",
+    "gambits": {
+      "boss": 0,
+      "science": 0,
+      "drive": 0,
+      "fight": 0,
+      "harmonize": 0,
+      "lie": 0,
+      "rig": 0,
+      "search": 0,
+      "sneak": 0,
+      "aim": 0,
+      "talk": 0,
+      "distract": 0,
+      "teeth": 0,
+      "chase": 0,
+      "dig": 0,
+      "friends": 0,
+      "sniff": 0
+    },
+    "trackLabel": "harm",
+    "harmMax": 8,
+    "turningPoint": 4,
+    "hardTruth": false,
+    "inventorySlots": true,
+    "inventoryBase": 7,
+    "startingHeroism": 1,
+    "inadequacyLabel": "",
+    "triggers": [
+      "Show a traveler you're not the person you used to be",
+      "Live your new truth",
+      "Face danger alone"
+    ],
+    "abilities": [
+      {
+        "id": "8kNfGmkZHZjnVoVi",
+        "uuid": "Compendium.tlc.abilities.Item.8kNfGmkZHZjnVoVi",
+        "name": "Try and Keep Up",
+        "type": "ability"
+      },
+      {
+        "id": "sXREVGK1AAE5hqCd",
+        "uuid": "Compendium.tlc.abilities.Item.sXREVGK1AAE5hqCd",
+        "name": "I Hear the Music",
+        "type": "ability"
+      },
+      {
+        "id": "WZQF4oE3l433sQDu",
+        "uuid": "Compendium.tlc.abilities.Item.WZQF4oE3l433sQDu",
+        "name": "Symbol of Endurance",
+        "type": "ability"
+      },
+      {
+        "id": "EMlgCuoLCOut6Zx4",
+        "uuid": "Compendium.tlc.abilities.Item.EMlgCuoLCOut6Zx4",
+        "name": "Had To Be Done",
+        "type": "ability"
+      },
+      {
+        "id": "fAjJHJfDq2nrcOTF",
+        "uuid": "Compendium.tlc.abilities.Item.fAjJHJfDq2nrcOTF",
+        "name": "No Heroes Here",
+        "type": "ability"
+      }
+    ],
+    "transformsInto": "",
+    "starterItems": "",
+    "description": "<p>The mature form of the Innocent. When the Hard Truth Track fills: keep equipment, harm and description; move gambit dots from gambits you no longer have to others of your choice; choose as many special abilities from this sheet as you had before; and write a New Truth.</p><p>If this imprint doesn't fit who the traveler has become, they may take a fresh imprint instead and add the heroism trigger <i>Live your New Truth</i>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

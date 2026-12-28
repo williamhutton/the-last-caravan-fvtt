@@ -1,0 +1,40 @@
+{
+  "_id": "7hhtxrANT9Hs8x8j",
+  "_key": "!items!7hhtxrANT9Hs8x8j",
+  "name": "Wallet picture",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "basic",
+    "size": 1,
+    "uses": {
+      "spent": 0,
+      "max": 0
+    },
+    "refill": "unlimited",
+    "tags": "",
+    "traits": "+1d to rolls that directly help you locate the pictured person",
+    "harm": 0,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Personal Effects: Sentimental Items</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

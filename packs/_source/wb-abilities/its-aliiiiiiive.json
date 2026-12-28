@@ -1,0 +1,38 @@
+{
+  "_id": "Q8rSlWeHgZ2LbDZz",
+  "_key": "!items!Q8rSlWeHgZ2LbDZz",
+  "name": "It's Aliiiiiiive!",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Gizmo",
+    "requires": "westwardBound",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 1
+    },
+    "per": "detour",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>Once per Detour, either:</p><ul><li>Make a clearly dead machine function again.</li><li>Create a makeshift defibrillator and bring a recently-dead being back to life, healing 1 fear. They are incapacitated until the end of this Detour.</li></ul>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "_id": "xr4Pv04My2xD0CZq",
+  "_key": "!items!xr4Pv04My2xD0CZq",
+  "name": "Rifle",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "basic",
+    "size": 2,
+    "uses": {
+      "spent": 0,
+      "max": 3
+    },
+    "refill": "normal",
+    "tags": "Firearm",
+    "traits": "Far, Harm 2",
+    "harm": 2,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

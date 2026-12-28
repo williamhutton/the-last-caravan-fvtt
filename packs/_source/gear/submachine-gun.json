@@ -1,0 +1,40 @@
+{
+  "_id": "ngtxYBj9gGzEq4TF",
+  "_key": "!items!ngtxYBj9gGzEq4TF",
+  "name": "Submachine gun",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "military",
+    "size": 3,
+    "uses": {
+      "spent": 0,
+      "max": 3
+    },
+    "refill": "normal",
+    "tags": "Firearm, Military*",
+    "traits": "Harm 2, Near, Targets 2",
+    "harm": 2,
+    "armor": 0,
+    "heal": 0,
+    "targets": 2,
+    "capacity": 0,
+    "armorActive": false,
+    "description": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 9500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

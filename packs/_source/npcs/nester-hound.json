@@ -1,0 +1,45 @@
+{
+  "_id": "dCQ5HePeNBsYMkqu",
+  "_key": "!actors!dCQ5HePeNBsYMkqu",
+  "name": "Nester Hound",
+  "type": "npc",
+  "img": "systems/tlc/ui/npcs/nester-hound.webp",
+  "system": {
+    "faction": "",
+    "tier": 1,
+    "health": {
+      "value": 0,
+      "max": 5
+    },
+    "armor": 0,
+    "inventorySize": 0,
+    "abilities": "Climb Walls\nLong Serrated Tongue\nSedative Chemical in Bite\nWings (Female Only)",
+    "kind": "creature",
+    "description": "<p>A vicious bred hunting companion with an oil-slick exoskeleton. Many have gone feral.</p>"
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Nester Hound",
+    "actorLink": false,
+    "texture": {
+      "src": "systems/tlc/ui/npcs/nester-hound-token.webp"
+    },
+    "disposition": -1,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 1500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

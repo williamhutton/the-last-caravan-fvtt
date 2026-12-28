@@ -1,0 +1,40 @@
+{
+  "_id": "v4K8DoA7DBfV9rH9",
+  "_key": "!items!v4K8DoA7DBfV9rH9",
+  "name": "Wandering Gardener",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "alien",
+    "size": 6,
+    "uses": {
+      "spent": 0,
+      "max": 0
+    },
+    "refill": "unlimited",
+    "tags": "Alien*, Programming*",
+    "traits": "This android can fully tend up to 5 acres of plant life by itself.",
+    "harm": 0,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Alien Artifacts: Artifacts</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

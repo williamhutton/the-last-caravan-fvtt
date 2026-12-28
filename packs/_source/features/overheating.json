@@ -1,0 +1,30 @@
+{
+  "_id": "4wxscgK9j2jTI1J8",
+  "_key": "!items!4wxscgK9j2jTI1J8",
+  "name": "Overheating",
+  "type": "feature",
+  "img": "systems/tlc/ui/actors/vehicle.svg",
+  "system": {
+    "kind": "major",
+    "roll": 5,
+    "wearBonus": 0,
+    "storageBonus": 0,
+    "restriction": "",
+    "description": "<p>At increased speeds, the vehicle may overheat and potentially damage itself.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

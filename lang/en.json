@@ -1,0 +1,663 @@
+{
+  "TYPES": {
+    "Actor": {
+      "traveler": "Traveler",
+      "vehicle": "Vehicle",
+      "npc": "NPC",
+      "faction": "Faction",
+      "clock": "Clock"
+    },
+    "Item": {
+      "imprint": "Imprint",
+      "ability": "Special Ability",
+      "gear": "Item",
+      "feature": "Vehicle Pro / Con / Mod"
+    }
+  },
+  "TLC": {
+    "Settings": {
+      "LostHighway": {
+        "Name": "Lost Highway content",
+        "Hint": "Offer material from the Lost Highway sourcebook: the four alien imprints (Singer, Survivor, Veil, Verdant), the Calling line on traveler sheets, the inventory-table items, and the rollable tables. Off: those compendiums are hidden and the imprints aren't offered."
+      },
+      "WestwardBound": {
+        "Name": "Westward Bound imprints",
+        "Hint": "Offer the eight dog (and cat) imprints from Westward Bound: Big Fella, Bounder, Freak, Gizmo, Lapdog, Leader, Snout and Cat, with their Fear Track, Westward Bound gambits (including Bolt & Chase, Push Buttons and Understand Complexity), Misbehavior and Calling. Off: those compendiums are hidden and the imprints aren't offered."
+      }
+    },
+    "Content": {
+      "Requires": "Requires setting"
+    },
+    "Scene": {
+      "StartingName": "The Road"
+    },
+    "Notes": "Notes",
+    "Description": "Description",
+    "Sheet": {
+      "Traveler": "Traveler Sheet",
+      "Vehicle": "Vehicle Sheet",
+      "Npc": "NPC Sheet",
+      "Faction": "Faction Sheet",
+      "Clock": "Clock Sheet",
+      "Item": "The Last Caravan Item Sheet"
+    },
+    "Tabs": {
+      "Traveler": "Traveler",
+      "Abilities": "Abilities",
+      "Inventory": "Inventory",
+      "Notes": "Notes",
+      "Vehicle": "Vehicle",
+      "Road": "The Road",
+      "Caravan": "Caravan"
+    },
+    "Item": {
+      "New": "New {type}",
+      "Show": "Show in chat",
+      "Edit": "Edit",
+      "Delete": "Delete"
+    },
+    "Errors": {
+      "LinkMissing": "Could not find {name}.",
+      "LinkExists": "That ability is already linked.",
+      "NoVehiclePermission": "You don't have permission to change that vehicle."
+    },
+
+    "Gambits": {
+      "Title": "Gambits",
+      "Gambit": "Gambit",
+      "GoodBoiNote": "If a situation calls for a gambit not listed, decide with the Atlas whether one of your unique gambits fits.",
+      "boss": "Be the Boss",
+      "science": "Do Science",
+      "drive": "Drive a Car",
+      "fight": "Fight Under Pressure",
+      "harmonize": "Harmonize With Alien Stuff",
+      "lie": "Lie & Trick",
+      "rig": "Rig & Repair Stuff",
+      "search": "Search & Survey",
+      "sneak": "Sneak Around",
+      "aim": "Take Aim",
+      "talk": "Talk It Out",
+      "distract": "Distract & Impair",
+      "teeth": "Bare Your Teeth",
+      "chase": "Chase & Catch",
+      "dig": "Dig Up & Drag",
+      "friends": "Make Friends",
+      "sniff": "Sniff Out",
+      "bolt": "Bolt & Chase",
+      "buttons": "Push Buttons",
+      "understand": "Understand Complexity"
+    },
+    "GambitHints": {
+      "boss": "Intimidate, take control, assert dominance.",
+      "science": "Understand and work with complex systems.",
+      "drive": "Swerve, chase, escape or get somewhere fast.",
+      "fight": "Gritty close-quarters combat, with fists, tools or guns.",
+      "harmonize": "Use alien technology by feel, without understanding it.",
+      "lie": "Deceive others or lure them into a trap.",
+      "rig": "Make machines work, repair them, or build something new.",
+      "search": "Find things and learn a place; track and scavenge.",
+      "sneak": "Stay out of sight, or take things unnoticed.",
+      "aim": "Land a shot or a throw on a target.",
+      "talk": "Negotiate, build trust, gain favors and information.",
+      "distract": "Use ploys, traps or desperation to impede an enemy or pull them off course.",
+      "teeth": "Prove to any creature from any world that you're the top dog.",
+      "chase": "Bound over obstacles and catch hold with strong jaws.",
+      "dig": "Unearth what is buried and drag it out.",
+      "friends": "Win folks over with sheer likeability.",
+      "sniff": "Follow the traces everything leaves behind.",
+      "bolt": "Defy gravity and inertia: leap, sprint, or catch hold with vigor and speed.",
+      "buttons": "From the door flap to the car ignition, you've figured out how things work.",
+      "understand": "Theorize about complex hypotheticals, understand cultures and practices, or do complicated math."
+    },
+
+    "Imprint": {
+      "Choose": "— Choose an imprint —",
+      "Edit": "Edit imprint",
+      "Tagline": "an insightful friend and caretaker",
+      "Rules": "Imprint rules",
+      "Color": "Sheet color",
+      "Token": "Token image",
+      "StartingHeroism": "Starting heroism",
+      "InadequacyLabel": "Inadequacy label",
+      "Key": "Key",
+      "TransformsInto": "Transforms into (key)",
+      "StartingGambits": "Starting gambit dots",
+      "TriggersHint": "One heroism trigger per line",
+      "DropAbilities": "Drag special abilities here to link them. Picking this imprint on a traveler adds them.",
+      "Tabs": { "Setup": "Setup" },
+      "GambitSet": {
+        "Title": "Gambit list",
+        "standard": "Standard (11 gambits)",
+        "innocent": "Innocent",
+        "goodboi": "Good Boi",
+        "westward": "Westward Bound (dogs)"
+      }
+    },
+    "Inadequacy": {
+      "regret": "Regret",
+      "recklessness": "Recklessness",
+      "fear": "Fear",
+      "detachment": "Detachment",
+      "blame": "Blame"
+    },
+    "Traveler": {
+      "Name": "Name",
+      "Age": "Age",
+      "Background": "Background",
+      "Look": "Look",
+      "Inadequacy": "Inadequacy",
+      "Calling": "Calling",
+      "CallingHint": "Lost Highway: a gut reaction that pulls you out of yourself to help others — the opposite of your inadequacy. See the Calling tables.",
+      "NewTruth": "New Truth",
+      "NewTruthHint": "Who you have become",
+      "TrackConfig": "Track settings",
+      "Unlink": "Leave this vehicle",
+      "NoVehicle": "Drag this traveler onto a vehicle sheet to join its caravan."
+    },
+
+    "Harm": {
+      "Harm": "Harm",
+      "Fear": "Fear",
+      "Stable": "stable",
+      "Worsening": "worsening",
+      "Brave": "brave",
+      "Terrified": "terrified",
+      "TurningPoint": "turning point",
+      "Size": "Track size",
+      "TurningPointAfter": "Turning point after",
+      "TrackLabel": "Track",
+      "Dead": "{name}'s Harm Track is full. They are dead.",
+      "DeadTitle": "Harm Track full",
+      "FearFull": "{name}'s Fear Track is full. They flee, permanently.",
+      "FearFullTitle": "Fear Track full"
+    },
+    "HardTruth": {
+      "Title": "Hard Truth",
+      "Remove": "Remove 1",
+      "RemoveHint": "Any traveler may spend 2 heroism at any time to remove 1 hard truth.",
+      "Transform": "Transform",
+      "Note": "You may take hard truth instead of harm. When the track is full, transform into a mature traveler.",
+      "Full": "{name}'s Hard Truth Track is full. Time to transform.",
+      "NoTarget": "No transformed imprint found in the Imprints compendium.",
+      "TransformChoose": "Choose {n} special abilities from the new sheet.",
+      "TransformDots": "Reassign {n} gambit dots from gambits you no longer have.",
+      "TransformTruth": "Write your New Truth in Notes, and describe the scenes that show the change.",
+      "NoPayer": "No other traveler you control has 2 heroism to spend.",
+      "Paid": "Removed 1 hard truth from {name}."
+    },
+    "Heroism": {
+      "Title": "Heroism",
+      "SpendTitle": "Spend HEROISM to:",
+      "GainTitle": "Gain HEROISM when you:",
+      "Bonus": "Extra heroism spaces",
+      "GainHint": "Click to mark this trigger and gain 1 heroism",
+      "Gained": "+{n} heroism",
+      "Spent": "−{n} heroism",
+      "AtMax": "Heroism is at its maximum.",
+      "NotEnough": "{name} doesn't have enough heroism.",
+      "TriggerReason": "Trigger: {trigger}",
+      "Trigger": {
+        "Faction": "Aid a faction",
+        "Inadequacy": "Make things worse because of your inadequacy"
+      },
+      "Spend": {
+        "Item": "Find a useful item",
+        "ItemText": "Finds a useful item. Name what you need; the Atlas decides what you find.",
+        "Die": "Gain +1d to any gambit roll",
+        "Harm": "Increase harm (limit 2/gambit roll)"
+      }
+    },
+    "Status": {
+      "None": "—",
+      "Undaunted": "Undaunted",
+      "Shattered": "Shattered"
+    },
+    "TurningPoint": {
+      "Title": "Turning Point",
+      "Hint": "Roll a d6: on a 6 you are Undaunted, otherwise you Shatter.",
+      "RollHint": "A Turning Point is a single d6 and cannot be modified. 6: Undaunted (+1d to all rolls this phase). Otherwise: Shattered (your inadequacy takes over for the phase).",
+      "Prompt": "{name} has crossed the turning point. Roll the Turning Point now?",
+      "UndauntedText": "They rise to the challenge: +1d to all rolls for the rest of this phase.",
+      "ShatteredText": "Their inadequacy takes over for the rest of this phase. They can only make gambit rolls that fit it.",
+      "Counselor": "{name} has Crisis Counselor: they gain 2 heroism."
+    },
+    "Advance": {
+      "Title": "Advance",
+      "When": "When you enter a new Region, choose one:",
+      "Gambit": "Add a dot to one gambit",
+      "Ability": "Gain a special ability from your imprint",
+      "Harm": "Clear your Harm Track",
+      "Fear": "Clear your Fear Track",
+      "Button": "Advance",
+      "Prompt": "Choose your Advance benefit.",
+      "gambitHint": "Click a gambit's dots to add the new dot.",
+      "abilityHint": "Mark the new special ability on the Abilities tab.",
+      "harmHint": "Track cleared.",
+      "Choices": "Each traveler gains one Advance benefit: a gambit dot, a special ability, or a cleared Harm Track."
+    },
+    "Ability": {
+      "Plural": "Special Abilities",
+      "Chosen": "{n} chosen",
+      "Chosen1": "Chosen",
+      "AddCustom": "Add a special ability (write in one from another imprint, or your own)",
+      "CrossImprint": "Once per traveler you may take a special ability from another imprint (not the Innocent or Good Boi). Drag it from the compendium.",
+      "Toggle": "Chosen / not chosen",
+      "Empty": "Pick an imprint to list its special abilities.",
+      "Imprint": "Imprint",
+      "UsesMax": "Uses",
+      "HeroismBonus": "Heroism spaces",
+      "InventoryBonus": "Inventory slots",
+      "ArmorBonus": "Armor",
+      "Trigger": "Extra heroism trigger",
+      "Per": {
+        "Title": "Per",
+        "none": "—",
+        "encounter": "Encounter",
+        "detour": "Detour",
+        "phase": "Phase",
+        "travel": "Travel Phase",
+        "region": "Region"
+      }
+    },
+    "Reset": {
+      "Title": "New scene",
+      "Crew": "Reset the crew",
+      "encounter": "New Encounter",
+      "detour": "New Detour",
+      "phase": "New Phase",
+      "travel": "New Travel Phase",
+      "region": "New Region",
+      "Hint": "Clears ability uses of that frequency. A new phase also clears Undaunted / Shattered; a new Encounter clears armor in use.",
+      "Done": "{scope}: crew reset."
+    },
+    "Inventory": {
+      "Title": "Inventory",
+      "Slots": "{used} / {max} slots",
+      "Over": "Your backpack is over capacity.",
+      "Note": "Clothes, supply and fuel don't take up slots. Using an item marks one use; it then works for the rest of that Encounter.",
+      "Suggested": "Suggested starting items",
+      "Base": "Base slots",
+      "Bonus": "Extra slots",
+      "UsesSlots": "Uses inventory slots",
+      "SlotlessNote": "No inventory slots: just add what you carry. Treat items as one-off effects that reward creativity — a good item gives +2d to a fitting gambit, deals an extra fear, or adds ticks to a clock (Westward Bound p. 19)."
+    },
+    "Gear": {
+      "Add": "Add an item",
+      "Item": "Item",
+      "Size": "Size",
+      "SizeHint": "Inventory slots this item takes",
+      "Uses": "Uses",
+      "UsesMax": "Uses (0 = unlimited)",
+      "UsesSpent": "Uses spent",
+      "TagsTraits": "Tags & traits",
+      "Tags": "Tags",
+      "Traits": "Traits",
+      "Harm": "Harm",
+      "Armor": "Armor",
+      "Heal": "Heal",
+      "Targets": "Targets",
+      "Capacity": "Inventory capacity +",
+      "HarmN": "Harm {n}",
+      "ArmorN": "Armor {n}",
+      "HealN": "Heal {n}",
+      "Attack": "Attack with this",
+      "ArmorToggle": "Wear this Encounter (uses one use)",
+      "Use": "Use (mark a use)",
+      "UseNote": "Usable for the rest of this Encounter.",
+      "HealNote": "Removes {n} harm.",
+      "ToVehicle": "Stow in the vehicle",
+      "Empty": "Nothing here yet.",
+      "Destroyed": "{name} is used up and destroyed (E).",
+      "OutOfUses": "{name} is out of uses until refilled.",
+      "SheetHint": "Tags marked * need Crafting Knowledge to craft or modify. Uses 0 means unlimited.",
+      "Refill": {
+        "Title": "Refill",
+        "Action": "Refill one use",
+        "normal": "Refillable",
+        "rare": "Rare (R): needs unique stock",
+        "expended": "Expended (E): destroyed after the last use",
+        "unlimited": "Unlimited"
+      },
+      "Category": {
+        "Title": "Category",
+        "basic": "Basic",
+        "imprint": "Imprint",
+        "uncommon": "Uncommon",
+        "rare": "Rare",
+        "alien": "Alien",
+        "military": "Military"
+      }
+    },
+    "Clock": {
+      "Plural": "Clocks",
+      "Add": "Add a clock",
+      "Name": "Clock name",
+      "Size": "Segments",
+      "Empty": "No clocks. Slow Projects and personal goals go here.",
+      "DefaultName": "New clock",
+      "Tick": "Add a tick",
+      "Untick": "Remove a tick",
+      "Clear": "Clear",
+      "ImageHint": "Click a segment to fill up to it; right-click to remove a tick. The token image follows the clock for 4, 6, 8, 10 and 12 segments."
+    },
+
+    "Vehicle": {
+      "Title": "VEHICLE",
+      "Tagline": "where we're going, we need wheels",
+      "Origin": "Origin",
+      "Fuel": "Fuel",
+      "FuelBurn": "Burn {n} per Upkeep",
+      "Wear": "Wear",
+      "WearNote": "Full: the vehicle is destroyed.",
+      "Destroyed": "Destroyed",
+      "Repair": "Repair",
+      "RepairNote": "Full: remove 1 wear.",
+      "RepairDone": "Repair clock filled: 1 wear removed.",
+      "Modification": "Modification",
+      "ModTarget": "Mod being built",
+      "ModDone": "Modification clock filled: add {mod}.",
+      "Supply": "Supply",
+      "SupplyNeed": "Upkeep needs {n}",
+      "Seats": "Seats",
+      "Storage": "Storage",
+      "StorageNote": "Vehicle storage usually stays with the car on Detours.",
+      "WearBonus": "Wear clock +",
+      "StorageBonus": "Storage +",
+      "SeatBonus": "Seats +",
+      "RepairSize": "Repair clock size",
+      "ModSize": "Mod clock size",
+      "FrameStats": "Seats {seats} · Storage {storage} · Wear {wear} · Fuel {fuel}",
+      "Pros": "Pros",
+      "Cons": "Cons",
+      "Con": "Con",
+      "Mods": "Mods",
+      "ModsNote": "Work on a Vehicle advances the Modification clock; when it fills, add a mod or a pro, or remove a con.",
+      "Passengers": "Passengers",
+      "Passenger": "The passenger",
+      "PassengersNote": "Each passenger costs ½ supply per Upkeep (rounded up) and can add +1d to one gambit each Travel Phase.",
+      "GiveTo": "Give to a traveler",
+      "Frame": {
+        "Title": "Frame",
+        "compact": "Compact",
+        "peopleMover": "People-mover",
+        "truck": "Truck",
+        "offroader": "Offroader",
+        "military": "Military"
+      }
+    },
+    "Feature": {
+      "Roll": "Table roll (d6)",
+      "Restriction": "Restriction",
+      "Kind": {
+        "Title": "Kind",
+        "pro": "Pro",
+        "major": "Major issue",
+        "minor": "Minor issue",
+        "mod": "Mod"
+      }
+    },
+    "Inspect": {
+      "Title": "Inspect vehicle",
+      "Button": "Inspect",
+      "Prompt": "Roll for pros and cons. A starting vehicle always has 3 cons.",
+      "Found": "Found vehicle",
+      "Starting": "Starting vehicle",
+      "Good": "Anything good?",
+      "Busted": "Anything busted?",
+      "Result": "{pros} pros, {cons} cons",
+      "NoPack": "The Vehicle Pros, Cons & Mods compendium is missing.",
+      "Nothing": "Nothing notable."
+    },
+    "Region": {
+      "Title": "Current Region",
+      "Name": "Region",
+      "NoiseIncrease": "Noise Increase",
+      "WayOut": "Way Out",
+      "WayOutDone": "Way Out found",
+      "ExtraDetours": "The Way Out is found: each further Detour in this Region adds 2 noise.",
+      "Visited": "Regions \"Visited\""
+    },
+    "Noise": {
+      "Title": "Noise",
+      "Tolls": "Tolls at this noise",
+      "Quiet": "The caravan draws no attention.",
+      "Detour": {
+        "0": "no effect on the place",
+        "1": "minor effect, or contact with a faction",
+        "2": "an effect, or drew a major faction's attention",
+        "3": "major effect, or angered a major faction"
+      },
+      "Toll": {
+        "1": "an unexpected meeting or ominous sign",
+        "2": "a threatening encounter or impediment",
+        "3": "a dangerous circumstance or powerful demand",
+        "4": "a desperate pursuit or brutal storm",
+        "5": "a deadly trap or forceful redirection"
+      }
+    },
+    "Travel": {
+      "Phase": "Travel Phase",
+      "Left": "{left} of {max} actions left",
+      "PassengerDice": "Passenger dice left this phase: {n}",
+      "Extra": "Buy an extra action",
+      "ExtraHint": "The caravan can take an additional Travel Action by spending 1 supply or 1 fuel.",
+      "Pay": "Pay with",
+      "CantPay": "Not enough {what}.",
+      "Reset": "New Travel Phase",
+      "NoActions": "No Travel Actions left this phase. Buy an extra one with supply or fuel.",
+      "NoCrew": "No travelers in this caravan. Drag travelers onto the vehicle sheet.",
+      "NoneSelected": "Select at least one traveler.",
+      "MaxRollers": "Up to {n} travelers roll.",
+      "ResupplyGain": "Each 6 gains 1",
+      "VehicleHint": "Expend any components the Atlas requires before rolling.",
+      "PassengerHurt": "the passenger is harmed, lost or exhausted",
+      "PassengerHelped": "a passenger helped",
+      "LieLowResult": "Noise reduced by {n}.",
+      "ResupplyResult": "Gained {n} {what}.",
+      "ResupplyCapped": "The track is full; the rest is lost unless you have room elsewhere.",
+      "ProjectFailTick": "Every roller failed. Even failure teaches something: 1 tick.",
+      "RecoverWho": "Who recovers?",
+      "Caretaker": "A Caretaker is helping (+1)",
+      "CaretakerNote": "Caretaker: 1 extra harm cured.",
+      "Recovered": "{name} heals {n} harm",
+      "Action": {
+        "lieLow": "Lie Low",
+        "recover": "Recover",
+        "resupply": "Resupply",
+        "project": "Work on a Slow Project",
+        "vehicle": "Work on a Vehicle"
+      },
+      "Hint": {
+        "lieLow": "Up to two travelers roll to be stealthy or cover their tracks. Remove 1 noise for each traveler who rolls at least one 6.",
+        "recover": "Choose one member of the caravan: they heal 2 harm.",
+        "resupply": "Up to three travelers roll to find what you need. Each 6 rolled gains 1 supply or 1 fuel.",
+        "project": "Up to two travelers roll on a Slow Project's clock. 4-5: 1 tick, 6: 2, critical: 3. If everyone fails, 1 tick anyway.",
+        "vehicle": "One traveler rolls Rig & Repair on the vehicle's Repair or Modification clock."
+      }
+    },
+    "Upkeep": {
+      "Title": "Upkeep Phase",
+      "Run": "Run Upkeep",
+      "Done": "Upkeep complete",
+      "Step1": "Add noise (0-3 for the Detour, plus the Region's Noise Increase).",
+      "Step2": "Spend fuel equal to the caravan's fuel burn; Advance if the Way Out is found.",
+      "Step3": "Consume supply: {n} this time.",
+      "Step4": "Worsen: travelers past the turning point take 1 harm.",
+      "Noise": "Noise",
+      "DetourNoise": "The Detour's effect",
+      "Fuel": "Fuel & Advance",
+      "FuelSpend": "Fuel to spend (have {have})",
+      "Advance": "Advance to a new Region",
+      "NextRegion": "Next Region",
+      "NoWayOut": "Mark the Way Out found on The Road tab to Advance.",
+      "Supply": "Supply",
+      "SupplySpend": "Supply to consume (have {have}; {passengers} passengers)",
+      "Worsen": "Worsen",
+      "ApplyWorsen": "Apply worsening harm",
+      "NoiseResult": "Noise +{n} → {total}.",
+      "FuelResult": "Spent {n} fuel ({left} left).",
+      "FuelShort": "Not enough fuel: need {n}, have {have}. Leave a vehicle behind or stop until you Resupply.",
+      "Advanced": "The caravan Advances. Noise drops to 0.",
+      "SupplyResult": "Consumed {n} supply ({left} left).",
+      "Hungry": "Not enough supply! Consecutive hungry Upkeeps: {n}. Everyone takes {n} harm.",
+      "HungerStreak": "Hungry Upkeeps in a row: {n}",
+      "HungerHarm": "{n} harm from hunger",
+      "Worsened": "1 harm (worsening)",
+      "CrossedTurningPoint": "crossed the turning point: roll a Turning Point",
+      "NotOwner": "not updated (you don't own this traveler); apply hunger and worsening by hand",
+      "ExtraDetourNoise": "The Way Out is found but you stayed: remember +2 noise for each extra Detour.",
+      "Remind": {
+        "GreatCDs": "Great CDs: one traveler picks a song and gains 1 heroism.",
+        "Camper": "Built-in Camper: heal 1 harm from, or give 1 heroism to, a member of the caravan.",
+        "BrokenWindow": "Broken Window: whoever sits by it takes 1 harm."
+      }
+    },
+    "Caravan": {
+      "Title": "Caravan",
+      "Hook": "Caravan hook",
+      "Crew": "Travelers",
+      "CrewEmpty": "Drag travelers here to add them to the caravan.",
+      "Missing": "(actor missing)",
+      "Type": {
+        "Title": "Caravan type",
+        "kin": "Kin",
+        "brains": "Brains",
+        "vets": "Vets"
+      }
+    },
+    "Rapport": {
+      "Title": "Rapport",
+      "2": "cooperative",
+      "1": "curious",
+      "0": "indifferent",
+      "-1": "wary",
+      "-2": "hostile"
+    },
+    "Faction": {
+      "Plural": "Factions",
+      "DefaultName": "Faction",
+      "Tokens": "Tokens",
+      "Major": "Major faction",
+      "Summary": "In one line",
+      "Goals": "Goals",
+      "Persons": "Persons",
+      "Assets": "Assets",
+      "Benefits": "Benefits",
+      "ClashHint": "Faction clash: 1d per Tier, +1d for expertise, +1d for situational advantage; a faction token adds or removes 2d.",
+      "TokenSpend": "Spend a faction token (once per Region) to",
+      "Token": {
+        "Cache": "Find a cache of faction-specific items",
+        "Aid": "Call for aid",
+        "Expert": "Make use of a crafting expert",
+        "Access": "Gain access to faction leaders & locations"
+      },
+      "Side": {
+        "Title": "Side",
+        "human": "Human",
+        "alien": "Alien",
+        "other": "Other"
+      }
+    },
+    "Npc": {
+      "Faction": "Faction",
+      "Tier": "Tier",
+      "ResistHint": "Roll Tier d6 to shake off Blinds, Stuns, Frightens, Burning or Bleeding: any 6 ignores it.",
+      "Health": "Health",
+      "HealthMax": "Health",
+      "Down": "Out of the fight.",
+      "Inventory": "Inventory size",
+      "Abilities": "Abilities",
+      "Items": "Inventory",
+      "LootNote": "After an Encounter, give the travelers 1 item from fallen foes; a Search & Survey roll can find more.",
+      "Kind": {
+        "Title": "Kind",
+        "human": "Human",
+        "alien": "Alien",
+        "creature": "Creature"
+      }
+    },
+
+    "Roll": {
+      "Title": "Roll",
+      "Button": "Roll",
+      "Roll": "Roll",
+      "TypeLabel": "Roll",
+      "Strength": "Gambit strength",
+      "HeroismDiceLabel": "Heroism for +1d each",
+      "HeroismHave": "have {n}",
+      "HeroismHint": "Heroism to spend for +1d each",
+      "PassengerHint": "A passenger helps (+1d, separate die; a 1 means they're hurt)",
+      "ShatteredWarning": "Shattered: only roll gambits that fit your inadequacy.",
+      "Passenger": "A passenger helps",
+      "PassengerLeft": "{n} left this phase",
+      "OtherDice": "Other dice",
+      "OtherDiceHint": "(abilities, other travelers' heroism; may be negative)",
+      "Note": "Note",
+      "Rolling": "Rolling",
+      "ZeroDice": "2d6, keep lowest",
+      "ZeroDiceNote": "No dots: rolled two dice and kept the lower.",
+      "HeroismDice": "{n} heroism spent for dice",
+      "UndauntedDie": "+1d Undaunted",
+      "PassengerHelps": "{name} helps.",
+      "PassengerHurt": "{name} rolled a 1: harmed, lost or exhausted.",
+      "NeedTraveler": "Pick a traveler to roll a Turning Point.",
+      "TierN": "Tier {n}",
+      "DiceHint": "Roll the 'Gambit strength' number of dice with no interpretation.",
+      "Type": {
+        "gambit": "Gambit",
+        "attack": "Attack",
+        "clock": "Gambit on a clock",
+        "turningPoint": "Turning Point",
+        "resist": "Enemy resists an effect",
+        "clash": "Faction clash",
+        "dice": "Plain dice"
+      },
+      "Outcome": {
+        "critical": "Critical success!",
+        "criticalText": "Better than you could have hoped.",
+        "success": "Success",
+        "successText": "You get it done.",
+        "trouble": "Success with trouble",
+        "troubleText": "You do it, but something goes wrong. The Atlas picks the trouble.",
+        "bad": "Big trouble",
+        "badText": "It didn't go your way, and something else goes wrong on top of it."
+      },
+      "Attack": {
+        "Weapon": "Weapon",
+        "NoWeapons": "No items with Harm",
+        "NoWeapon": "Choose an item with a Harm trait.",
+        "MarkUse": "Expend a use",
+        "HeroismHarm": "Heroism for +1 harm",
+        "HeroismHarmHint": "max {n}, spent only on a hit",
+        "Depleted": "{name} has no uses left.",
+        "Deals": "Deals {n} harm.",
+        "CritDouble": "(critical: double damage)",
+        "ExtraHarm": "(+{n} from heroism)",
+        "Miss": "The attack fails."
+      },
+      "Clock": {
+        "Personal": "Traveler clocks",
+        "World": "Clocks",
+        "Target": "Clock",
+        "None": "— don't apply —",
+        "Apply": "Apply ticks",
+        "Hint": "4-5: 1 tick, 6: 2 ticks, critical: 3 ticks.",
+        "Applied": "+{n} ticks to {name} ({value}/{max}).",
+        "Ticks": "{n} ticks."
+      },
+      "Resist": {
+        "Ignored": "The enemy shakes it off.",
+        "Affected": "The effect takes hold.",
+        "Hint": "Roll the enemy's faction Tier in d6. Any 6 ignores Blinds, Stuns, Frightens, Burning or Bleeding."
+      },
+      "Clash": {
+        "SideA": "Faction A",
+        "SideB": "Faction B",
+        "Wins": "{name} wins",
+        "Tie": "Tie: both suffer trouble, neither succeeds",
+        "Count": "{hits} successes, {sixes} sixes",
+        "Hint": "1d per Tier, +1d expertise, +1d situational advantage. A faction token adds or removes 2d. 4-6 counts; ties go to more 6s."
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "_id": "dMY7AMWhpetqBmn9",
+  "_key": "!items!dMY7AMWhpetqBmn9",
+  "name": "Damaged Radio",
+  "type": "feature",
+  "img": "systems/tlc/ui/actors/vehicle.svg",
+  "system": {
+    "kind": "minor",
+    "roll": 4,
+    "wearBonus": 0,
+    "storageBonus": 0,
+    "restriction": "",
+    "description": "<p>This vehicle's radio doesn't function; you can't use it to listen to signals or play music with it.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

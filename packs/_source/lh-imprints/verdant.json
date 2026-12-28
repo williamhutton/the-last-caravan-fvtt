@@ -1,0 +1,103 @@
+{
+  "_id": "veQxJ5rqp4G72VjX",
+  "_key": "!items!veQxJ5rqp4G72VjX",
+  "name": "Verdant",
+  "type": "imprint",
+  "img": "systems/tlc/ui/imprints/verdant.webp",
+  "system": {
+    "requires": "lostHighway",
+    "key": "verdant",
+    "tagline": "an alien naturalist and wildwalker",
+    "color": "#54b4a8",
+    "token": "systems/tlc/ui/imprints/verdant-token.webp",
+    "gambitSet": "standard",
+    "gambits": {
+      "boss": 0,
+      "science": 1,
+      "drive": 0,
+      "fight": 0,
+      "harmonize": 2,
+      "lie": 0,
+      "rig": 0,
+      "search": 1,
+      "sneak": 0,
+      "aim": 0,
+      "talk": 0,
+      "distract": 0,
+      "teeth": 0,
+      "chase": 0,
+      "dig": 0,
+      "friends": 0,
+      "sniff": 0
+    },
+    "trackLabel": "harm",
+    "harmMax": 8,
+    "turningPoint": 4,
+    "hardTruth": false,
+    "inventorySlots": true,
+    "inventoryBase": 7,
+    "startingHeroism": 1,
+    "inadequacyLabel": "",
+    "triggers": [
+      "Use the natural world to your advantage",
+      "Focus on a plant or animal in a high-stakes situation",
+      "Express strong feelings about a plant, animal, or landscape"
+    ],
+    "abilities": [
+      {
+        "id": "H0gFfmRB1HAavphj",
+        "uuid": "Compendium.tlc.lh-abilities.Item.H0gFfmRB1HAavphj",
+        "name": "That Reminds Me",
+        "type": "ability"
+      },
+      {
+        "id": "Zmm1zK9CjcB0iwh4",
+        "uuid": "Compendium.tlc.lh-abilities.Item.Zmm1zK9CjcB0iwh4",
+        "name": "Behemoth",
+        "type": "ability"
+      },
+      {
+        "id": "RwyXosHHgxACUIB7",
+        "uuid": "Compendium.tlc.lh-abilities.Item.RwyXosHHgxACUIB7",
+        "name": "Buncha Little Guys in There",
+        "type": "ability"
+      },
+      {
+        "id": "Bb9bBVpcGVxuDp1V",
+        "uuid": "Compendium.tlc.lh-abilities.Item.Bb9bBVpcGVxuDp1V",
+        "name": "I Assure You, It's Edible",
+        "type": "ability"
+      },
+      {
+        "id": "cVfDfMKIvTiaUEnz",
+        "uuid": "Compendium.tlc.lh-abilities.Item.cVfDfMKIvTiaUEnz",
+        "name": "Tune Over a New Leaf",
+        "type": "ability"
+      },
+      {
+        "id": "R36jB6PYCTdAkdG4",
+        "uuid": "Compendium.tlc.lh-abilities.Item.R36jB6PYCTdAkdG4",
+        "name": "You Must Ask the Roots",
+        "type": "ability"
+      }
+    ],
+    "transformsInto": "",
+    "starterItems": "",
+    "description": "<p>An alien imprint from <i>Lost Highway</i>. The Verdant carried Aern's beauty across the abyss and will preserve the natural world by any means necessary.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

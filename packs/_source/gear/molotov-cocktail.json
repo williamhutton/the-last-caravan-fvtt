@@ -1,0 +1,40 @@
+{
+  "_id": "2azHEhxRztpkMDmb",
+  "_key": "!items!2azHEhxRztpkMDmb",
+  "name": "Molotov cocktail",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "military",
+    "size": 1,
+    "uses": {
+      "spent": 0,
+      "max": 1
+    },
+    "refill": "expended",
+    "tags": "",
+    "traits": "Burning, Near, Shred 1, Targets 4",
+    "harm": 0,
+    "armor": 0,
+    "heal": 0,
+    "targets": 4,
+    "capacity": 0,
+    "armorActive": false,
+    "description": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 9700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

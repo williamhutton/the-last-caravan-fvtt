@@ -1,0 +1,168 @@
+{
+  "_id": "DqX12Fs6JGAgXmnE",
+  "_key": "!tables!DqX12Fs6JGAgXmnE",
+  "name": "Pedal to the Metal: Republic of St. Francis",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>Behaviors and goals.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "k2M7K85scOfKwKjA",
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "ZVZua5nbxwJm0dBl",
+      "_key": "!tables.results!DqX12Fs6JGAgXmnE.ZVZua5nbxwJm0dBl",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A chugging airplane flies overhead every day, dropping pamphlets. “America has not died. She is further west.”",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "KYqKdwFruV8B3lWn",
+      "_key": "!tables.results!DqX12Fs6JGAgXmnE.KYqKdwFruV8B3lWn",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A small recon team in a camouflaged military vehicle have set up a listening station and know safe routes.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "8DXUycwQrjmmMQx9",
+      "_key": "!tables.results!DqX12Fs6JGAgXmnE.8DXUycwQrjmmMQx9",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "An armored van is by the side of the road, handing out food to those who need it. “From the Republic's stores.”",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "lstFbKCXeCdcduEq",
+      "_key": "!tables.results!DqX12Fs6JGAgXmnE.lstFbKCXeCdcduEq",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Soldiers on motorcycles escort fifty civilian vehicles west to the Republic, recruiting combat-age young people.",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "dtGapwmgcEAoKdNs",
+      "_key": "!tables.results!DqX12Fs6JGAgXmnE.dtGapwmgcEAoKdNs",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Military vehicles escort a famous pre-war politician to a diplomatic negotiation with local city-states.",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "Dowwmlpyz6BycD9s",
+      "_key": "!tables.results!DqX12Fs6JGAgXmnE.Dowwmlpyz6BycD9s",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "An alien position is besieged by a veteran army of Saint Francis soldiers. Both sides are eager for information.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

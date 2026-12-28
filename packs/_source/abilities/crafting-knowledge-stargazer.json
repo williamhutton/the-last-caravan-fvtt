@@ -1,0 +1,38 @@
+{
+  "_id": "hZrvCvMVtZWeWMRI",
+  "_key": "!items!hZrvCvMVtZWeWMRI",
+  "name": "Crafting Knowledge (Stargazer)",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Stargazer",
+    "requires": "",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "per": "",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>Choose a type of knowledge: <b>Alien</b>, <b>Military</b>, or <b>Programming</b>. You can now craft items with this tag. You may take this ability again and choose a different type.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

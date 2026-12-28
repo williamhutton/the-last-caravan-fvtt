@@ -1,0 +1,40 @@
+{
+  "_id": "9oLqHWhqiCxc1lJq",
+  "_key": "!items!9oLqHWhqiCxc1lJq",
+  "name": "LiDAR contact lenses",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "uncommon",
+    "size": 0,
+    "uses": {
+      "spent": 0,
+      "max": 3
+    },
+    "refill": "expended",
+    "tags": "Programming*",
+    "traits": "Far, Sense all living creatures",
+    "harm": 0,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Utilities: Tech</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 6300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

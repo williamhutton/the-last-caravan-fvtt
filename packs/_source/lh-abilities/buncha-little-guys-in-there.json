@@ -1,0 +1,38 @@
+{
+  "_id": "RwyXosHHgxACUIB7",
+  "_key": "!items!RwyXosHHgxACUIB7",
+  "name": "Buncha Little Guys in There",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Verdant",
+    "requires": "lostHighway",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "per": "",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>You maintain a unique alien Micro-Ecosystem you can carry with you (2/2R). With the Atlas, determine its nature and choose two traits for it (core book p. 75). The Micro-Ecosystem replenishes 1 use when you enter a new Region.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

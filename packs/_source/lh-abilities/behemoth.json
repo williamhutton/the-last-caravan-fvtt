@@ -1,0 +1,38 @@
+{
+  "_id": "Zmm1zK9CjcB0iwh4",
+  "_key": "!items!Zmm1zK9CjcB0iwh4",
+  "name": "Behemoth",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Verdant",
+    "requires": "lostHighway",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 1
+    },
+    "per": "region",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>Once per Region, spend 5 heroism to summon an enormous creature from your homeworld. The creature has Health 11, Armor 1, and will help you with any task it can comprehend until the beginning of the next Travel Phase.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

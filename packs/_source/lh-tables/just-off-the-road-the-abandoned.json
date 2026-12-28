@@ -1,0 +1,168 @@
+{
+  "_id": "Q1ubbvT6mfIGR8Qq",
+  "_key": "!tables!Q1ubbvT6mfIGR8Qq",
+  "name": "Just Off the Road: The Abandoned",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>Behaviors and goals.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "k2M7K85scOfKwKjA",
+  "sort": 1500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "bLVjyEkPaA1mK3Z8",
+      "_key": "!tables.results!Q1ubbvT6mfIGR8Qq.bLVjyEkPaA1mK3Z8",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A lone crab-person staggers along the side of the highway, using a road sign as a walking stick.",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "DYT966bxk6c23i8a",
+      "_key": "!tables.results!Q1ubbvT6mfIGR8Qq.DYT966bxk6c23i8a",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Ek-ik-mak protect a temporary birthing chamber in an indoor pool or cistern, and will negotiate before shooting.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "IT3dlcZnxYBFTu7K",
+      "_key": "!tables.results!Q1ubbvT6mfIGR8Qq.IT3dlcZnxYBFTu7K",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Curious Ek-ik-mak attempt first contact with species they perceive as intelligent: cats, dogs, ravens, and wolves.",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "IThBBE4duGJSGoN3",
+      "_key": "!tables.results!Q1ubbvT6mfIGR8Qq.IThBBE4duGJSGoN3",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A hitchhiking Ek-ik-mak using a dry erase board and marker offers food and muscle in exchange for a ride.",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "LKc4R7UcgKMMyYw8",
+      "_key": "!tables.results!Q1ubbvT6mfIGR8Qq.LKc4R7UcgKMMyYw8",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Traveling Ek-ik-mak with camouflaged shells suddenly whirl and attack another faction near their path.",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "yVWzmZCSoq2yeydl",
+      "_key": "!tables.results!Q1ubbvT6mfIGR8Qq.yVWzmZCSoq2yeydl",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Ek-ik-mak deserters driving a stolen pickup truck see you as a threat and pursue.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

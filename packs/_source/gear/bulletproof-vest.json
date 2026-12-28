@@ -1,0 +1,40 @@
+{
+  "_id": "CRxv2hHOafW4v7Fh",
+  "_key": "!items!CRxv2hHOafW4v7Fh",
+  "name": "Bulletproof vest",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "rare",
+    "size": 2,
+    "uses": {
+      "spent": 0,
+      "max": 4
+    },
+    "refill": "expended",
+    "tags": "Military*",
+    "traits": "Armor 1",
+    "harm": 0,
+    "armor": 1,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 6700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

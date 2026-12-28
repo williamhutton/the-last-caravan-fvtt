@@ -1,0 +1,168 @@
+{
+  "_id": "OXmDyeYJEcW93Rgv",
+  "_key": "!tables!OXmDyeYJEcW93Rgv",
+  "name": "Pedal to the Metal: Anthemic Throne",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>Behaviors and goals.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "k2M7K85scOfKwKjA",
+  "sort": 1900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "ekjXfOxepT6cPuEQ",
+      "_key": "!tables.results!OXmDyeYJEcW93Rgv.ekjXfOxepT6cPuEQ",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Two Throne couriers on a tandem plinth zoom over the snow. They'll avoid a fight if they can.",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "K6D0P8Fd7DC1YcP0",
+      "_key": "!tables.results!OXmDyeYJEcW93Rgv.K6D0P8Fd7DC1YcP0",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Throne engineers are using human electrical grids to set up a communication system for superior officers.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "12sB1JsOYYyYypdV",
+      "_key": "!tables.results!OXmDyeYJEcW93Rgv.12sB1JsOYYyYypdV",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Jumpy Throne deserters are hunkering down and scouring areas for food.",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "gC1PjEyGXFUDtUNB",
+      "_key": "!tables.results!OXmDyeYJEcW93Rgv.gC1PjEyGXFUDtUNB",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A massive Throne supply convoy snakes across the landscape. Stragglers might not kill you on sight.",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "xFwuQv4uMYcLrekB",
+      "_key": "!tables.results!OXmDyeYJEcW93Rgv.xFwuQv4uMYcLrekB",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Demolition teams are actively breaking up a major highway to hamper travel and question humans.",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "AoFIy2S2CGG2rFxV",
+      "_key": "!tables.results!OXmDyeYJEcW93Rgv.AoFIy2S2CGG2rFxV",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "You have something of value to the Throne. With a blare on the horizon, multiple shapes fly toward you.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

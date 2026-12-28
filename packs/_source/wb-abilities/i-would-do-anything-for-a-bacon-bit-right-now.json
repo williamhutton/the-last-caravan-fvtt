@@ -1,0 +1,38 @@
+{
+  "_id": "BpzRmHnYVlq3dfFK",
+  "_key": "!items!BpzRmHnYVlq3dfFK",
+  "name": "I Would Do Anything For a Bacon Bit Right Now",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Big Fella",
+    "requires": "westwardBound",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "per": "",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>As a Travel Action, create a 3-part <i>bacon bacon bacon</i> clock. When it's filled, find something useful and each traveler gains <b>1 heroism</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "_id": "ZHuLOB4HgYiIttul",
+  "_key": "!items!ZHuLOB4HgYiIttul",
+  "name": "Witness Me!",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Bruiser",
+    "requires": "",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 2
+    },
+    "per": "encounter",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>Twice per Encounter, when you attempt a wild or dangerous gambit, you may give a teammate <b>+1d</b> to their next gambit.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

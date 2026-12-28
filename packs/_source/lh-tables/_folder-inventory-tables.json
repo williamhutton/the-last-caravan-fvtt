@@ -1,0 +1,20 @@
+{
+  "_id": "bWUjHDups0GAYrps",
+  "_key": "!folders!bWUjHDups0GAYrps",
+  "name": "Inventory Tables",
+  "type": "RollTable",
+  "sorting": "m",
+  "sort": 500,
+  "folder": null,
+  "color": null,
+  "description": "",
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

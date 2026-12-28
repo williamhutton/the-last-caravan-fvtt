@@ -1,0 +1,40 @@
+{
+  "_id": "cM9mUYaJFxGjFtVX",
+  "_key": "!items!cM9mUYaJFxGjFtVX",
+  "name": "Tactical armor",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "military",
+    "size": 1,
+    "uses": {
+      "spent": 0,
+      "max": 2
+    },
+    "refill": "expended",
+    "tags": "Military*",
+    "traits": "Armor 1",
+    "harm": 0,
+    "armor": 1,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 9600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "_id": "SnyaoUXqtG8e8AFb",
+  "_key": "!tables!SnyaoUXqtG8e8AFb",
+  "name": "Vets: Defining Event",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>Roll a defining event and take the linked philosophy, or mix and match.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "H9MH92ZrpZztozhB",
+  "sort": 700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "YkJErZP1q7D6VsIQ",
+      "_key": "!tables.results!SnyaoUXqtG8e8AFb.YkJErZP1q7D6VsIQ",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Aliens clobbered our unit in the Two Months War.",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "QBxlJQoEjoNMNdFH",
+      "_key": "!tables.results!SnyaoUXqtG8e8AFb.QBxlJQoEjoNMNdFH",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A rescue operation in a useless war haunts us all in our own ways.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "EAknbZm06ooRIoaJ",
+      "_key": "!tables.results!SnyaoUXqtG8e8AFb.EAknbZm06ooRIoaJ",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A family legacy of military service gave us these skills.",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "UeZoJTlsyoEDSzOT",
+      "_key": "!tables.results!SnyaoUXqtG8e8AFb.UeZoJTlsyoEDSzOT",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "We quit the service after getting unethical orders. Now we're on our own.",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "LENEkGUvgT4eTSP0",
+      "_key": "!tables.results!SnyaoUXqtG8e8AFb.LENEkGUvgT4eTSP0",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Our war was unconventional, but the combat was real.",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "4XpbUd1vgCRc8nGt",
+      "_key": "!tables.results!SnyaoUXqtG8e8AFb.4XpbUd1vgCRc8nGt",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "The aliens took someone we cared about.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

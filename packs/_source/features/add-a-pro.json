@@ -1,0 +1,30 @@
+{
+  "_id": "Jr3BQKzOC984KBfy",
+  "_key": "!items!Jr3BQKzOC984KBfy",
+  "name": "Add a Pro",
+  "type": "feature",
+  "img": "systems/tlc/ui/actors/vehicle.svg",
+  "system": {
+    "kind": "mod",
+    "roll": 0,
+    "wearBonus": 0,
+    "storageBonus": 0,
+    "restriction": "",
+    "description": "<p>Pick a pro from the table, or work with the Atlas to write a new one. Apply it to the vehicle (drag the pro onto the vehicle and delete this).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

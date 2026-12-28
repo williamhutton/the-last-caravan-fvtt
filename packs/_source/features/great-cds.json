@@ -1,0 +1,30 @@
+{
+  "_id": "uFJKyuDUnDANmlSV",
+  "_key": "!items!uFJKyuDUnDANmlSV",
+  "name": "Great CDs",
+  "type": "feature",
+  "img": "systems/tlc/ui/actors/vehicle.svg",
+  "system": {
+    "kind": "pro",
+    "roll": 4,
+    "wearBonus": 0,
+    "storageBonus": 0,
+    "restriction": "",
+    "description": "<p>Every Upkeep Phase, one traveler may choose a song to listen to. They gain 1 heroism. This can only happen once per Upkeep Phase and can't move to another vehicle.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "_id": "f5LOniBLOMFCeHeA",
+  "_key": "!items!f5LOniBLOMFCeHeA",
+  "name": "What, Like It's Hard?",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Cat",
+    "requires": "westwardBound",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "per": "",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>You may now use the <i>dog fails</i> clock (make a personal clock). Whenever a dog traveler gets trouble on a gambit roll, place a tick on the clock. When it is full, you may empty it to succeed automatically at a gambit roll.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

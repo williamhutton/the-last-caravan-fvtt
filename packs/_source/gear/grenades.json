@@ -1,0 +1,40 @@
+{
+  "_id": "AtT64HTYbW09bbnf",
+  "_key": "!items!AtT64HTYbW09bbnf",
+  "name": "Grenades",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "uncommon",
+    "size": 1,
+    "uses": {
+      "spent": 0,
+      "max": 2
+    },
+    "refill": "expended",
+    "tags": "Military*",
+    "traits": "Harm 3, Near, Targets 2, 1 use per gambit",
+    "harm": 3,
+    "armor": 0,
+    "heal": 0,
+    "targets": 2,
+    "capacity": 0,
+    "armorActive": false,
+    "description": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 6300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

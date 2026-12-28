@@ -1,0 +1,168 @@
+{
+  "_id": "KIrM0wtsICfPfk9m",
+  "_key": "!tables!KIrM0wtsICfPfk9m",
+  "name": "Vets: Defining Philosophy",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>Linked to the Vets defining events.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "H9MH92ZrpZztozhB",
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "yvjRIEW7ySWDfJdS",
+      "_key": "!tables.results!KIrM0wtsICfPfk9m.yvjRIEW7ySWDfJdS",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "They shot first. We're pretty sure.",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "C66DGm0lLWHGHAGU",
+      "_key": "!tables.results!KIrM0wtsICfPfk9m.C66DGm0lLWHGHAGU",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "If we're not reducing suffering, it isn't worth it.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "ZbhYSCgo3XxIHaSP",
+      "_key": "!tables.results!KIrM0wtsICfPfk9m.ZbhYSCgo3XxIHaSP",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Chain of command is in place. Good soldiers obey orders.",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "FVLzUG44pKcVXrqA",
+      "_key": "!tables.results!KIrM0wtsICfPfk9m.FVLzUG44pKcVXrqA",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "We need friends if we're going to win.",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "75cyDjqb55IRTYQb",
+      "_key": "!tables.results!KIrM0wtsICfPfk9m.75cyDjqb55IRTYQb",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "To bring justice, some people will have to make terrible decisions.",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "39ulsfJ8gkh05rC6",
+      "_key": "!tables.results!KIrM0wtsICfPfk9m.39ulsfJ8gkh05rC6",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Semper fidelis. We give up on no one.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

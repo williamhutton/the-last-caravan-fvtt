@@ -1,0 +1,168 @@
+{
+  "_id": "MbPua9h8AHv2lZ7I",
+  "_key": "!tables!MbPua9h8AHv2lZ7I",
+  "name": "Heart (Person)",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>Hearts are a defining part of your traveler's life. Roll or choose from whichever column you prefer.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "nobSKuUrUDd3YKTl",
+  "sort": 1100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "kLZuXcaBxOLLnwIr",
+      "_key": "!tables.results!MbPua9h8AHv2lZ7I.kLZuXcaBxOLLnwIr",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Having a young kid is hard, but it's made me happy in ways I could never have imagined.",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "vBJAzPeKryKdktZF",
+      "_key": "!tables.results!MbPua9h8AHv2lZ7I.vBJAzPeKryKdktZF",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "I survived a major illness with a lot of help from people I love.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "oeQ2drkxP26N9OZB",
+      "_key": "!tables.results!MbPua9h8AHv2lZ7I.oeQ2drkxP26N9OZB",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Someone gave me a second chance after I did something terrible. I owe them.",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "midDTIrx3m7HJyYV",
+      "_key": "!tables.results!MbPua9h8AHv2lZ7I.midDTIrx3m7HJyYV",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "I have the best partner in the universe and would do anything for them.",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "7IIQS8YfesyolRZk",
+      "_key": "!tables.results!MbPua9h8AHv2lZ7I.7IIQS8YfesyolRZk",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "It's embarrassing to say, but it's been the honor of my life to see my kids become real adults.",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "vQQ4TiVZjQu8roTu",
+      "_key": "!tables.results!MbPua9h8AHv2lZ7I.vQQ4TiVZjQu8roTu",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "My mental health has improved a lot over the past few years, thanks to my people.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

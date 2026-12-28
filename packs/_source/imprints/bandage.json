@@ -1,0 +1,103 @@
+{
+  "_id": "uUi935ZY7kTKMgNC",
+  "_key": "!items!uUi935ZY7kTKMgNC",
+  "name": "Bandage",
+  "type": "imprint",
+  "img": "systems/tlc/ui/imprints/bandage.webp",
+  "system": {
+    "requires": "",
+    "key": "bandage",
+    "tagline": "an insightful friend and caretaker",
+    "color": "#93cf8f",
+    "token": "systems/tlc/ui/imprints/bandage-token.webp",
+    "gambitSet": "standard",
+    "gambits": {
+      "boss": 1,
+      "science": 0,
+      "drive": 0,
+      "fight": 0,
+      "harmonize": 0,
+      "lie": 0,
+      "rig": 1,
+      "search": 1,
+      "sneak": 0,
+      "aim": 0,
+      "talk": 1,
+      "distract": 0,
+      "teeth": 0,
+      "chase": 0,
+      "dig": 0,
+      "friends": 0,
+      "sniff": 0
+    },
+    "trackLabel": "harm",
+    "harmMax": 8,
+    "turningPoint": 4,
+    "hardTruth": false,
+    "inventorySlots": true,
+    "inventoryBase": 7,
+    "startingHeroism": 1,
+    "inadequacyLabel": "",
+    "triggers": [
+      "Delve deeply into another traveler's feelings",
+      "Suggest an alternate viewpoint",
+      "Create a moment for care"
+    ],
+    "abilities": [
+      {
+        "id": "ATZBmn7bYz5AmonM",
+        "uuid": "Compendium.tlc.abilities.Item.ATZBmn7bYz5AmonM",
+        "name": "Calming Presence",
+        "type": "ability"
+      },
+      {
+        "id": "1E4GstMymQKrZ5SA",
+        "uuid": "Compendium.tlc.abilities.Item.1E4GstMymQKrZ5SA",
+        "name": "Caretaker",
+        "type": "ability"
+      },
+      {
+        "id": "LpCHE25opTC3MLjk",
+        "uuid": "Compendium.tlc.abilities.Item.LpCHE25opTC3MLjk",
+        "name": "Crisis Counselor",
+        "type": "ability"
+      },
+      {
+        "id": "NRTctJGhBFWaNSvg",
+        "uuid": "Compendium.tlc.abilities.Item.NRTctJGhBFWaNSvg",
+        "name": "Enough!",
+        "type": "ability"
+      },
+      {
+        "id": "fx9WKQVPwsvGo4LO",
+        "uuid": "Compendium.tlc.abilities.Item.fx9WKQVPwsvGo4LO",
+        "name": "Hoarder",
+        "type": "ability"
+      },
+      {
+        "id": "FhY6j3SVUII6Mm3u",
+        "uuid": "Compendium.tlc.abilities.Item.FhY6j3SVUII6Mm3u",
+        "name": "Smooth Driver",
+        "type": "ability"
+      }
+    ],
+    "transformsInto": "",
+    "starterItems": "Ammunition, Batteries, Painkillers, Rolling pin, Sewing needle, Tea",
+    "description": "<p>A Bandage tends wounds both emotional and physical. Play one if you want to understand and help people.</p><p>Recommended first ability: <b>Calming Presence</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

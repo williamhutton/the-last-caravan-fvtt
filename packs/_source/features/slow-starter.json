@@ -1,0 +1,30 @@
+{
+  "_id": "lJq79LqgtN6h3UFm",
+  "_key": "!items!lJq79LqgtN6h3UFm",
+  "name": "Slow Starter",
+  "type": "feature",
+  "img": "systems/tlc/ui/actors/vehicle.svg",
+  "system": {
+    "kind": "minor",
+    "roll": 6,
+    "wearBonus": 0,
+    "storageBonus": 0,
+    "restriction": "",
+    "description": "<p>Due to a freezing fuel line, this vehicle takes longer than normal to start.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

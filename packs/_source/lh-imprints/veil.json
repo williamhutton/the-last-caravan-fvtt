@@ -1,0 +1,103 @@
+{
+  "_id": "yAnW8FnlL3FV5FBI",
+  "_key": "!items!yAnW8FnlL3FV5FBI",
+  "name": "Veil",
+  "type": "imprint",
+  "img": "systems/tlc/ui/imprints/veil.webp",
+  "system": {
+    "requires": "lostHighway",
+    "key": "veil",
+    "tagline": "an alien saboteur and master of disguise",
+    "color": "#8a7cb0",
+    "token": "systems/tlc/ui/imprints/veil-token.webp",
+    "gambitSet": "standard",
+    "gambits": {
+      "boss": 0,
+      "science": 0,
+      "drive": 0,
+      "fight": 0,
+      "harmonize": 1,
+      "lie": 1,
+      "rig": 1,
+      "search": 0,
+      "sneak": 1,
+      "aim": 0,
+      "talk": 0,
+      "distract": 0,
+      "teeth": 0,
+      "chase": 0,
+      "dig": 0,
+      "friends": 0,
+      "sniff": 0
+    },
+    "trackLabel": "harm",
+    "harmMax": 8,
+    "turningPoint": 4,
+    "hardTruth": false,
+    "inventorySlots": true,
+    "inventoryBase": 7,
+    "startingHeroism": 1,
+    "inadequacyLabel": "",
+    "triggers": [
+      "Slip quietly into danger",
+      "Ask someone to trust you without full information",
+      "Secure an asset for later"
+    ],
+    "abilities": [
+      {
+        "id": "46rHaFnvtZPzIqNf",
+        "uuid": "Compendium.tlc.lh-abilities.Item.46rHaFnvtZPzIqNf",
+        "name": "Cloak and Dagger",
+        "type": "ability"
+      },
+      {
+        "id": "0SoEUiecQaxTkiqU",
+        "uuid": "Compendium.tlc.lh-abilities.Item.0SoEUiecQaxTkiqU",
+        "name": "Harmonic Mass Field",
+        "type": "ability"
+      },
+      {
+        "id": "KDTCAvX1s2AvVBEM",
+        "uuid": "Compendium.tlc.lh-abilities.Item.KDTCAvX1s2AvVBEM",
+        "name": "I've Taken the Liberty of Modifying This",
+        "type": "ability"
+      },
+      {
+        "id": "NBfkz2jJoguQrBzE",
+        "uuid": "Compendium.tlc.lh-abilities.Item.NBfkz2jJoguQrBzE",
+        "name": "Songbird Emulator",
+        "type": "ability"
+      },
+      {
+        "id": "BZ5AMCMwrIKU8HlL",
+        "uuid": "Compendium.tlc.lh-abilities.Item.BZ5AMCMwrIKU8HlL",
+        "name": "Sudden Caesura",
+        "type": "ability"
+      },
+      {
+        "id": "FcXZIK1rwgmh6KkD",
+        "uuid": "Compendium.tlc.lh-abilities.Item.FcXZIK1rwgmh6KkD",
+        "name": "Well, Well, Well",
+        "type": "ability"
+      }
+    ],
+    "transformsInto": "",
+    "starterItems": "",
+    "description": "<p>An alien imprint from <i>Lost Highway</i>. Through native biochemistry or advanced technology, the Veil shapes what others perceive.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

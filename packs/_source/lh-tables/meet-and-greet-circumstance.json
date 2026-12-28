@@ -1,0 +1,168 @@
+{
+  "_id": "ARj9MmiB6GsIgjxX",
+  "_key": "!tables!ARj9MmiB6GsIgjxX",
+  "name": "Meet and Greet: Circumstance",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "k2M7K85scOfKwKjA",
+  "sort": 2700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "LRTF81MiECWLOmxX",
+      "_key": "!tables.results!ARj9MmiB6GsIgjxX.LRTF81MiECWLOmxX",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "An Answer agent has set themselves up being helpful to locals.",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "Xe7z4YToBudLslQx",
+      "_key": "!tables.results!ARj9MmiB6GsIgjxX.Xe7z4YToBudLslQx",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Bounties are being offered on enemies.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "PyLH4xiYqrA5cO4s",
+      "_key": "!tables.results!ARj9MmiB6GsIgjxX.PyLH4xiYqrA5cO4s",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A dispute over the fate of an alien is tearing the town apart.",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "3wDpl5IxiPZBJBi9",
+      "_key": "!tables.results!ARj9MmiB6GsIgjxX.3wDpl5IxiPZBJBi9",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Someone has a plan to steal some useful tech — and a car.",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "F7FKTvNsuxtsFgts",
+      "_key": "!tables.results!ARj9MmiB6GsIgjxX.F7FKTvNsuxtsFgts",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "The settlement's leader has an important prisoner.",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "DrBHZTUHZY1ig43R",
+      "_key": "!tables.results!ARj9MmiB6GsIgjxX.DrBHZTUHZY1ig43R",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "The Mayor can offer safe passage in exchange for a favor.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

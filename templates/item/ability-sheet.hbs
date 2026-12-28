@@ -1,0 +1,24 @@
+<form class="{{cssClass}} ability-form" autocomplete="off">
+  <header class="items-header">
+    <img class="item-img" src="{{item.img}}" data-edit="img" title="{{item.name}}" />
+    <div class="header-fields">
+      <input class="line-input name-input big" name="name" type="text" value="{{item.name}}" />
+      <div class="config-grid">
+        <label>{{localize "TLC.Ability.Imprint"}}</label><input type="text" name="system.imprint" value="{{system.imprint}}" />
+        <label>{{localize "TLC.Ability.Chosen1"}}</label><input type="checkbox" name="system.active" {{checked system.active}} />
+        <label>{{localize "TLC.Ability.UsesMax"}}</label><input type="number" name="system.uses.max" value="{{system.uses.max}}" min="0" />
+        <label>{{localize "TLC.Ability.Per.Title"}}</label>
+        <select name="system.per">{{selectOptions config.abilityPer selected=system.per localize=true}}</select>
+        <label>{{localize "TLC.Ability.HeroismBonus"}}</label><input type="number" name="system.heroismBonus" value="{{system.heroismBonus}}" />
+        <label>{{localize "TLC.Ability.InventoryBonus"}}</label><input type="number" name="system.inventoryBonus" value="{{system.inventoryBonus}}" />
+        <label>{{localize "TLC.Ability.ArmorBonus"}}</label><input type="number" name="system.armorBonus" value="{{system.armorBonus}}" />
+        <label>{{localize "TLC.Ability.Trigger"}}</label><input type="text" name="system.trigger" value="{{system.trigger}}" />
+        <label>{{localize "TLC.Content.Requires"}}</label><input type="text" name="system.requires" value="{{system.requires}}" />
+        <label>{{localize "TLC.Imprint.Key"}}</label><input type="text" name="system.key" value="{{system.key}}" />
+      </div>
+    </div>
+  </header>
+  <section class="sheet-body single">
+    {{> "systems/tlc/templates/item/parts/description.hbs"}}
+  </section>
+</form>

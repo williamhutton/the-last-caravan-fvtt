@@ -1,0 +1,168 @@
+{
+  "_id": "CFHkdh8nHYzNWcJQ",
+  "_key": "!tables!CFHkdh8nHYzNWcJQ",
+  "name": "Calling (Yearning)",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>Your calling pulls you out of yourself to help others: the opposite of your inadequacy.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "nobSKuUrUDd3YKTl",
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "5MKOssLZTRBCIf3y",
+      "_key": "!tables.results!CFHkdh8nHYzNWcJQ.5MKOssLZTRBCIf3y",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "I'm a nosy person, what can I say? Spill the tea.",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "f8bwbGMAnof12XyA",
+      "_key": "!tables.results!CFHkdh8nHYzNWcJQ.f8bwbGMAnof12XyA",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "I believe this is a chance to make a better world than we had before.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "GhUt0kLOg9gISL7p",
+      "_key": "!tables.results!CFHkdh8nHYzNWcJQ.GhUt0kLOg9gISL7p",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Ambivalence is death. Choose a side, or you're as good as dead.",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "Bd5sBzDEQdEUer1v",
+      "_key": "!tables.results!CFHkdh8nHYzNWcJQ.Bd5sBzDEQdEUer1v",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "We're not alone now. Why let war ruin our chance at alien friendship?",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "OyJUcCmr6SFh8ULA",
+      "_key": "!tables.results!CFHkdh8nHYzNWcJQ.OyJUcCmr6SFh8ULA",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "I let someone down before. I can't let this caravan down too.",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "msJ5sYhl8oL4zkPB",
+      "_key": "!tables.results!CFHkdh8nHYzNWcJQ.msJ5sYhl8oL4zkPB",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "I'm not happy about it, but I'm gonna set everyone straight.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

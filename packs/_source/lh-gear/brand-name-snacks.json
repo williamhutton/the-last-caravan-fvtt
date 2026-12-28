@@ -1,0 +1,40 @@
+{
+  "_id": "00bBSpZO4X7wXAD5",
+  "_key": "!items!00bBSpZO4X7wXAD5",
+  "name": "Brand name snacks",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "basic",
+    "size": 1,
+    "uses": {
+      "spent": 0,
+      "max": 1
+    },
+    "refill": "expended",
+    "tags": "",
+    "traits": "Gain 1 supply or +2d to Lie & Trick or Talk It Out",
+    "harm": 0,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Personal Effects: Stuff in a Car</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 3700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

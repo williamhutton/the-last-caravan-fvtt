@@ -1,0 +1,168 @@
+{
+  "_id": "rFHHREaar6ObXpUy",
+  "_key": "!tables!rFHHREaar6ObXpUy",
+  "name": "Kin (Toxic): Defining Philosophy",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>Linked to the Kin (Toxic) defining events.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "H9MH92ZrpZztozhB",
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "u8CDaHJADYPA0Bgc",
+      "_key": "!tables.results!rFHHREaar6ObXpUy.u8CDaHJADYPA0Bgc",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "If we don't talk about problems out loud, they don't have to be real.",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "iHroIL8DwFMFx5ME",
+      "_key": "!tables.results!rFHHREaar6ObXpUy.iHroIL8DwFMFx5ME",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "May the best (or loudest) argument win.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "E6ftIh5ExGvK418p",
+      "_key": "!tables.results!rFHHREaar6ObXpUy.E6ftIh5ExGvK418p",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "We don't chase glory. Ambition's just a shiny kind of arrogance.",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "uCwYiibSduCaNinN",
+      "_key": "!tables.results!rFHHREaar6ObXpUy.uCwYiibSduCaNinN",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "If you're not excellent, you're a failure, and our family does not fail.",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "JPxbHKziGCQsEJiF",
+      "_key": "!tables.results!rFHHREaar6ObXpUy.JPxbHKziGCQsEJiF",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "We hash out problems our own way, like that fistfight at Christmas.",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "PNueuEdB3jcgM06T",
+      "_key": "!tables.results!rFHHREaar6ObXpUy.PNueuEdB3jcgM06T",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "We vote on decisions. If you want your way, better start a coalition.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

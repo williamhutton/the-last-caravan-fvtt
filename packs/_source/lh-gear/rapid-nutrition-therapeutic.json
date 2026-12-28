@@ -1,0 +1,40 @@
+{
+  "_id": "q4S7g2g87J7LLHvV",
+  "_key": "!items!q4S7g2g87J7LLHvV",
+  "name": "Rapid nutrition therapeutic",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "uncommon",
+    "size": 2,
+    "uses": {
+      "spent": 0,
+      "max": 3
+    },
+    "refill": "expended",
+    "tags": "",
+    "traits": "Heal 3 at the start of the next Upkeep Phase",
+    "harm": 0,
+    "armor": 0,
+    "heal": 3,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Utilities: Medical Items</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 5400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

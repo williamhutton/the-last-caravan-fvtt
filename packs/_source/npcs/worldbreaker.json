@@ -1,0 +1,166 @@
+{
+  "_id": "ASyyurfFGkJWl5i1",
+  "_key": "!actors!ASyyurfFGkJWl5i1",
+  "name": "Worldbreaker",
+  "type": "npc",
+  "img": "systems/tlc/ui/npcs/worldbreaker.webp",
+  "system": {
+    "faction": "The Abandoned / other alien faction",
+    "tier": 2,
+    "health": {
+      "value": 0,
+      "max": 6
+    },
+    "armor": 2,
+    "inventorySize": 6,
+    "abilities": "",
+    "kind": "alien",
+    "description": "<p>Heavily armored elite Aernian and Uiliani warriors carrying the most powerful energy weapons.</p>"
+  },
+  "items": [
+    {
+      "_id": "AcHHPOqL2YDmWuts",
+      "_key": "!actors.items!ASyyurfFGkJWl5i1.AcHHPOqL2YDmWuts",
+      "name": "Chanting fist",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "alien",
+        "size": 3,
+        "uses": {
+          "spent": 0,
+          "max": 3
+        },
+        "refill": "rare",
+        "tags": "Alien*, Military*",
+        "traits": "Close, Harm 3, Stuns",
+        "harm": 3,
+        "armor": 0,
+        "heal": 0,
+        "targets": 0,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "0YQTY5RAfAemgP4J",
+      "_key": "!actors.items!ASyyurfFGkJWl5i1.0YQTY5RAfAemgP4J",
+      "name": "Charging harmonic rifle",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "alien",
+        "size": 4,
+        "uses": {
+          "spent": 0,
+          "max": 2
+        },
+        "refill": "rare",
+        "tags": "Alien*, Firearm",
+        "traits": "Far, Harm 4, Must charge",
+        "harm": 4,
+        "armor": 0,
+        "heal": 0,
+        "targets": 0,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "8qINZOjWEjLppnAa",
+      "_key": "!actors.items!ASyyurfFGkJWl5i1.8qINZOjWEjLppnAa",
+      "name": "Metaleater cannon",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "alien",
+        "size": 5,
+        "uses": {
+          "spent": 0,
+          "max": 2
+        },
+        "refill": "rare",
+        "tags": "Alien*, Firearm",
+        "traits": "Harm 3, Near OR Harm 1, Near, Shred 2",
+        "harm": 3,
+        "armor": 0,
+        "heal": 0,
+        "targets": 0,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 300,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Worldbreaker",
+    "actorLink": false,
+    "texture": {
+      "src": "systems/tlc/ui/npcs/worldbreaker-token.webp"
+    },
+    "disposition": -1,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

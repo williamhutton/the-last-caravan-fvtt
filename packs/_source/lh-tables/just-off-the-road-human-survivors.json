@@ -1,0 +1,168 @@
+{
+  "_id": "zzi4CPFWih1vspAP",
+  "_key": "!tables!zzi4CPFWih1vspAP",
+  "name": "Just Off the Road: Human Survivors",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>Behaviors and goals.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "k2M7K85scOfKwKjA",
+  "sort": 1400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "sFv8dyXwQGBqWX5n",
+      "_key": "!tables.results!zzi4CPFWih1vspAP.sFv8dyXwQGBqWX5n",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A local church or volunteer organization is stopping travelers to give directions and guidance on local threats.",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "TbhMQEG8Z8NrVifb",
+      "_key": "!tables.results!zzi4CPFWih1vspAP.TbhMQEG8Z8NrVifb",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A caravan of cars using walkie-talkies, a scout vehicle, and signal flares are slowing travel to a torturous pace.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "WYpVenAG1UxymoOC",
+      "_key": "!tables.results!zzi4CPFWih1vspAP.WYpVenAG1UxymoOC",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Starving survivors have laid a trap to catch humans or aliens and demand food and ammunition.",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "GSofcs4AjpDCq2dW",
+      "_key": "!tables.results!zzi4CPFWih1vspAP.GSofcs4AjpDCq2dW",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Survivors are headed west out of danger, maybe alone or maybe looking for a particular group or organization.",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "jXHs5qTskVF5UFFO",
+      "_key": "!tables.results!zzi4CPFWih1vspAP.jXHs5qTskVF5UFFO",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Vigilant against thieves, local survivors are carefully managing and hiding stockpiles of resources.",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "aGF8C0X6360kCGWB",
+      "_key": "!tables.results!zzi4CPFWih1vspAP.aGF8C0X6360kCGWB",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Survivors are taking advantage of caravans so they can gather rumors, loot, or pursue other selfish ends.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

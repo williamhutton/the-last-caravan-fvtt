@@ -1,0 +1,106 @@
+{
+  "_id": "jHysV01fadJ6XG4n",
+  "_key": "!items!jHysV01fadJ6XG4n",
+  "name": "Lapdog",
+  "type": "imprint",
+  "img": "systems/tlc/ui/imprints/lapdog.webp",
+  "system": {
+    "requires": "westwardBound",
+    "key": "lapdog",
+    "tagline": "though she be but little, she is fierce",
+    "color": "#9c9b31",
+    "token": "systems/tlc/ui/imprints/lapdog-token.webp",
+    "gambitSet": "westward",
+    "gambits": {
+      "boss": 0,
+      "science": 0,
+      "drive": 0,
+      "fight": 1,
+      "harmonize": 0,
+      "lie": 2,
+      "rig": 0,
+      "search": 0,
+      "sneak": 1,
+      "aim": 0,
+      "talk": 0,
+      "distract": 0,
+      "teeth": 0,
+      "chase": 0,
+      "dig": 0,
+      "friends": 0,
+      "sniff": 0,
+      "bolt": 0,
+      "buttons": 0,
+      "understand": 0
+    },
+    "trackLabel": "fear",
+    "harmMax": 8,
+    "turningPoint": 4,
+    "hardTruth": false,
+    "inventorySlots": false,
+    "inventoryBase": 7,
+    "startingHeroism": 1,
+    "inadequacyLabel": "Misbehavior",
+    "triggers": [
+      "Weaponize your sweetness",
+      "Go feral mode",
+      "Correct another dog's behavior"
+    ],
+    "abilities": [
+      {
+        "id": "z9vARfJb69DLiFHw",
+        "uuid": "Compendium.tlc.wb-abilities.Item.z9vARfJb69DLiFHw",
+        "name": "Puppy Eyes",
+        "type": "ability"
+      },
+      {
+        "id": "yT8kF3kErpJ5QXl2",
+        "uuid": "Compendium.tlc.wb-abilities.Item.yT8kF3kErpJ5QXl2",
+        "name": "Beauty Sleep",
+        "type": "ability"
+      },
+      {
+        "id": "YF8WBBaGVYiO53tC",
+        "uuid": "Compendium.tlc.wb-abilities.Item.YF8WBBaGVYiO53tC",
+        "name": "Elevated Etiquette",
+        "type": "ability"
+      },
+      {
+        "id": "scyBQDv2uZiy8g2z",
+        "uuid": "Compendium.tlc.wb-abilities.Item.scyBQDv2uZiy8g2z",
+        "name": "My Noble Protector!",
+        "type": "ability"
+      },
+      {
+        "id": "7jhbybiLt3geXIyy",
+        "uuid": "Compendium.tlc.wb-abilities.Item.7jhbybiLt3geXIyy",
+        "name": "Smol Bean",
+        "type": "ability"
+      },
+      {
+        "id": "8JWX4DrHkXptj35q",
+        "uuid": "Compendium.tlc.wb-abilities.Item.8JWX4DrHkXptj35q",
+        "name": "You Want a Piece of This?",
+        "type": "ability"
+      }
+    ],
+    "transformsInto": "",
+    "starterItems": "",
+    "description": "<p>Retrievers and labradors will never understand poise. If you want a silk bed in your human's bedroom, you have to be smart — and ruthless.</p><i>Westward Bound</i> imprint. Dogs take fear instead of harm. Start with these 4 gambit dots and add 5 more (only one gambit may reach 3), choose 2 special abilities, a Misbehavior and a Calling."
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

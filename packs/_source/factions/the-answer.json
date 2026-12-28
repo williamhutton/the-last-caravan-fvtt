@@ -1,0 +1,48 @@
+{
+  "_id": "c2HEM3uv0FWxdY4o",
+  "_key": "!actors!c2HEM3uv0FWxdY4o",
+  "name": "The Answer",
+  "type": "faction",
+  "img": "systems/tlc/ui/factions/the-answer.webp",
+  "system": {
+    "tier": 2,
+    "side": "human",
+    "major": true,
+    "rapport": 0,
+    "tokens": {
+      "value": 0,
+      "max": 2
+    },
+    "summary": "Academics, thinkers and industrialists working covertly from a reclaimed alien vessel.",
+    "goals": "Stop the war before it begins\nRetrieve and research alien artifacts\nCreate hybrid human-alien technologies\nRecruit people on the ground for covert ops and intel\nFind sympathetic aliens\nCreate a human-friendly, forward-thinking peace",
+    "persons": "Jackie Provost, robotics engineer\nWilliam Zhao, economist and Nobel laureate",
+    "assets": "Continent-Wide Network\nThe Keystone\nTurned Warsingers",
+    "benefits": "<p><b>Hybridization.</b> Once per Region, friendly Answer agents can upgrade a traveler's item, imbuing it with alien power.</p><p><b>Undercover.</b> When a friendly Answer agent is present, travelers may disguise themselves for a temporary +2 rapport with the local human faction, and +1d to Sneak Around.</p>",
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "The Answer",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/tlc/ui/factions/the-answer.webp"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

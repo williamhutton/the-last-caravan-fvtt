@@ -1,0 +1,168 @@
+{
+  "_id": "zDmmafbl07PJ3aYr",
+  "_key": "!tables!zDmmafbl07PJ3aYr",
+  "name": "Meet and Greet: Discovery",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "k2M7K85scOfKwKjA",
+  "sort": 2800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "Ogrz4YWd2pTPbrB9",
+      "_key": "!tables.results!zDmmafbl07PJ3aYr.Ogrz4YWd2pTPbrB9",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A 1:1 exchange of items",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "9sbkTVEav4GIKe1d",
+      "_key": "!tables.results!zDmmafbl07PJ3aYr.9sbkTVEav4GIKe1d",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Supply or fuel rewards for bringing in trophies and bounty targets",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "A0TVh6sDAgMIJR42",
+      "_key": "!tables.results!zDmmafbl07PJ3aYr.A0TVh6sDAgMIJR42",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A dangerous alien passenger",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "KGk2YllL31Av0bl0",
+      "_key": "!tables.results!zDmmafbl07PJ3aYr.KGk2YllL31Av0bl0",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A vehicle",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "21Lay7k2mANEKwqd",
+      "_key": "!tables.results!zDmmafbl07PJ3aYr.21Lay7k2mANEKwqd",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A knowledgeable stranger to question (2 rumors)",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "DupsdSF7gZY1KaPl",
+      "_key": "!tables.results!zDmmafbl07PJ3aYr.DupsdSF7gZY1KaPl",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Rostrum faction token",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

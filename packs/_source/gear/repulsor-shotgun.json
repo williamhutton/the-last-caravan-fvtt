@@ -1,0 +1,40 @@
+{
+  "_id": "Exbc8dPzW3orIhDs",
+  "_key": "!items!Exbc8dPzW3orIhDs",
+  "name": "Repulsor shotgun",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "alien",
+    "size": 2,
+    "uses": {
+      "spent": 0,
+      "max": 3
+    },
+    "refill": "normal",
+    "tags": "Alien*, Firearm, Military*",
+    "traits": "Close, Harm 2, Push, Stuns, Targets 2",
+    "harm": 2,
+    "armor": 0,
+    "heal": 0,
+    "targets": 2,
+    "capacity": 0,
+    "armorActive": false,
+    "description": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 7300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

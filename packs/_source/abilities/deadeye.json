@@ -1,0 +1,38 @@
+{
+  "_id": "s8Ed0nL5u25KLmnx",
+  "_key": "!items!s8Ed0nL5u25KLmnx",
+  "name": "Deadeye",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Lookout",
+    "requires": "",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "per": "",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>You can spend heroism to either:</p><ul><li>Make a ranged attack at an extreme distance beyond what's normal for the weapon</li><li>Make a targeted attack to incapacitate a foe</li></ul>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "_id": "AH0AafoQrHCOkHHa",
+  "_key": "!items!AH0AafoQrHCOkHHa",
+  "name": "Offroad Tires and Shocks",
+  "type": "feature",
+  "img": "systems/tlc/ui/actors/vehicle.svg",
+  "system": {
+    "kind": "pro",
+    "roll": 5,
+    "wearBonus": 0,
+    "storageBonus": 0,
+    "restriction": "",
+    "description": "<p>This vehicle has increased endurance when off the road or on difficult terrain.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

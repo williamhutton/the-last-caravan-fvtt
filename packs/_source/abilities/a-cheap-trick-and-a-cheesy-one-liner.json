@@ -1,0 +1,38 @@
+{
+  "_id": "HoUSJeph2lr9w0GC",
+  "_key": "!items!HoUSJeph2lr9w0GC",
+  "name": "A Cheap Trick and a Cheesy One-Liner",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Talker",
+    "requires": "",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 1
+    },
+    "per": "encounter",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>Once per Encounter, when you <b>Fight Under Pressure</b>, roll your <b>Be the Boss</b> or <b>Talk It Out</b> strength instead. Describe how you use your social prowess to fight.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

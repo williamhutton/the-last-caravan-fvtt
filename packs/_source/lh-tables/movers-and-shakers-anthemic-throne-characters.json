@@ -1,0 +1,168 @@
+{
+  "_id": "C49fPdqotiyux9WT",
+  "_key": "!tables!C49fPdqotiyux9WT",
+  "name": "Movers and Shakers: Anthemic Throne Characters",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>NPCs from the Major Factions. Use their goals and motivations to inspire custom Detours and Tolls.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "N37UOQ59k6vbn8T2",
+  "sort": 3600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "HggG5ZwZEOekXVZc",
+      "_key": "!tables.results!C49fPdqotiyux9WT.HggG5ZwZEOekXVZc",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Seven-Times-Lauded Idar Iskanda wants to make humanity into a vassal state.",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "zR0b7HiL42xXH56B",
+      "_key": "!tables.results!C49fPdqotiyux9WT.zR0b7HiL42xXH56B",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Once-Lauded Nemrion Nalem craves vengeance on humanity for the Two Months War.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "IegaB4VGPbBPNeLG",
+      "_key": "!tables.results!C49fPdqotiyux9WT.IegaB4VGPbBPNeLG",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "General Etraken will not suffer deserters or cowards who refuse to fight for the Throne.",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "9VBiBoaCqR5TcyiZ",
+      "_key": "!tables.results!C49fPdqotiyux9WT.9VBiBoaCqR5TcyiZ",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Squad Leader Ovin needs relief from post-traumatic visions of the end of Aern.",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "8Erhi8KI8yvrXHIv",
+      "_key": "!tables.results!C49fPdqotiyux9WT.8Erhi8KI8yvrXHIv",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Captain Naro is still trying to find her wife whose colony pod landed in Norleens.",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "ekYlMEf4IUYeC9Bk",
+      "_key": "!tables.results!C49fPdqotiyux9WT.ekYlMEf4IUYeC9Bk",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Throne Requisition grunt Ganjo Pan wants ivarro like his grandmother used to make.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

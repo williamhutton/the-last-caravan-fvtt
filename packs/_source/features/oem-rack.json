@@ -1,0 +1,30 @@
+{
+  "_id": "HVthuV9D1jquarMH",
+  "_key": "!items!HVthuV9D1jquarMH",
+  "name": "OEM Rack",
+  "type": "feature",
+  "img": "systems/tlc/ui/actors/vehicle.svg",
+  "system": {
+    "kind": "mod",
+    "roll": 0,
+    "wearBonus": 0,
+    "storageBonus": 6,
+    "restriction": "",
+    "description": "<p>With a rack, you can attach bicycles, additional storage, and other items onto the roof. Increase vehicle storage by 6.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

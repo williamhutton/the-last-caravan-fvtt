@@ -1,0 +1,48 @@
+{
+  "_id": "9GPHeVANOnrcGZe3",
+  "_key": "!actors!9GPHeVANOnrcGZe3",
+  "name": "The Republic of Saint Francis",
+  "type": "faction",
+  "img": "systems/tlc/ui/factions/the-republic-of-saint-francis.webp",
+  "system": {
+    "tier": 4,
+    "side": "human",
+    "major": true,
+    "rapport": 0,
+    "tokens": {
+      "value": 0,
+      "max": 2
+    },
+    "summary": "A shielded coastal city: the last bastion of American government.",
+    "goals": "Train thousands of new recruits\nEstablish hydroponic farms and sea housing for refugees\nOffer citizenship to other factions\nScout out Throne forces and make surgical strikes\nRebuild Western civilization",
+    "persons": "Andrea Hernandez, President of the Republic\nRuden Miian, an Aernian scientist who helped save Saint Francis",
+    "assets": "Franciscan Garrison\nRepublic Armory\nSan Francisco SeaWall",
+    "benefits": "<p><b>Chain of Command.</b> Saint Francis soldiers can always communicate with their superiors.</p><p><b>Humanity Will Survive.</b> When a Republic NPC is present, friendly clocks start with 1 tick filled in.</p>",
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "The Republic of Saint Francis",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/tlc/ui/factions/the-republic-of-saint-francis.webp"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

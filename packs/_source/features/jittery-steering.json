@@ -1,0 +1,30 @@
+{
+  "_id": "Z2P9P6zY664SJFAG",
+  "_key": "!items!Z2P9P6zY664SJFAG",
+  "name": "Jittery Steering",
+  "type": "feature",
+  "img": "systems/tlc/ui/actors/vehicle.svg",
+  "system": {
+    "kind": "major",
+    "roll": 4,
+    "wearBonus": 0,
+    "storageBonus": 0,
+    "restriction": "",
+    "description": "<p>Occasionally, the steering wheel disconnects from the axle, making steering impossible; if it gets jerked back hard enough, it usually reconnects.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

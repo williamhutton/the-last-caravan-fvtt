@@ -1,0 +1,97 @@
+{
+  "_id": "UqR4Vzkn1TQ4cDGy",
+  "_key": "!items!UqR4Vzkn1TQ4cDGy",
+  "name": "Innocent",
+  "type": "imprint",
+  "img": "systems/tlc/ui/imprints/innocent.webp",
+  "system": {
+    "requires": "",
+    "key": "innocent",
+    "tagline": "an inspiring person on the cusp of change",
+    "color": "#8eeed5",
+    "token": "systems/tlc/ui/imprints/innocent-token.webp",
+    "gambitSet": "innocent",
+    "gambits": {
+      "boss": 0,
+      "science": 0,
+      "drive": 0,
+      "fight": 0,
+      "harmonize": 0,
+      "lie": 0,
+      "rig": 0,
+      "search": 1,
+      "sneak": 1,
+      "aim": 0,
+      "talk": 1,
+      "distract": 1,
+      "teeth": 0,
+      "chase": 0,
+      "dig": 0,
+      "friends": 0,
+      "sniff": 0
+    },
+    "trackLabel": "harm",
+    "harmMax": 6,
+    "turningPoint": 3,
+    "hardTruth": true,
+    "inventorySlots": true,
+    "inventoryBase": 7,
+    "startingHeroism": 1,
+    "inadequacyLabel": "",
+    "triggers": [
+      "Remind a fellow traveler of their values and goals",
+      "Do something no one knew you were capable of",
+      "Put yourself at risk to help others"
+    ],
+    "abilities": [
+      {
+        "id": "CqvhudtBW8dzswJg",
+        "uuid": "Compendium.tlc.abilities.Item.CqvhudtBW8dzswJg",
+        "name": "You're Our Hero",
+        "type": "ability"
+      },
+      {
+        "id": "K6ADw5yDBOQE7PR2",
+        "uuid": "Compendium.tlc.abilities.Item.K6ADw5yDBOQE7PR2",
+        "name": "I Can Keep Up",
+        "type": "ability"
+      },
+      {
+        "id": "sXREVGK1AAE5hqCd",
+        "uuid": "Compendium.tlc.abilities.Item.sXREVGK1AAE5hqCd",
+        "name": "I Hear the Music",
+        "type": "ability"
+      },
+      {
+        "id": "5EC07oFS6gahVCbn",
+        "uuid": "Compendium.tlc.abilities.Item.5EC07oFS6gahVCbn",
+        "name": "Symbol of Hope",
+        "type": "ability"
+      },
+      {
+        "id": "awqN5SpirfVanqLM",
+        "uuid": "Compendium.tlc.abilities.Item.awqN5SpirfVanqLM",
+        "name": "We Have to Do This",
+        "type": "ability"
+      }
+    ],
+    "transformsInto": "innocentChanged",
+    "starterItems": "Candy, Comfort item, Concealed \"weapon\", Handheld music player, Walkie talkie set",
+    "description": "<p>Innocents can't do much, but they mean a lot to others, and they have limitless potential. This imprint uses <b>Distract & Impair</b> in place of Be the Boss, Fight Under Pressure and Take Aim.</p><p>The Innocent has a shortened Harm Track and a <b>Hard Truth Track</b>. They may take hard truth instead of harm, and any traveler may spend 2 heroism to remove 1 hard truth. When the Hard Truth Track fills, the Innocent transforms (use the Transform button on the sheet).</p><p>Recommended first ability: <b>You're Our Hero</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

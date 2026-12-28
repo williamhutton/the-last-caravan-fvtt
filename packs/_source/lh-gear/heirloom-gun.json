@@ -1,0 +1,40 @@
+{
+  "_id": "npWHBTVEOemp9QzE",
+  "_key": "!items!npWHBTVEOemp9QzE",
+  "name": "Heirloom gun",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "basic",
+    "size": 2,
+    "uses": {
+      "spent": 0,
+      "max": 4
+    },
+    "refill": "normal",
+    "tags": "Firearm",
+    "traits": "Harm 2, Near, Spend 1 heroism to Stun or ignore armor",
+    "harm": 2,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Personal Effects: Sentimental Items</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "_id": "KAYM4H1YCsAxaljQ",
+  "_key": "!items!KAYM4H1YCsAxaljQ",
+  "name": "Your Laws Mean Nothing To Me",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Cat",
+    "requires": "westwardBound",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 1
+    },
+    "per": "region",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>Once per Region, break a rule of the game. I mean it. Do it. I mean, don't be a jerk. But have fun. Explain how this works narratively — cat portals are allowed.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

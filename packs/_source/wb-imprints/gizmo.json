@@ -1,0 +1,106 @@
+{
+  "_id": "9A8N4CYc7F1Wfkmh",
+  "_key": "!items!9A8N4CYc7F1Wfkmh",
+  "name": "Gizmo",
+  "type": "imprint",
+  "img": "systems/tlc/ui/imprints/gizmo.webp",
+  "system": {
+    "requires": "westwardBound",
+    "key": "gizmo",
+    "tagline": "a clever mischief-maker and button-presser",
+    "color": "#6087b1",
+    "token": "systems/tlc/ui/imprints/gizmo-token.webp",
+    "gambitSet": "westward",
+    "gambits": {
+      "boss": 0,
+      "science": 0,
+      "drive": 0,
+      "fight": 0,
+      "harmonize": 0,
+      "lie": 0,
+      "rig": 0,
+      "search": 0,
+      "sneak": 0,
+      "aim": 0,
+      "talk": 0,
+      "distract": 0,
+      "teeth": 0,
+      "chase": 0,
+      "dig": 0,
+      "friends": 0,
+      "sniff": 1,
+      "bolt": 0,
+      "buttons": 2,
+      "understand": 1
+    },
+    "trackLabel": "fear",
+    "harmMax": 8,
+    "turningPoint": 4,
+    "hardTruth": false,
+    "inventorySlots": false,
+    "inventoryBase": 7,
+    "startingHeroism": 1,
+    "inadequacyLabel": "Misbehavior",
+    "triggers": [
+      "Engage a problem with technology",
+      "Propose an elaborate plan",
+      "Explain a human device poorly"
+    ],
+    "abilities": [
+      {
+        "id": "luv9aKqohdkis0Sr",
+        "uuid": "Compendium.tlc.wb-abilities.Item.luv9aKqohdkis0Sr",
+        "name": "We Have One Minute",
+        "type": "ability"
+      },
+      {
+        "id": "EWNr6M5ZIa2kOSy1",
+        "uuid": "Compendium.tlc.wb-abilities.Item.EWNr6M5ZIa2kOSy1",
+        "name": "Bite the Gray Wire!",
+        "type": "ability"
+      },
+      {
+        "id": "ADRivWhFmv9bvv6D",
+        "uuid": "Compendium.tlc.wb-abilities.Item.ADRivWhFmv9bvv6D",
+        "name": "Impressive Display",
+        "type": "ability"
+      },
+      {
+        "id": "Q8rSlWeHgZ2LbDZz",
+        "uuid": "Compendium.tlc.wb-abilities.Item.Q8rSlWeHgZ2LbDZz",
+        "name": "It's Aliiiiiiive!",
+        "type": "ability"
+      },
+      {
+        "id": "OYQV6wJPvtK0aNdV",
+        "uuid": "Compendium.tlc.wb-abilities.Item.OYQV6wJPvtK0aNdV",
+        "name": "Little Buddy",
+        "type": "ability"
+      },
+      {
+        "id": "BVftxsuD9UkeQqmN",
+        "uuid": "Compendium.tlc.wb-abilities.Item.BVftxsuD9UkeQqmN",
+        "name": "My Masterpiece",
+        "type": "ability"
+      }
+    ],
+    "transformsInto": "",
+    "starterItems": "",
+    "description": "<p>Humans make things dogs aren't supposed to use, but that's never stopped you. From microwaves to motorcycles, you're learning more than dogs normally should.</p><i>Westward Bound</i> imprint. Dogs take fear instead of harm. Start with these 4 gambit dots and add 5 more (only one gambit may reach 3), choose 2 special abilities, a Misbehavior and a Calling."
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

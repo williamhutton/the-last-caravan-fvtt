@@ -1,0 +1,4 @@
+node_modules
+packs/*/LOCK
+*.zip
+.DS_Store

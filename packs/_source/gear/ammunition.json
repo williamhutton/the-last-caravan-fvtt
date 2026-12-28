@@ -1,0 +1,40 @@
+{
+  "_id": "f6gE1C0ECMFqoUjA",
+  "_key": "!items!f6gE1C0ECMFqoUjA",
+  "name": "Ammunition",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "imprint",
+    "size": 1,
+    "uses": {
+      "spent": 0,
+      "max": 2
+    },
+    "refill": "normal",
+    "tags": "",
+    "traits": "Grants uses to a weapon 1:1",
+    "harm": 0,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>Suggested starting item: Bandage.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

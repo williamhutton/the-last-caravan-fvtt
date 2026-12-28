@@ -1,0 +1,31 @@
+<div class="tlc-card {{css}}">
+  <header class="card-header">
+    <h3 class="card-title">{{title}}</h3>
+    {{#if subtitle}}<div class="card-subtitle">{{subtitle}}</div>{{/if}}
+  </header>
+  {{#if dice}}
+    <ol class="card-dice">
+      {{#each dice}}<li class="die {{this.css}}" {{#if this.label}}data-tooltip="{{this.label}}"{{/if}}>{{this.result}}</li>{{/each}}
+    </ol>
+  {{/if}}
+  {{#each groups}}
+    <div class="card-group">
+      <div class="group-label">{{this.label}}</div>
+      <ol class="card-dice small">
+        {{#each this.dice}}<li class="die {{this.css}}">{{this.result}}</li>{{/each}}
+      </ol>
+      {{#if this.note}}<div class="group-note">{{this.note}}</div>{{/if}}
+    </div>
+  {{/each}}
+  {{#if outcome}}
+    <div class="card-outcome">
+      <div class="outcome-label">{{outcome.label}}</div>
+      {{#if outcome.text}}<div class="outcome-text">{{outcome.text}}</div>{{/if}}
+    </div>
+  {{/if}}
+  {{#if lines}}
+    <ul class="card-lines">
+      {{#each lines}}<li>{{{this}}}</li>{{/each}}
+    </ul>
+  {{/if}}
+</div>

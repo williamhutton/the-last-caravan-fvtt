@@ -1,0 +1,339 @@
+@use "../utils/variables" as v;
+
+.tlc-roller {
+  font-family: v.$font-ui;
+
+  .window-content {
+    background: v.$paper;
+  }
+
+  .roller-body {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .form-group {
+    margin: 0;
+
+    label {
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    input[type="number"] {
+      max-width: 70px;
+    }
+  }
+
+  .optional:not(.active) {
+    display: none;
+  }
+
+  .clash-grid {
+    display: grid;
+    grid-template-columns: 1fr 70px;
+    gap: 4px;
+  }
+
+  .hint {
+    font-size: 11px;
+    font-style: italic;
+    color: v.$gray-dark;
+    margin: 2px 0;
+  }
+
+  .warning {
+    color: v.$bad;
+    font-weight: 700;
+    font-size: 12px;
+  }
+
+  .roll-summary {
+    text-align: center;
+    font-size: 14px;
+    margin: 6px 0 2px;
+
+    b {
+      font-size: 18px;
+    }
+  }
+
+  .form-footer button {
+    font-weight: 800;
+    text-transform: uppercase;
+  }
+}
+
+.travel-form,
+.upkeep-form {
+  font-family: v.$font-ui;
+
+  h4 {
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 12px;
+    margin: 6px 0 2px;
+    border-bottom: 1px solid v.$gray;
+  }
+
+  .hint {
+    font-size: 11px;
+    font-style: italic;
+    color: v.$gray-dark;
+    margin: 2px 0;
+  }
+}
+
+.travel-form .travel-row {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr 64px 40px;
+  gap: 6px;
+  align-items: center;
+  padding: 2px 0;
+  border-bottom: 1px solid v.$gray;
+
+  .travel-who {
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .travel-small {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+
+    input[type="number"] {
+      width: 40px;
+    }
+  }
+}
+
+.tlc-card {
+  font-family: v.$font-ui;
+  border-left: 4px solid v.$gray-2;
+  padding-left: 6px;
+
+  &.critical,
+  &.success {
+    border-left-color: v.$good;
+  }
+
+  &.trouble {
+    border-left-color: v.$warn;
+  }
+
+  &.bad {
+    border-left-color: v.$bad;
+  }
+
+  &.heroism {
+    border-left-color: #6a7fd1;
+  }
+
+  .card-header {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    flex-wrap: wrap;
+
+    .card-img {
+      width: 36px;
+      height: 36px;
+      border: none;
+    }
+  }
+
+  .card-title {
+    font-size: 15px;
+    font-weight: 800;
+    margin: 0;
+    border: none;
+    text-transform: uppercase;
+  }
+
+  .card-subtitle {
+    font-size: 11px;
+    font-weight: 600;
+    color: v.$gray-dark;
+    width: 100%;
+  }
+
+  .card-dice {
+    list-style: none;
+    padding: 0;
+    margin: 6px 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3px;
+
+    .die {
+      width: 28px;
+      height: 28px;
+      line-height: 26px;
+      text-align: center;
+      font-weight: 800;
+      font-size: 15px;
+      border: 2px solid v.$gray-2;
+      border-radius: 5px;
+      background: v.$paper;
+      color: v.$gray-dark;
+
+      &.six {
+        border-color: v.$good;
+        color: v.$good;
+      }
+
+      &.mid {
+        border-color: v.$warn;
+        color: v.$warn;
+      }
+
+      &.low {
+        border-color: v.$bad;
+        color: v.$bad;
+      }
+
+      &.kept {
+        background: v.$ink;
+        color: v.$paper;
+        border-color: v.$ink;
+      }
+
+      &.passenger {
+        border-style: dashed;
+      }
+
+      &.side-b {
+        border-radius: 50%;
+      }
+    }
+
+    &.small .die {
+      width: 22px;
+      height: 22px;
+      line-height: 20px;
+      font-size: 12px;
+    }
+  }
+
+  .card-group {
+    margin: 4px 0;
+
+    .group-label {
+      font-weight: 700;
+      font-size: 12px;
+    }
+
+    .card-dice {
+      margin: 2px 0;
+    }
+
+    .group-note {
+      font-size: 11px;
+      color: v.$gray-dark;
+    }
+  }
+
+  .card-outcome {
+    margin: 4px 0;
+
+    .outcome-label {
+      font-weight: 800;
+      font-size: 14px;
+      text-transform: uppercase;
+    }
+
+    .outcome-text {
+      font-size: 12px;
+    }
+  }
+
+  &.critical .outcome-label,
+  &.success .outcome-label {
+    color: v.$good;
+  }
+
+  &.trouble .outcome-label {
+    color: v.$warn;
+  }
+
+  &.bad .outcome-label {
+    color: v.$bad;
+  }
+
+  .card-lines {
+    margin: 4px 0;
+    padding-left: 16px;
+    font-size: 12px;
+
+    .harm-dealt {
+      font-weight: 800;
+      color: v.$bad;
+    }
+  }
+
+  .card-tags {
+    font-size: 11px;
+    font-weight: 600;
+    margin: 4px 0;
+  }
+
+  .card-body {
+    font-size: 12px;
+  }
+}
+
+.chat-message .message-header .tlc-portrait {
+  flex: none;
+  margin-right: 5px;
+  border: none;
+  object-fit: cover;
+}
+
+#pause img {
+  width: auto;
+  height: 120px;
+}
+
+.roll-table-sheet {
+  &:not(.edit-mode) table[data-results] {
+    th.image,
+    td.image {
+      display: none;
+    }
+  }
+
+  [data-action="drawResult"] > i {
+    display: none;
+  }
+}
+
+.table-draw .table-results li > img {
+  display: none;
+}
+
+#hotbar .tlc-roller {
+  cursor: var(--cursor-pointer);
+  border: 2px solid transparent;
+  border-radius: 10px;
+  background: var(--slot-color, var(--color-cool-5-90));
+  width: var(--hotbar-size);
+  height: var(--hotbar-size);
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  img {
+    border: none;
+    width: 80%;
+  }
+}
+
+.directory-item.tlc-clock-entry img.thumbnail,
+.directory-item img.thumbnail[src*="systems/tlc/ui/"] {
+  background: v.$paper;
+}

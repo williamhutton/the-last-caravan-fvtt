@@ -1,0 +1,168 @@
+{
+  "_id": "smEwjaLPWQ0BgIEN",
+  "_key": "!tables!smEwjaLPWQ0BgIEN",
+  "name": "Heart (Experience)",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>Hearts are a defining part of your traveler's life. Roll or choose from whichever column you prefer.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "nobSKuUrUDd3YKTl",
+  "sort": 1200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "D5congPHoJqKZoU6",
+      "_key": "!tables.results!smEwjaLPWQ0BgIEN.D5congPHoJqKZoU6",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "I have a talent or profession where I get my sense of value and meaning.",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "1UtDhueAaVClchsT",
+      "_key": "!tables.results!smEwjaLPWQ0BgIEN.1UtDhueAaVClchsT",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Art has always played an important role in my life. I still take comfort from it.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "KOCaZyMFzVqhDTYw",
+      "_key": "!tables.results!smEwjaLPWQ0BgIEN.KOCaZyMFzVqhDTYw",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "In a small town in North America, there's a house. To me, that place is paradise.",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "C464TGWxn4MwigXa",
+      "_key": "!tables.results!smEwjaLPWQ0BgIEN.C464TGWxn4MwigXa",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Before the invasion, I got into a great school. I still believe I can go there after all this.",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "7Wmfmt1XLO4fSzJY",
+      "_key": "!tables.results!smEwjaLPWQ0BgIEN.7Wmfmt1XLO4fSzJY",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "I know it's gauche, but I really like how I look.",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "kCUUYnRTGe22nW1C",
+      "_key": "!tables.results!smEwjaLPWQ0BgIEN.kCUUYnRTGe22nW1C",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "I've worked incredibly hard to get where I am in life. That achievement means a lot to me.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

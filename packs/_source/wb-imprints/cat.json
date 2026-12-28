@@ -1,0 +1,106 @@
+{
+  "_id": "wqc0mpUeqhz7wgVF",
+  "_key": "!items!wqc0mpUeqhz7wgVF",
+  "name": "Cat",
+  "type": "imprint",
+  "img": "systems/tlc/ui/imprints/cat.webp",
+  "system": {
+    "requires": "westwardBound",
+    "key": "cat",
+    "tagline": "also here",
+    "color": "#2e3851",
+    "token": "systems/tlc/ui/imprints/cat-token.webp",
+    "gambitSet": "westward",
+    "gambits": {
+      "boss": 0,
+      "science": 0,
+      "drive": 0,
+      "fight": 0,
+      "harmonize": 1,
+      "lie": 1,
+      "rig": 0,
+      "search": 0,
+      "sneak": 2,
+      "aim": 0,
+      "talk": 0,
+      "distract": 0,
+      "teeth": 0,
+      "chase": 0,
+      "dig": 0,
+      "friends": 0,
+      "sniff": 0,
+      "bolt": 0,
+      "buttons": 0,
+      "understand": 0
+    },
+    "trackLabel": "fear",
+    "harmMax": 8,
+    "turningPoint": 4,
+    "hardTruth": false,
+    "inventorySlots": false,
+    "inventoryBase": 7,
+    "startingHeroism": 1,
+    "inadequacyLabel": "Misbehavior",
+    "triggers": [
+      "Do your own thing",
+      "Appear to defy the laws of physics",
+      "Say cryptic stuff"
+    ],
+    "abilities": [
+      {
+        "id": "TxLmfRU0D9Al5Mrf",
+        "uuid": "Compendium.tlc.wb-abilities.Item.TxLmfRU0D9Al5Mrf",
+        "name": "Always Land On Your Feet",
+        "type": "ability"
+      },
+      {
+        "id": "FKMmyj16uQOSDzHO",
+        "uuid": "Compendium.tlc.wb-abilities.Item.FKMmyj16uQOSDzHO",
+        "name": "Cheshire Grin",
+        "type": "ability"
+      },
+      {
+        "id": "28aRVlDFkQ52MA4W",
+        "uuid": "Compendium.tlc.wb-abilities.Item.28aRVlDFkQ52MA4W",
+        "name": "Loner",
+        "type": "ability"
+      },
+      {
+        "id": "JEB1g2XyV4UAjn8i",
+        "uuid": "Compendium.tlc.wb-abilities.Item.JEB1g2XyV4UAjn8i",
+        "name": "Ninth Life",
+        "type": "ability"
+      },
+      {
+        "id": "f5LOniBLOMFCeHeA",
+        "uuid": "Compendium.tlc.wb-abilities.Item.f5LOniBLOMFCeHeA",
+        "name": "What, Like It's Hard?",
+        "type": "ability"
+      },
+      {
+        "id": "KAYM4H1YCsAxaljQ",
+        "uuid": "Compendium.tlc.wb-abilities.Item.KAYM4H1YCsAxaljQ",
+        "name": "Your Laws Mean Nothing To Me",
+        "type": "ability"
+      }
+    ],
+    "transformsInto": "",
+    "starterItems": "",
+    "description": "<p>Humans love cats. Cats are tricksy, confusing, and not very nice, and sometimes they do the impossible — dogs are divided on whether that's good or bad.</p><i>Westward Bound</i> imprint. Dogs take fear instead of harm. Start with these 4 gambit dots and add 5 more (only one gambit may reach 3), choose 2 special abilities, a Misbehavior and a Calling."
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

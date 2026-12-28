@@ -1,0 +1,38 @@
+{
+  "_id": "WGwQPuABnxsQNwQB",
+  "_key": "!items!WGwQPuABnxsQNwQB",
+  "name": "Dig Dig Dig",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Snout",
+    "requires": "westwardBound",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "per": "",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>If you can remain uninterrupted for an hour, you can dig a tunnel of up to 50 feet or move up to 300 lbs of soil somewhere else. If interruption is a risk, you finish only after your allies fill a 4-part <i>keep watch</i> clock.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

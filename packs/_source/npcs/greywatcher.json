@@ -1,0 +1,45 @@
+{
+  "_id": "cG6DCYhd1vAvzuKd",
+  "_key": "!actors!cG6DCYhd1vAvzuKd",
+  "name": "Greywatcher",
+  "type": "npc",
+  "img": "systems/tlc/ui/npcs/greywatcher.webp",
+  "system": {
+    "faction": "",
+    "tier": 1,
+    "health": {
+      "value": 0,
+      "max": 25
+    },
+    "armor": 1,
+    "inventorySize": 0,
+    "abilities": "Harmonic Call that Pacifies All Who Hear",
+    "kind": "creature",
+    "description": "<p>A 100-foot insectoid strider: peaceful, beautiful, and struggling in the winter.</p>"
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Greywatcher",
+    "actorLink": false,
+    "texture": {
+      "src": "systems/tlc/ui/npcs/greywatcher-token.webp"
+    },
+    "disposition": -1,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 1300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

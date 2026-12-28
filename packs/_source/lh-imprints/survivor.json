@@ -1,0 +1,103 @@
+{
+  "_id": "vPIoujKrCtHTPKDQ",
+  "_key": "!items!vPIoujKrCtHTPKDQ",
+  "name": "Survivor",
+  "type": "imprint",
+  "img": "systems/tlc/ui/imprints/survivor.webp",
+  "system": {
+    "requires": "lostHighway",
+    "key": "survivor",
+    "tagline": "an Ek-ik-mak warrior and pioneer",
+    "color": "#d88448",
+    "token": "systems/tlc/ui/imprints/survivor-token.webp",
+    "gambitSet": "standard",
+    "gambits": {
+      "boss": 1,
+      "science": 0,
+      "drive": 0,
+      "fight": 2,
+      "harmonize": 1,
+      "lie": 0,
+      "rig": 0,
+      "search": 0,
+      "sneak": 0,
+      "aim": 0,
+      "talk": 0,
+      "distract": 0,
+      "teeth": 0,
+      "chase": 0,
+      "dig": 0,
+      "friends": 0,
+      "sniff": 0
+    },
+    "trackLabel": "harm",
+    "harmMax": 8,
+    "turningPoint": 4,
+    "hardTruth": false,
+    "inventorySlots": true,
+    "inventoryBase": 10,
+    "startingHeroism": 1,
+    "inadequacyLabel": "",
+    "triggers": [
+      "Leverage your massive size or crustacean armor",
+      "Give an invader's perspective",
+      "Use something human in an innovative or bizarre way"
+    ],
+    "abilities": [
+      {
+        "id": "VZJ78MoNEECtPUy9",
+        "uuid": "Compendium.tlc.lh-abilities.Item.VZJ78MoNEECtPUy9",
+        "name": "We Do Not Break",
+        "type": "ability"
+      },
+      {
+        "id": "lic1b3Yv1dL7a8E7",
+        "uuid": "Compendium.tlc.lh-abilities.Item.lic1b3Yv1dL7a8E7",
+        "name": "Breaker Builder Boxcart Guy",
+        "type": "ability"
+      },
+      {
+        "id": "5zTU9zK3jL7Y9pGH",
+        "uuid": "Compendium.tlc.lh-abilities.Item.5zTU9zK3jL7Y9pGH",
+        "name": "Crabbyback Ride",
+        "type": "ability"
+      },
+      {
+        "id": "xinxXkeIiUJMeqQz",
+        "uuid": "Compendium.tlc.lh-abilities.Item.xinxXkeIiUJMeqQz",
+        "name": "I Have Always Called My People Uiliani",
+        "type": "ability"
+      },
+      {
+        "id": "fD8hEsZaerkwAw6B",
+        "uuid": "Compendium.tlc.lh-abilities.Item.fD8hEsZaerkwAw6B",
+        "name": "The Ocean Speaks to Us",
+        "type": "ability"
+      },
+      {
+        "id": "Ua6FpOLrGHd5aM6C",
+        "uuid": "Compendium.tlc.lh-abilities.Item.Ua6FpOLrGHd5aM6C",
+        "name": "Shell Modification",
+        "type": "ability"
+      }
+    ],
+    "transformsInto": "",
+    "starterItems": "",
+    "description": "<p>An alien imprint from <i>Lost Highway</i>. An Ek-ik-mak who invaded on Aernian orders and, defected or abandoned, now has to make a new world here.</p><p>The Survivor starts with <b>10 inventory slots</b> and has four arms to hold and manipulate items.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

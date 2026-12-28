@@ -1,0 +1,38 @@
+{
+  "_id": "Ua6FpOLrGHd5aM6C",
+  "_key": "!items!Ua6FpOLrGHd5aM6C",
+  "name": "Shell Modification",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Survivor",
+    "requires": "lostHighway",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "per": "",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>Modify your shell in one of the following ways (set the armor or inventory bonus on this ability, or the sheet, to match):</p><ul><li>Deal 1 harm whenever an attacker moves Close</li><li>Gain +1 Armor</li><li>Gain +4 inventory slots</li></ul>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

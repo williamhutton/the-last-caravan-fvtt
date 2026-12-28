@@ -1,0 +1,40 @@
+{
+  "_id": "bj5HEZ3kMmw9uIVR",
+  "_key": "!items!bj5HEZ3kMmw9uIVR",
+  "name": "AmericOil Trip Guide",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "basic",
+    "size": 1,
+    "uses": {
+      "spent": 0,
+      "max": 4
+    },
+    "refill": "expended",
+    "tags": "",
+    "traits": "Slow, Find 1 fuel",
+    "harm": 0,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Personal Effects: Stuff at a Rest Stop</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 3100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "_id": "5EC07oFS6gahVCbn",
+  "_key": "!items!5EC07oFS6gahVCbn",
+  "name": "Symbol of Hope",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Innocent",
+    "requires": "",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 1
+    },
+    "per": "travel",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>Once during each Travel Phase, you may add 1 noise and <b>take 1 hard truth</b> to do one of the following:</p><ul><li>Automatically gain 2 supply</li><li>Prevent all travelers' harm from worsening</li></ul>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

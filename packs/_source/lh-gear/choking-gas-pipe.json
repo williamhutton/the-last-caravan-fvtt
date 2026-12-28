@@ -1,0 +1,40 @@
+{
+  "_id": "M37HLQSNbiENoIT9",
+  "_key": "!items!M37HLQSNbiENoIT9",
+  "name": "Choking gas pipe",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "military",
+    "size": 3,
+    "uses": {
+      "spent": 0,
+      "max": 3
+    },
+    "refill": "normal",
+    "tags": "",
+    "traits": "Near, Stuns, Targets 3",
+    "harm": 0,
+    "armor": 0,
+    "heal": 0,
+    "targets": 3,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Human Weapons: Improvised Weapons</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 9300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

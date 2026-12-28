@@ -1,0 +1,286 @@
+{
+  "_id": "CEi52ZZvCnoqirkI",
+  "_key": "!actors!CEi52ZZvCnoqirkI",
+  "name": "Firststepper",
+  "type": "npc",
+  "img": "systems/tlc/ui/npcs/firststepper.webp",
+  "system": {
+    "faction": "Anthemic Throne / other alien faction",
+    "tier": 4,
+    "health": {
+      "value": 0,
+      "max": 4
+    },
+    "armor": 0,
+    "inventorySize": 3,
+    "abilities": "",
+    "kind": "alien",
+    "description": "<p>The bulk of the Throne's Aernian footsoldiers: lightly armored advance troops, scouts or desperate wanderers.</p>"
+  },
+  "items": [
+    {
+      "_id": "Rth6eogZyF5Q8bMy",
+      "_key": "!actors.items!CEi52ZZvCnoqirkI.Rth6eogZyF5Q8bMy",
+      "name": "EMP grenade",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "military",
+        "size": 1,
+        "uses": {
+          "spent": 0,
+          "max": 1
+        },
+        "refill": "expended",
+        "tags": "Military*",
+        "traits": "Near, Disables electronics",
+        "harm": 0,
+        "armor": 0,
+        "heal": 0,
+        "targets": 0,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "QmRdie8MisDDWWzx",
+      "_key": "!actors.items!CEi52ZZvCnoqirkI.QmRdie8MisDDWWzx",
+      "name": "Harmonic rifle",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "alien",
+        "size": 2,
+        "uses": {
+          "spent": 0,
+          "max": 3
+        },
+        "refill": "rare",
+        "tags": "Alien*, Firearm",
+        "traits": "Far, Harm 2",
+        "harm": 2,
+        "armor": 0,
+        "heal": 0,
+        "targets": 0,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "PQu1wZJyXu3xJW1i",
+      "_key": "!actors.items!CEi52ZZvCnoqirkI.PQu1wZJyXu3xJW1i",
+      "name": "Heat knife",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "alien",
+        "size": 1,
+        "uses": {
+          "spent": 0,
+          "max": 3
+        },
+        "refill": "rare",
+        "tags": "Alien*, Military*",
+        "traits": "Burning, Close, Harm 1",
+        "harm": 1,
+        "armor": 0,
+        "heal": 0,
+        "targets": 0,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 300,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "nSabB8CZTu6cRe0V",
+      "_key": "!actors.items!CEi52ZZvCnoqirkI.nSabB8CZTu6cRe0V",
+      "name": "Smoke grenade",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "military",
+        "size": 1,
+        "uses": {
+          "spent": 0,
+          "max": 1
+        },
+        "refill": "expended",
+        "tags": "Military*",
+        "traits": "Near, -1d to Near attacks",
+        "harm": 0,
+        "armor": 0,
+        "heal": 0,
+        "targets": 0,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 400,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "7YwH1wr4YAGuAZOY",
+      "_key": "!actors.items!CEi52ZZvCnoqirkI.7YwH1wr4YAGuAZOY",
+      "name": "Stun-fist",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "alien",
+        "size": 2,
+        "uses": {
+          "spent": 0,
+          "max": 3
+        },
+        "refill": "rare",
+        "tags": "Alien*, Military*",
+        "traits": "Close, Harm 1 or Stuns, Targets 2",
+        "harm": 1,
+        "armor": 0,
+        "heal": 0,
+        "targets": 2,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 500,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "sLFjbtzKYFQTzT5d",
+      "_key": "!actors.items!CEi52ZZvCnoqirkI.sLFjbtzKYFQTzT5d",
+      "name": "Whirring pistols",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "alien",
+        "size": 1,
+        "uses": {
+          "spent": 0,
+          "max": 2
+        },
+        "refill": "rare",
+        "tags": "Alien*, Firearm",
+        "traits": "Burning, Harm 1, Near",
+        "harm": 1,
+        "armor": 0,
+        "heal": 0,
+        "targets": 0,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 600,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Firststepper",
+    "actorLink": false,
+    "texture": {
+      "src": "systems/tlc/ui/npcs/firststepper-token.webp"
+    },
+    "disposition": -1,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

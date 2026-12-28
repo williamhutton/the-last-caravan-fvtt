@@ -1,0 +1,166 @@
+{
+  "_id": "7FZGFYRALvc19ZmH",
+  "_key": "!actors!7FZGFYRALvc19ZmH",
+  "name": "Uiliani Shieldcracker",
+  "type": "npc",
+  "img": "systems/tlc/ui/npcs/uiliani-shieldcracker.webp",
+  "system": {
+    "faction": "Anthemic Throne / other alien faction",
+    "tier": 4,
+    "health": {
+      "value": 0,
+      "max": 4
+    },
+    "armor": 1,
+    "inventorySize": 4,
+    "abilities": "Claw Smash (Close, Harm 2)",
+    "kind": "alien",
+    "description": "<p>A massive, intelligent crab-like trooper used to intimidate and flatten opposition.</p>"
+  },
+  "items": [
+    {
+      "_id": "24J29nw0EJJJIeAo",
+      "_key": "!actors.items!7FZGFYRALvc19ZmH.24J29nw0EJJJIeAo",
+      "name": "Charging harmonic rifle",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "alien",
+        "size": 4,
+        "uses": {
+          "spent": 0,
+          "max": 2
+        },
+        "refill": "rare",
+        "tags": "Alien*, Firearm",
+        "traits": "Far, Harm 4, Must charge",
+        "harm": 4,
+        "armor": 0,
+        "heal": 0,
+        "targets": 0,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "RxiOoxMtvtmHu2cr",
+      "_key": "!actors.items!7FZGFYRALvc19ZmH.RxiOoxMtvtmHu2cr",
+      "name": "Heat knife",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "alien",
+        "size": 1,
+        "uses": {
+          "spent": 0,
+          "max": 3
+        },
+        "refill": "rare",
+        "tags": "Alien*, Military*",
+        "traits": "Burning, Close, Harm 1",
+        "harm": 1,
+        "armor": 0,
+        "heal": 0,
+        "targets": 0,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "vI33c2EbplHv2M5q",
+      "_key": "!actors.items!7FZGFYRALvc19ZmH.vI33c2EbplHv2M5q",
+      "name": "Thrumming shield",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "alien",
+        "size": 3,
+        "uses": {
+          "spent": 0,
+          "max": 2
+        },
+        "refill": "rare",
+        "tags": "Alien*, Military*",
+        "traits": "Armor 2, Close, Harm 2, Stuns",
+        "harm": 2,
+        "armor": 2,
+        "heal": 0,
+        "targets": 0,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 300,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Uiliani Shieldcracker",
+    "actorLink": false,
+    "texture": {
+      "src": "systems/tlc/ui/npcs/uiliani-shieldcracker-token.webp"
+    },
+    "disposition": -1,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

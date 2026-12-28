@@ -1,0 +1,168 @@
+{
+  "_id": "8AlAUyN6JhHzmmfG",
+  "_key": "!tables!8AlAUyN6JhHzmmfG",
+  "name": "Close Encounters: Alien Survivors",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>Behaviors and goals.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "k2M7K85scOfKwKjA",
+  "sort": 2900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "mo22ETdzSyQITEwg",
+      "_key": "!tables.results!8AlAUyN6JhHzmmfG.mo22ETdzSyQITEwg",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Sections of crashed ship nearby hold recorded memories of the dead and what happened to them.",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "8swvvjtzJCikTxbX",
+      "_key": "!tables.results!8AlAUyN6JhHzmmfG.8swvvjtzJCikTxbX",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "This beautiful alien forest, sprung up in just a few months, is tended by a nervous group of Aernians.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "WEiqmlPoCbwIOHOo",
+      "_key": "!tables.results!8AlAUyN6JhHzmmfG.WEiqmlPoCbwIOHOo",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Confused and emaciated Aernians sing in a choir each night. Join in to connect to a network of alien survivors.",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "LJf0bHs1PHqeEaN0",
+      "_key": "!tables.results!8AlAUyN6JhHzmmfG.LJf0bHs1PHqeEaN0",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Alien survivors scare you off by dredging up your most frightening memories or projecting their own to you.",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "IUX66UH7f28PZiiN",
+      "_key": "!tables.results!8AlAUyN6JhHzmmfG.IUX66UH7f28PZiiN",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Two Warsingers are using immense power to make a group of humans repair their vehicle.",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "ANhLBPBxBKFo6mAH",
+      "_key": "!tables.results!8AlAUyN6JhHzmmfG.ANhLBPBxBKFo6mAH",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Hungry aliens open fire on your caravan. They just want food, but they don't think you'll give it freely.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

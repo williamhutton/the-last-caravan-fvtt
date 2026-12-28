@@ -1,0 +1,30 @@
+{
+  "_id": "Pn5D5Qeyhs2k5HOf",
+  "_key": "!items!Pn5D5Qeyhs2k5HOf",
+  "name": "Broken Window",
+  "type": "feature",
+  "img": "systems/tlc/ui/actors/vehicle.svg",
+  "system": {
+    "kind": "minor",
+    "roll": 2,
+    "wearBonus": 0,
+    "storageBonus": 0,
+    "restriction": "",
+    "description": "<p>A window lets in snow and cold; the person sitting next to this window takes 1 harm every Upkeep Phase.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

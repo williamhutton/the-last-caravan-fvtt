@@ -1,0 +1,168 @@
+{
+  "_id": "z8XgCDhR7iF3h8oX",
+  "_key": "!tables!z8XgCDhR7iF3h8oX",
+  "name": "Close Encounters: Location",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "k2M7K85scOfKwKjA",
+  "sort": 3100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "D5sQPy8Olj2NX8fq",
+      "_key": "!tables.results!z8XgCDhR7iF3h8oX.D5sQPy8Olj2NX8fq",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Mothership wreckage site",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "HLUFrLOKX7KlVu5k",
+      "_key": "!tables.results!z8XgCDhR7iF3h8oX.HLUFrLOKX7KlVu5k",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Echoing sewage pipe",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "psfeynLsaKLOJukf",
+      "_key": "!tables.results!z8XgCDhR7iF3h8oX.psfeynLsaKLOJukf",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Xenoformed lake",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "dWLpbIAJ9378AtDu",
+      "_key": "!tables.results!z8XgCDhR7iF3h8oX.dWLpbIAJ9378AtDu",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Abandoned concert hall",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "tcxsebQCtLDPx3Ek",
+      "_key": "!tables.results!z8XgCDhR7iF3h8oX.tcxsebQCtLDPx3Ek",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Malfunctioning colony pod",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "0XOohgIcwgn7tbuS",
+      "_key": "!tables.results!z8XgCDhR7iF3h8oX.0XOohgIcwgn7tbuS",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Ancient temple in dreams",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

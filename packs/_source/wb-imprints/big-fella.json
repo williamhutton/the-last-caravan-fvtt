@@ -1,0 +1,106 @@
+{
+  "_id": "9sD9VPgy65etYkjk",
+  "_key": "!items!9sD9VPgy65etYkjk",
+  "name": "Big Fella",
+  "type": "imprint",
+  "img": "systems/tlc/ui/imprints/bigfella.webp",
+  "system": {
+    "requires": "westwardBound",
+    "key": "bigfella",
+    "tagline": "a large but gentle soul",
+    "color": "#d6b124",
+    "token": "systems/tlc/ui/imprints/bigfella-token.webp",
+    "gambitSet": "westward",
+    "gambits": {
+      "boss": 0,
+      "science": 0,
+      "drive": 0,
+      "fight": 2,
+      "harmonize": 0,
+      "lie": 0,
+      "rig": 0,
+      "search": 0,
+      "sneak": 0,
+      "aim": 0,
+      "talk": 0,
+      "distract": 0,
+      "teeth": 0,
+      "chase": 0,
+      "dig": 0,
+      "friends": 2,
+      "sniff": 0,
+      "bolt": 0,
+      "buttons": 0,
+      "understand": 0
+    },
+    "trackLabel": "fear",
+    "harmMax": 8,
+    "turningPoint": 4,
+    "hardTruth": false,
+    "inventorySlots": false,
+    "inventoryBase": 7,
+    "startingHeroism": 1,
+    "inadequacyLabel": "Misbehavior",
+    "triggers": [
+      "Act BIG",
+      "Say something soft-hearted",
+      "Behave like a smaller dog in a social situation"
+    ],
+    "abilities": [
+      {
+        "id": "Nr6O89wdWXoGCpup",
+        "uuid": "Compendium.tlc.wb-abilities.Item.Nr6O89wdWXoGCpup",
+        "name": "Oh, Gosh!",
+        "type": "ability"
+      },
+      {
+        "id": "BpzRmHnYVlq3dfFK",
+        "uuid": "Compendium.tlc.wb-abilities.Item.BpzRmHnYVlq3dfFK",
+        "name": "I Would Do Anything For a Bacon Bit Right Now",
+        "type": "ability"
+      },
+      {
+        "id": "Wg5jH2RE0mIdQr1H",
+        "uuid": "Compendium.tlc.wb-abilities.Item.Wg5jH2RE0mIdQr1H",
+        "name": "Lemme Get That For Ya",
+        "type": "ability"
+      },
+      {
+        "id": "WtI58F9TJSoH7rc4",
+        "uuid": "Compendium.tlc.wb-abilities.Item.WtI58F9TJSoH7rc4",
+        "name": "'Scuse Me, Pardon Me",
+        "type": "ability"
+      },
+      {
+        "id": "qiiAZRY67k9x1FN7",
+        "uuid": "Compendium.tlc.wb-abilities.Item.qiiAZRY67k9x1FN7",
+        "name": "What Do We Say to Bullies?",
+        "type": "ability"
+      },
+      {
+        "id": "jK7JVtA8MI3dqH9l",
+        "uuid": "Compendium.tlc.wb-abilities.Item.jK7JVtA8MI3dqH9l",
+        "name": "Whoa There, Little Guy!",
+        "type": "ability"
+      }
+    ],
+    "transformsInto": "",
+    "starterItems": "",
+    "description": "<p>You were a puppy once, but in a few weeks you became a giant. You can be strong and even terrifying — but you'd rather get scratched behind the ears.</p><i>Westward Bound</i> imprint. Dogs take fear instead of harm. Start with these 4 gambit dots and add 5 more (only one gambit may reach 3), choose 2 special abilities, a Misbehavior and a Calling."
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

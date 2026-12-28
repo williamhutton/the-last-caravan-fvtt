@@ -1,0 +1,103 @@
+{
+  "_id": "OJoOBi9WGnogDMS0",
+  "_key": "!items!OJoOBi9WGnogDMS0",
+  "name": "Singer",
+  "type": "imprint",
+  "img": "systems/tlc/ui/imprints/singer.webp",
+  "system": {
+    "requires": "lostHighway",
+    "key": "singer",
+    "tagline": "an Aernian potentate and thaumaturge",
+    "color": "#b4c054",
+    "token": "systems/tlc/ui/imprints/singer-token.webp",
+    "gambitSet": "standard",
+    "gambits": {
+      "boss": 0,
+      "science": 0,
+      "drive": 0,
+      "fight": 0,
+      "harmonize": 2,
+      "lie": 0,
+      "rig": 0,
+      "search": 0,
+      "sneak": 0,
+      "aim": 0,
+      "talk": 2,
+      "distract": 0,
+      "teeth": 0,
+      "chase": 0,
+      "dig": 0,
+      "friends": 0,
+      "sniff": 0
+    },
+    "trackLabel": "harm",
+    "harmMax": 8,
+    "turningPoint": 4,
+    "hardTruth": false,
+    "inventorySlots": true,
+    "inventoryBase": 7,
+    "startingHeroism": 1,
+    "inadequacyLabel": "",
+    "triggers": [
+      "Channel Song",
+      "Share Aernian culture or try something human",
+      "Speak passionately in musical terms"
+    ],
+    "abilities": [
+      {
+        "id": "4quA8bTXpN95UMpm",
+        "uuid": "Compendium.tlc.lh-abilities.Item.4quA8bTXpN95UMpm",
+        "name": "Songshaper",
+        "type": "ability"
+      },
+      {
+        "id": "FEbH2H5GJUBLEMYj",
+        "uuid": "Compendium.tlc.lh-abilities.Item.FEbH2H5GJUBLEMYj",
+        "name": "Advanced Earth Training",
+        "type": "ability"
+      },
+      {
+        "id": "OINfUyGHqcqAXq0b",
+        "uuid": "Compendium.tlc.lh-abilities.Item.OINfUyGHqcqAXq0b",
+        "name": "Anthem",
+        "type": "ability"
+      },
+      {
+        "id": "C1CRMinYlRHO4He3",
+        "uuid": "Compendium.tlc.lh-abilities.Item.C1CRMinYlRHO4He3",
+        "name": "Divine Wind",
+        "type": "ability"
+      },
+      {
+        "id": "PR6RQoYCoFYfnpjN",
+        "uuid": "Compendium.tlc.lh-abilities.Item.PR6RQoYCoFYfnpjN",
+        "name": "Orator",
+        "type": "ability"
+      },
+      {
+        "id": "1KwzMlelDOT762n4",
+        "uuid": "Compendium.tlc.lh-abilities.Item.1KwzMlelDOT762n4",
+        "name": "Warsinger",
+        "type": "ability"
+      }
+    ],
+    "transformsInto": "",
+    "starterItems": "",
+    "description": "<p>An alien imprint from <i>Lost Highway</i>. Whether trained by an ancient order or cultivated in a laboratory, the Singer wields Song as tool, guide, and saving grace.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

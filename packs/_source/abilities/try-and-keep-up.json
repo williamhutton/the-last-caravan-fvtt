@@ -1,0 +1,38 @@
+{
+  "_id": "8kNfGmkZHZjnVoVi",
+  "_key": "!items!8kNfGmkZHZjnVoVi",
+  "name": "Try and Keep Up",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Innocent (Changed)",
+    "requires": "",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 1
+    },
+    "per": "region",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>Once per Region, choose another traveler. You and that traveler <b>gain 1 armor</b> for the rest of this encounter, and do not make Turning Point rolls even if triggered.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

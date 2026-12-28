@@ -1,0 +1,38 @@
+{
+  "_id": "FMxVJSwH5l8BFA1J",
+  "_key": "!items!FMxVJSwH5l8BFA1J",
+  "name": "She Can Take It",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Wrench",
+    "requires": "",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "per": "",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>You may spend 1 heroism to do one of the following:</p><ul><li>Push your vehicle beyond normally-possible speeds</li><li>Tow an object that weighs up to 20 tons for a Travel Phase</li></ul>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 3100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

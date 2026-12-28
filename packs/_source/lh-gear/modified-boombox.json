@@ -1,0 +1,40 @@
+{
+  "_id": "MwsPXwG8uhPknawt",
+  "_key": "!items!MwsPXwG8uhPknawt",
+  "name": "Modified boombox",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "military",
+    "size": 3,
+    "uses": {
+      "spent": 0,
+      "max": 2
+    },
+    "refill": "normal",
+    "tags": "Programming*",
+    "traits": "Near, Harm 2, Targets 5 (Aernian targets only)",
+    "harm": 2,
+    "armor": 0,
+    "heal": 0,
+    "targets": 5,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Human Weapons: Improvised Weapons</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 9600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

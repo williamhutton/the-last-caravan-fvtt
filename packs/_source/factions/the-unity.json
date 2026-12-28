@@ -1,0 +1,48 @@
+{
+  "_id": "xMAjSCi8Xbq5nBe2",
+  "_key": "!actors!xMAjSCi8Xbq5nBe2",
+  "name": "The Unity",
+  "type": "faction",
+  "img": "systems/tlc/ui/factions/the-unity.webp",
+  "system": {
+    "tier": 3,
+    "side": "alien",
+    "major": true,
+    "rapport": 0,
+    "tokens": {
+      "value": 0,
+      "max": 2
+    },
+    "summary": "Aernian Elders and their followers seeking peace between aliens and humans.",
+    "goals": "Gather the Elders\nRetrieve vital lost artifacts\nMake human and alien allies\nResolve regional conflicts peacefully\nBecome strong enough to influence the major players",
+    "persons": "Imlyan Emlai, the oldest living Aernian Elder\nTwice-Lauded Bamea Dariamian",
+    "assets": "The Elder Council\nScattered Operatives",
+    "benefits": "<p><b>Genetic Composing.</b> When the caravan Advances with a Unity passenger, choose one traveler who hasn't yet received this: they gain two Advance benefits instead of one.</p><p><b>In Unison.</b> Unity NPCs are immune to Frightens. They grant nearby allies +1d to Harmonize With Alien Stuff.</p>",
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "The Unity",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/tlc/ui/factions/the-unity.webp"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

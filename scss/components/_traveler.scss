@@ -1,0 +1,393 @@
+@use "../utils/variables" as v;
+
+.tlc.actor.traveler {
+  .traveler-form {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+
+  .traveler-header {
+    .imprint-title {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+
+      .imprint-select {
+        font-family: v.$font-title;
+        font-size: 36px;
+        line-height: 1;
+        height: 44px;
+        text-transform: uppercase;
+        padding: 0;
+        max-width: 100%;
+        letter-spacing: 0.01em;
+      }
+    }
+
+    .tagline {
+      font-size: 13px;
+      margin: -2px 0 4px;
+      color: v.$ink-soft;
+      font-weight: 600;
+      text-decoration: underline;
+      text-decoration-color: var(--imprint);
+      text-decoration-thickness: 3px;
+    }
+  }
+
+  .traveler-grid {
+    display: grid;
+    grid-template-columns: 260px 1fr 210px;
+    gap: 10px;
+    align-items: start;
+  }
+
+  .gambit-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    .gambit {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 3px 0;
+
+      .gambit-label {
+        font-size: 13px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.01em;
+      }
+    }
+  }
+
+  .advance-panel {
+    background: v.$paper-2;
+    font-size: 12px;
+
+    p {
+      margin: 0 0 2px;
+    }
+
+    .side-title {
+      color: v.$gray-2;
+      font-size: 13px;
+    }
+
+    button {
+      margin-top: 4px;
+      width: 100%;
+    }
+  }
+
+  .vehicle-link {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    font-weight: 700;
+
+    .vehicle-unlink {
+      margin-left: auto;
+    }
+  }
+
+  .harm-panel {
+    background: linear-gradient(90deg, v.$paper 30%, v.$harm-soft 100%);
+
+    &.worsening {
+      background: linear-gradient(90deg, v.$harm-soft 0%, v.$harm 100%);
+    }
+
+    .tp-label {
+      margin-left: auto;
+      font-size: 11px;
+      font-weight: 500;
+      text-transform: none;
+    }
+
+    .harm-track .pip {
+      width: 22px;
+      height: 22px;
+    }
+
+    .harm-ends {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      margin-top: 2px;
+    }
+
+    .armor-line {
+      margin: 4px 0 0;
+      font-size: 12px;
+      font-weight: 700;
+    }
+  }
+
+  .hard-truth-panel {
+    background: linear-gradient(90deg, v.$paper 50%, v.$gray 100%);
+
+    .tlc-track .pip {
+      width: 20px;
+      height: 20px;
+    }
+  }
+
+  .clocks-panel {
+    .clock-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+      gap: 8px;
+    }
+
+    .own-clock {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+
+      &.full .tlc-clock .clock-rim {
+        stroke: v.$bad;
+      }
+
+      .clock-name {
+        text-align: center;
+        font-weight: 700;
+        width: 100%;
+      }
+
+      .clock-meta {
+        display: flex;
+        gap: 6px;
+        align-items: center;
+        font-size: 11px;
+
+        select {
+          height: 20px;
+          font-size: 11px;
+        }
+      }
+    }
+
+    .empty {
+      grid-column: 1 / -1;
+    }
+  }
+
+  .heroism-panel {
+    padding: 0;
+
+    .heroism-title {
+      padding: 6px 8px;
+      background: linear-gradient(90deg, var(--imprint) 0%, v.$paper 90%);
+      margin: 0;
+    }
+
+    .heroism-track {
+      padding: 6px 8px;
+
+      .pip {
+        width: 24px;
+        height: 24px;
+      }
+    }
+
+    .heroism-spend {
+      background: v.$gray;
+      padding: 6px 8px;
+      font-size: 12px;
+      clip-path: polygon(0 0, 100% 0, 100% 88%, 50% 100%, 0 88%);
+      padding-bottom: 14px;
+    }
+
+    .heroism-gain {
+      padding: 6px 8px;
+      font-size: 12px;
+
+      .imprint-trigger {
+        background: var(--imprint-soft);
+        margin: 0 -8px 2px;
+        padding-left: 22px;
+
+        &::before {
+          left: 10px;
+        }
+      }
+    }
+
+    a.gain-heroism,
+    a.spend-item {
+      cursor: pointer;
+
+      &:hover {
+        color: v.$good;
+        text-decoration: underline;
+      }
+    }
+  }
+
+  .abilities-panel {
+    background: linear-gradient(180deg, var(--imprint-soft) 0%, v.$paper 60%);
+
+    .ability-list .item-row {
+      align-items: flex-start;
+      padding-top: 2px;
+    }
+
+    .pick-circle {
+      width: 16px;
+      height: 16px;
+      border: 2px solid v.$ink;
+      border-radius: 50%;
+      background: v.$paper;
+      flex: none;
+      margin-top: 2px;
+
+      &.on {
+        background: v.$ink;
+      }
+    }
+
+    .ability.active .item-name {
+      text-decoration: underline;
+      text-decoration-color: var(--imprint);
+      text-decoration-thickness: 3px;
+    }
+
+    .uses-track {
+      margin-left: 6px;
+    }
+
+    .per {
+      font-size: 11px;
+      color: v.$gray-dark;
+    }
+  }
+
+  .reset-panel .reset-buttons {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+
+    button {
+      flex: 1;
+    }
+  }
+
+  .inventory-panel.over {
+    border-color: v.$bad;
+  }
+
+  .inventory-config {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    font-size: 11px;
+
+    input {
+      width: 50px;
+    }
+  }
+
+  .track-config .config-grid {
+    max-width: 380px;
+  }
+}
+
+.tlc.actor .gear-list {
+  .gear-header,
+  .item-row {
+    display: grid;
+    grid-template-columns: minmax(140px, 1.4fr) 34px minmax(90px, 0.9fr) 1.6fr auto;
+    gap: 6px;
+    align-items: center;
+  }
+
+  .gear-header {
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: v.$gray-dark;
+    border-bottom: 1.5px solid v.$ink;
+    padding-bottom: 2px;
+  }
+
+  &.no-size .gear-header,
+  &.no-size .item-row {
+    grid-template-columns: minmax(140px, 1.4fr) minmax(90px, 0.9fr) 1.6fr auto;
+  }
+
+  .col-name {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+
+    .item-icon {
+      width: 22px;
+      height: 22px;
+      border: none;
+      flex: none;
+    }
+  }
+
+  .col-size {
+    text-align: center;
+    font-weight: 700;
+  }
+
+  .col-uses {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+
+    .refill {
+      font-weight: 800;
+      font-size: 11px;
+    }
+  }
+
+  .col-tags {
+    font-size: 11px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 6px;
+
+    .stat {
+      font-weight: 800;
+      padding: 0 4px;
+      border-radius: 2px;
+      background: v.$gray;
+
+      &.harm {
+        background: v.$harm-soft;
+      }
+
+      &.heal {
+        background: #d7ecdb;
+      }
+    }
+
+    .tags {
+      font-weight: 600;
+    }
+
+    .traits {
+      font-style: italic;
+    }
+  }
+
+  .gear.depleted .item-name {
+    text-decoration: line-through;
+    color: v.$gray-dark;
+  }
+
+  .gear.armor-on {
+    background: #e7eef8;
+  }
+}

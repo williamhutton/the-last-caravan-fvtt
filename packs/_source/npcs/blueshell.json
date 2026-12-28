@@ -1,0 +1,45 @@
+{
+  "_id": "PZoPFevxJh9J3cPe",
+  "_key": "!actors!PZoPFevxJh9J3cPe",
+  "name": "Blueshell",
+  "type": "npc",
+  "img": "systems/tlc/ui/npcs/blueshell.webp",
+  "system": {
+    "faction": "",
+    "tier": 1,
+    "health": {
+      "value": 0,
+      "max": 6
+    },
+    "armor": 3,
+    "inventorySize": 0,
+    "abilities": "Acid Touch",
+    "kind": "creature",
+    "description": "<p>An enormous shelled grazer that leaves acidic goop. Defensive; rarely aggressive.</p>"
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Blueshell",
+    "actorLink": false,
+    "texture": {
+      "src": "systems/tlc/ui/npcs/blueshell-token.webp"
+    },
+    "disposition": -1,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 1100,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

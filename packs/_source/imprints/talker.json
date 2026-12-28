@@ -1,0 +1,103 @@
+{
+  "_id": "cE3DnEXX1sOEctHw",
+  "_key": "!items!cE3DnEXX1sOEctHw",
+  "name": "Talker",
+  "type": "imprint",
+  "img": "systems/tlc/ui/imprints/talker.webp",
+  "system": {
+    "requires": "",
+    "key": "talker",
+    "tagline": "a charismatic negotiator and liaison",
+    "color": "#f4e38d",
+    "token": "systems/tlc/ui/imprints/talker-token.webp",
+    "gambitSet": "standard",
+    "gambits": {
+      "boss": 1,
+      "science": 0,
+      "drive": 0,
+      "fight": 0,
+      "harmonize": 0,
+      "lie": 1,
+      "rig": 0,
+      "search": 0,
+      "sneak": 0,
+      "aim": 0,
+      "talk": 2,
+      "distract": 0,
+      "teeth": 0,
+      "chase": 0,
+      "dig": 0,
+      "friends": 0,
+      "sniff": 0
+    },
+    "trackLabel": "harm",
+    "harmMax": 8,
+    "turningPoint": 4,
+    "hardTruth": false,
+    "inventorySlots": true,
+    "inventoryBase": 7,
+    "startingHeroism": 1,
+    "inadequacyLabel": "",
+    "triggers": [
+      "Make a new connection or a bold request",
+      "Let your words do the work",
+      "Explain to someone how they should solve a problem"
+    ],
+    "abilities": [
+      {
+        "id": "plD93PN0yzbm6mPv",
+        "uuid": "Compendium.tlc.abilities.Item.plD93PN0yzbm6mPv",
+        "name": "Friendmaker",
+        "type": "ability"
+      },
+      {
+        "id": "HoUSJeph2lr9w0GC",
+        "uuid": "Compendium.tlc.abilities.Item.HoUSJeph2lr9w0GC",
+        "name": "A Cheap Trick and a Cheesy One-Liner",
+        "type": "ability"
+      },
+      {
+        "id": "KCPQBbM2bsHhBIff",
+        "uuid": "Compendium.tlc.abilities.Item.KCPQBbM2bsHhBIff",
+        "name": "Human Can Opener",
+        "type": "ability"
+      },
+      {
+        "id": "CKocWqMgfqEmJHEe",
+        "uuid": "Compendium.tlc.abilities.Item.CKocWqMgfqEmJHEe",
+        "name": "I Know a Guy",
+        "type": "ability"
+      },
+      {
+        "id": "B7Fythy2au5sW7bk",
+        "uuid": "Compendium.tlc.abilities.Item.B7Fythy2au5sW7bk",
+        "name": "Judge of Character",
+        "type": "ability"
+      },
+      {
+        "id": "jb3UnGTerZXGcBMD",
+        "uuid": "Compendium.tlc.abilities.Item.jb3UnGTerZXGcBMD",
+        "name": "Pretty Good Plan",
+        "type": "ability"
+      }
+    ],
+    "transformsInto": "",
+    "starterItems": "Cooking spices, Fancy wristwatch, Inspirational book, Phone directory, Sanitary wipes, Small pistol",
+    "description": "<p>Talkers negotiate and get people to help them. Play one if you want to solve problems with words.</p><p>Recommended first ability: <b>Friendmaker</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 500,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

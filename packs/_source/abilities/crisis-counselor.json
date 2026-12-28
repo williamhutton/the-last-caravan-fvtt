@@ -1,0 +1,38 @@
+{
+  "_id": "LpCHE25opTC3MLjk",
+  "_key": "!items!LpCHE25opTC3MLjk",
+  "name": "Crisis Counselor",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "crisisCounselor",
+    "imprint": "Bandage",
+    "requires": "",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "per": "",
+    "heroismBonus": 1,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>Add a space to your Heroism Track. Whenever another traveler Shatters after a Turning Point roll, you gain <b>2 heroism</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

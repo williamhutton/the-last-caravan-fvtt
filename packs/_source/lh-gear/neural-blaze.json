@@ -1,0 +1,40 @@
+{
+  "_id": "il0ObPaEwTHWksO6",
+  "_key": "!items!il0ObPaEwTHWksO6",
+  "name": "Neural blaze",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "alien",
+    "size": 2,
+    "uses": {
+      "spent": 0,
+      "max": 8
+    },
+    "refill": "expended",
+    "tags": "Alien*",
+    "traits": "Harm 3, Near, After a successful attack, expend 1 use at any range to Blind, Stun, or Harm 1",
+    "harm": 3,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Alien Weapons: Unique Weapons</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 8300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

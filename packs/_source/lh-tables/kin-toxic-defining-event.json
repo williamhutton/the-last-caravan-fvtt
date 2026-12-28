@@ -1,0 +1,168 @@
+{
+  "_id": "GEvDPxtYnApFAiMX",
+  "_key": "!tables!GEvDPxtYnApFAiMX",
+  "name": "Kin (Toxic): Defining Event",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>Roll a defining event and take the linked philosophy, or mix and match. Family issues can be sensitive: use safety tools.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "H9MH92ZrpZztozhB",
+  "sort": 300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "TmdKLeyE29aNUbCA",
+      "_key": "!tables.results!GEvDPxtYnApFAiMX.TmdKLeyE29aNUbCA",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A problematic parent's actions still ripple through our family.",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "1IJ9WsXa1g2bi6Wh",
+      "_key": "!tables.results!GEvDPxtYnApFAiMX.1IJ9WsXa1g2bi6Wh",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A marriage went wrong in the worst way imaginable.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "sqGDE9zcloi8p50H",
+      "_key": "!tables.results!GEvDPxtYnApFAiMX.sqGDE9zcloi8p50H",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A crime committed by a family member had long-term consequences.",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "B7hPhmdXy7ZgFZlv",
+      "_key": "!tables.results!GEvDPxtYnApFAiMX.B7hPhmdXy7ZgFZlv",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "An accident, addiction, or loss that destroyed someone beautiful.",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "gi7KDrMQeDpCDzHC",
+      "_key": "!tables.results!GEvDPxtYnApFAiMX.gi7KDrMQeDpCDzHC",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A relied-upon individual crumbled, revealing the family's true values.",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "dxYh6UaDXSmjC37p",
+      "_key": "!tables.results!GEvDPxtYnApFAiMX.dxYh6UaDXSmjC37p",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Battling over a house or the family fortune split us into factions.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

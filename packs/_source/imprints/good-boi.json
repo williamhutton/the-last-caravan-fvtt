@@ -1,0 +1,97 @@
+{
+  "_id": "2FveDZewhTPvULDl",
+  "_key": "!items!2FveDZewhTPvULDl",
+  "name": "Good Boi",
+  "type": "imprint",
+  "img": "systems/tlc/ui/imprints/goodboi.webp",
+  "system": {
+    "requires": "",
+    "key": "goodboi",
+    "tagline": "a loyal friend and sniffer",
+    "color": "#c8ae93",
+    "token": "systems/tlc/ui/imprints/goodboi-token.webp",
+    "gambitSet": "goodboi",
+    "gambits": {
+      "boss": 0,
+      "science": 0,
+      "drive": 0,
+      "fight": 0,
+      "harmonize": 0,
+      "lie": 0,
+      "rig": 0,
+      "search": 0,
+      "sneak": 0,
+      "aim": 0,
+      "talk": 0,
+      "distract": 0,
+      "teeth": 0,
+      "chase": 1,
+      "dig": 1,
+      "friends": 0,
+      "sniff": 2
+    },
+    "trackLabel": "fear",
+    "harmMax": 8,
+    "turningPoint": 4,
+    "hardTruth": false,
+    "inventorySlots": true,
+    "inventoryBase": 3,
+    "startingHeroism": 2,
+    "inadequacyLabel": "Misbehavior",
+    "triggers": [
+      "Go on the hunt for something or someone",
+      "Inform your people about something they can't smell or see",
+      "Cuddle with a human"
+    ],
+    "abilities": [
+      {
+        "id": "zexHyAoIB8bIxV94",
+        "uuid": "Compendium.tlc.abilities.Item.zexHyAoIB8bIxV94",
+        "name": "Human's Best Friend",
+        "type": "ability"
+      },
+      {
+        "id": "P2KxY8F1H7Rmsdt6",
+        "uuid": "Compendium.tlc.abilities.Item.P2KxY8F1H7Rmsdt6",
+        "name": "Born Hunter",
+        "type": "ability"
+      },
+      {
+        "id": "5IE1mPCcAMHGeLIB",
+        "uuid": "Compendium.tlc.abilities.Item.5IE1mPCcAMHGeLIB",
+        "name": "Favored Prey",
+        "type": "ability"
+      },
+      {
+        "id": "JtKMbLXOv49e4uCg",
+        "uuid": "Compendium.tlc.abilities.Item.JtKMbLXOv49e4uCg",
+        "name": "What Is That?",
+        "type": "ability"
+      },
+      {
+        "id": "zrr5xUsURc03U42J",
+        "uuid": "Compendium.tlc.abilities.Item.zrr5xUsURc03U42J",
+        "name": "Wolfkin",
+        "type": "ability"
+      }
+    ],
+    "transformsInto": "",
+    "starterItems": "A stick or toy (and 1 extra heroism)",
+    "description": "<p>Good Bois are the loyal canine friends of the travelers. Play one if you want to run fast and get pats.</p><p>The Good Boi has a <b>Fear Track</b> instead of a Harm Track; when it fills, the Good Boi flees permanently. They have a 3-slot backpack, Misbehaviors instead of Inadequacies, and can't use most items that need hands.</p><p>Recommended first ability: <b>Human's Best Friend</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

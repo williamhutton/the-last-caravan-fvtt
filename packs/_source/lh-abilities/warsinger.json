@@ -1,0 +1,38 @@
+{
+  "_id": "1KwzMlelDOT762n4",
+  "_key": "!items!1KwzMlelDOT762n4",
+  "name": "Warsinger",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Singer",
+    "requires": "lostHighway",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "per": "",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 1,
+    "trigger": "",
+    "description": "<p>You gain <b>+1 Armor</b> and deal <b>+1 harm</b> with attacks that use Harmonize With Alien Stuff.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

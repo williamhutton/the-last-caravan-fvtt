@@ -1,0 +1,168 @@
+{
+  "_id": "UzHyhZGxhbjaanBF",
+  "_key": "!tables!UzHyhZGxhbjaanBF",
+  "name": "Close Encounters: Circumstance",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "k2M7K85scOfKwKjA",
+  "sort": 3200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "f6psIivH91EHLk8F",
+      "_key": "!tables.results!UzHyhZGxhbjaanBF.f6psIivH91EHLk8F",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "The smoking crystal ruin is full of unique alien tech.",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "Ihw77pfSHCED7KkP",
+      "_key": "!tables.results!UzHyhZGxhbjaanBF.Ihw77pfSHCED7KkP",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "This peaceful place is full of delicious alien fruit.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "3SuwkFEMoqBBHoUE",
+      "_key": "!tables.results!UzHyhZGxhbjaanBF.3SuwkFEMoqBBHoUE",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Echoes provide natural defense for aliens nursing wounds.",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "c5iO8OymB4AJVS7X",
+      "_key": "!tables.results!UzHyhZGxhbjaanBF.c5iO8OymB4AJVS7X",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Gorgeous music pours from a place at sunrise and sunset.",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "knqqGwZ9CEvL0X7q",
+      "_key": "!tables.results!UzHyhZGxhbjaanBF.knqqGwZ9CEvL0X7q",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A repeating distress signal shouts a set of coordinates — “Help us!”",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "6RbdeIhy457X4TZU",
+      "_key": "!tables.results!UzHyhZGxhbjaanBF.6RbdeIhy457X4TZU",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Your dreams are guiding you to a place of importance.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

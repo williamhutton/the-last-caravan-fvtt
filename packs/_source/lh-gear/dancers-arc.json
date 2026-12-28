@@ -1,0 +1,40 @@
+{
+  "_id": "fDVNIE7o36lG6cRc",
+  "_key": "!items!fDVNIE7o36lG6cRc",
+  "name": "Dancer's arc",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "alien",
+    "size": 3,
+    "uses": {
+      "spent": 0,
+      "max": 5
+    },
+    "refill": "normal",
+    "tags": "Alien*, Melee",
+    "traits": "Close, Harm 1, Each time you target a new opponent this Encounter, +1 harm",
+    "harm": 1,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Alien Weapons: Melee</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 7400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

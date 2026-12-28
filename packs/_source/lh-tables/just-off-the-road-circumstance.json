@@ -1,0 +1,168 @@
+{
+  "_id": "M3xFgwRTHsULjfxh",
+  "_key": "!tables!M3xFgwRTHsULjfxh",
+  "name": "Just Off the Road: Circumstance",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "k2M7K85scOfKwKjA",
+  "sort": 1700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "J98GyIaXMA29ktbx",
+      "_key": "!tables.results!M3xFgwRTHsULjfxh.J98GyIaXMA29ktbx",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "To look at this place, you'd never know there was a war.",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "2p3759aImVFBv3b3",
+      "_key": "!tables.results!M3xFgwRTHsULjfxh.2p3759aImVFBv3b3",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Dangerous alien flora or fauna has made a home here.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "JC9zRHBx10dhx6kq",
+      "_key": "!tables.results!M3xFgwRTHsULjfxh.JC9zRHBx10dhx6kq",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A combat here left behind corpses — and a story.",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "EO41EDxXAB7KhSw8",
+      "_key": "!tables.results!M3xFgwRTHsULjfxh.EO41EDxXAB7KhSw8",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A lone warrior is surviving here.",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "euyoPQ1MsDdhSKM0",
+      "_key": "!tables.results!M3xFgwRTHsULjfxh.euyoPQ1MsDdhSKM0",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Harmonic fluctuations are slowly ripping the place apart.",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "sR5rt4XmBgwqzmvz",
+      "_key": "!tables.results!M3xFgwRTHsULjfxh.sR5rt4XmBgwqzmvz",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Enemies are converging on the area — start the clock!",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

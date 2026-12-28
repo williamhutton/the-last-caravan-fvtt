@@ -1,0 +1,14 @@
+<ol class="clock-list">
+  {{#each clocks as |clock|}}
+    <li class="own-clock {{#if clock.full}}full{{/if}}" data-array="clocks" data-index="{{clock.index}}">
+      {{tlcClock clock.value clock.max index=clock.index}}
+      <input class="clock-name line-input" type="text" name="system.clocks.{{clock.index}}.name" value="{{clock.name}}" placeholder="{{localize 'TLC.Clock.Name'}}" />
+      <div class="clock-meta">
+        <select name="system.clocks.{{clock.index}}.max" data-dtype="Number">{{selectOptions @root.config.clockSizes selected=clock.max}}</select>
+        {{#if @root.editable}}<a class="array-delete" data-tooltip="{{localize 'TLC.Item.Delete'}}"><i class="fas fa-trash"></i></a>{{/if}}
+      </div>
+    </li>
+  {{else}}
+    <li class="empty hint">{{localize "TLC.Clock.Empty"}}</li>
+  {{/each}}
+</ol>

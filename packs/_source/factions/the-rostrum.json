@@ -1,0 +1,48 @@
+{
+  "_id": "pHobQztwkEgThQMO",
+  "_key": "!actors!pHobQztwkEgThQMO",
+  "name": "The Rostrum",
+  "type": "faction",
+  "img": "systems/tlc/ui/factions/the-rostrum.webp",
+  "system": {
+    "tier": 4,
+    "side": "human",
+    "major": true,
+    "rapport": 0,
+    "tokens": {
+      "value": 0,
+      "max": 2
+    },
+    "summary": "A new nation founded in fire in New Orleans. It wants the aliens gone.",
+    "goals": "Expand borders and enfranchise local humans\nLocate and take control of nuclear weapons\nLearn everything they can about the aliens\nPrepare a decisive strike against the Anthemic Throne",
+    "persons": "General Polly Anne Baker\nJosiah Rostrum, head of state",
+    "assets": "Aernian War Prisoners\nNorleens, a converted colony pod\nThe Rostrum Army",
+    "benefits": "<p><b>Generous.</b> Once per Region, if you have positive rapport with the Rostrum, gain 1 supply or 1 fuel.</p><p><b>Together We Stand.</b> When at least 5 Rostrum NPCs are in the same place, they and their allies have +1 armor. Be the Boss gambits against Rostrum NPCs get -1d.</p>",
+    "description": ""
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "The Rostrum",
+    "actorLink": true,
+    "texture": {
+      "src": "systems/tlc/ui/factions/the-rostrum.webp"
+    },
+    "disposition": 0,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

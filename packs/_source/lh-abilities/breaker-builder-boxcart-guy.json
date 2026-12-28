@@ -1,0 +1,38 @@
+{
+  "_id": "lic1b3Yv1dL7a8E7",
+  "_key": "!items!lic1b3Yv1dL7a8E7",
+  "name": "Breaker Builder Boxcart Guy",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Survivor",
+    "requires": "lostHighway",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "per": "",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>You may destroy 5 size worth of items to do one of the following:</p><ul><li>Fill one crafting or Modify Vehicle clock</li><li>Automatically deal 3 harm to up to 3 targets</li></ul>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

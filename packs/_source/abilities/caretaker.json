@@ -1,0 +1,38 @@
+{
+  "_id": "1E4GstMymQKrZ5SA",
+  "_key": "!items!1E4GstMymQKrZ5SA",
+  "name": "Caretaker",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "caretaker",
+    "imprint": "Bandage",
+    "requires": "",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "per": "",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>You're trained in medicine — or great cooking. When making Recover actions, the traveler you choose <b>cures 1 additional harm</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

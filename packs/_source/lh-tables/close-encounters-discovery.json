@@ -1,0 +1,168 @@
+{
+  "_id": "FI1ywnkiYGT8XpoT",
+  "_key": "!tables!FI1ywnkiYGT8XpoT",
+  "name": "Close Encounters: Discovery",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "k2M7K85scOfKwKjA",
+  "sort": 3300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "ojDXr8hJujbYowbb",
+      "_key": "!tables.results!FI1ywnkiYGT8XpoT.ojDXr8hJujbYowbb",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "An alien weapon and an alien artifact",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "sEtT0rC9THjWFpgo",
+      "_key": "!tables.results!FI1ywnkiYGT8XpoT.sEtT0rC9THjWFpgo",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A Region map formed from the branches of an alien plant (2 rumors)",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "dcjMOt3yAlU4FCJI",
+      "_key": "!tables.results!FI1ywnkiYGT8XpoT.dcjMOt3yAlU4FCJI",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Alien fruit (1 supply: +1d to Harmonize With Alien Stuff on your next Detour)",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "IRVgGXFbpHjTGv2b",
+      "_key": "!tables.results!FI1ywnkiYGT8XpoT.IRVgGXFbpHjTGv2b",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Unity faction token",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "Mdrf6uEBbe9KD4IK",
+      "_key": "!tables.results!FI1ywnkiYGT8XpoT.Mdrf6uEBbe9KD4IK",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Wounded, peace-seeking alien passengers",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "qQsr8WRFYAp42GMV",
+      "_key": "!tables.results!FI1ywnkiYGT8XpoT.qQsr8WRFYAp42GMV",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "One traveler adds a dot to one gambit from alien influence",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

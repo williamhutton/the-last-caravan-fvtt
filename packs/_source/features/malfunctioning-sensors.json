@@ -1,0 +1,30 @@
+{
+  "_id": "ULpVqX2SJoVlyhLB",
+  "_key": "!items!ULpVqX2SJoVlyhLB",
+  "name": "Malfunctioning Sensors",
+  "type": "feature",
+  "img": "systems/tlc/ui/actors/vehicle.svg",
+  "system": {
+    "kind": "minor",
+    "roll": 5,
+    "wearBonus": 0,
+    "storageBonus": 0,
+    "restriction": "",
+    "description": "<p>The dashboard is broken and doesn't indicate oil and gas levels, mileage, or speed.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

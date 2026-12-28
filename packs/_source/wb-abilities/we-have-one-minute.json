@@ -1,0 +1,38 @@
+{
+  "_id": "luv9aKqohdkis0Sr",
+  "_key": "!items!luv9aKqohdkis0Sr",
+  "name": "We Have One Minute",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Gizmo",
+    "requires": "westwardBound",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "per": "",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>Once per session, create a 4-part clock called <i>countdown</i>. Add 1 tick every time a traveler rolls a gambit. When filled, an explosion occurs, dealing 3 fear to anything within 30 feet or adding 3 ticks to an active clock.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

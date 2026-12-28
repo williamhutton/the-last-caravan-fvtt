@@ -1,0 +1,40 @@
+{
+  "_id": "Ds6cXul7Jh8LOeGV",
+  "_key": "!items!Ds6cXul7Jh8LOeGV",
+  "name": "Semi-automatic",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "military",
+    "size": 3,
+    "uses": {
+      "spent": 0,
+      "max": 4
+    },
+    "refill": "normal",
+    "tags": "Firearm",
+    "traits": "Close, Harm 2, Spend 1 extra use to either gain +2d or Targets 3",
+    "harm": 2,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Human Weapons: Firearms</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 8700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

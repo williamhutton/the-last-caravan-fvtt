@@ -1,0 +1,168 @@
+{
+  "_id": "3pJf4tRnb2JlJEJI",
+  "_key": "!tables!3pJf4tRnb2JlJEJI",
+  "name": "Close Encounters: The Unity",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>Behaviors and goals.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "k2M7K85scOfKwKjA",
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "1LUrKY7VgmgtPzxT",
+      "_key": "!tables.results!3pJf4tRnb2JlJEJI.1LUrKY7VgmgtPzxT",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Escaped specimens of a rabbit-like Aernian creature are everywhere. Scientists desperately try to gather them.",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "GklCZ7ckdnEHd6Zb",
+      "_key": "!tables.results!3pJf4tRnb2JlJEJI.GklCZ7ckdnEHd6Zb",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "The Unity seek an appropriate facility for the hot, humid baths Aernian Elders require to live.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "4xJA10H1gjpFun0C",
+      "_key": "!tables.results!3pJf4tRnb2JlJEJI.4xJA10H1gjpFun0C",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Unity Singers seek a special person, maybe a member of your caravan. They communicate first through dreams.",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "VwJzA0vDuHA3oMZg",
+      "_key": "!tables.results!3pJf4tRnb2JlJEJI.VwJzA0vDuHA3oMZg",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "The Unity holds a complex alien funeral (a Threnodine) in an empty, echoing place. The music is incredibly moving.",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "G0aHaAqjjlQidsrX",
+      "_key": "!tables.results!3pJf4tRnb2JlJEJI.G0aHaAqjjlQidsrX",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Racing to stop enemies in time, two Warsingers won't kill, but will rebuff or disable travelers in their way.",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "dLtP8tHFLrIx6NNC",
+      "_key": "!tables.results!3pJf4tRnb2JlJEJI.dLtP8tHFLrIx6NNC",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Time and reality distort around you. An Aernian Elder and Singers urgently seek one of their own.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

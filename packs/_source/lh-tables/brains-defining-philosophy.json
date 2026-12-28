@@ -1,0 +1,168 @@
+{
+  "_id": "BfQDQbLchqd57rc9",
+  "_key": "!tables!BfQDQbLchqd57rc9",
+  "name": "Brains: Defining Philosophy",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>Linked to the Brains defining events.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "H9MH92ZrpZztozhB",
+  "sort": 600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "SwQa5s5aFNUKgFAm",
+      "_key": "!tables.results!BfQDQbLchqd57rc9.SwQa5s5aFNUKgFAm",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Final decisions rest with the senior scholar.",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "suUFL1sgOBG1hbWh",
+      "_key": "!tables.results!BfQDQbLchqd57rc9.suUFL1sgOBG1hbWh",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Seeing, documenting, and experimenting is believing.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "f3kF2MOwdgykYqni",
+      "_key": "!tables.results!BfQDQbLchqd57rc9.f3kF2MOwdgykYqni",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Above all, do no harm.",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "BUgkgwCFGT1t67NS",
+      "_key": "!tables.results!BfQDQbLchqd57rc9.BUgkgwCFGT1t67NS",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "It works in practice, but does it work in theory? We discuss before we act.",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "CDGOqjNTyz1kqddY",
+      "_key": "!tables.results!BfQDQbLchqd57rc9.CDGOqjNTyz1kqddY",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Luck favors only the prepared mind.",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "wT1eGdWoAMDkWbLi",
+      "_key": "!tables.results!BfQDQbLchqd57rc9.wT1eGdWoAMDkWbLi",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "We know what results we're looking for. Torture the data until it talks.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

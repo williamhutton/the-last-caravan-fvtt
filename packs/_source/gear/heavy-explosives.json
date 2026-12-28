@@ -1,0 +1,40 @@
+{
+  "_id": "P8GTtHf8teHLyWgo",
+  "_key": "!items!P8GTtHf8teHLyWgo",
+  "name": "Heavy explosives",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "rare",
+    "size": 4,
+    "uses": {
+      "spent": 0,
+      "max": 2
+    },
+    "refill": "expended",
+    "tags": "Military*",
+    "traits": "Harm 4, Huge, Near, Noise 1",
+    "harm": 4,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 6900,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

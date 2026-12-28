@@ -1,0 +1,61 @@
+<ol class="item-list gear-list {{#if noSize}}no-size{{/if}}">
+  <li class="gear-header">
+    <span class="col-name">{{localize "TLC.Gear.Item"}}</span>
+    {{#unless noSize}}<span class="col-size" data-tooltip="{{localize 'TLC.Gear.SizeHint'}}">{{localize "TLC.Gear.Size"}}</span>{{/unless}}
+    <span class="col-uses">{{localize "TLC.Gear.Uses"}}</span>
+    <span class="col-tags">{{localize "TLC.Gear.TagsTraits"}}</span>
+    <span class="col-controls"></span>
+  </li>
+  {{#each gear as |item|}}
+    <li class="item gear {{#if item.system.depleted}}depleted{{/if}} {{#if item.system.armorActive}}armor-on{{/if}}" data-item-id="{{item.id}}">
+      <div class="item-row">
+        <span class="col-name">
+          <img class="item-icon" src="{{item.img}}" />
+          <span class="item-name">{{item.name}}</span>
+        </span>
+        {{#unless ../noSize}}<span class="col-size">{{#if item.system.effectiveSize}}{{item.system.effectiveSize}}{{else}}{{item.system.size}}{{/if}}</span>{{/unless}}
+        <span class="col-uses">
+          {{#if item.system.unlimited}}—{{else}}
+            {{tlcTrack key="system.uses.spent" itemId=item.id value=item.system.uses.spent max=item.system.uses.max shape="box" cls="uses-track"}}
+            {{#if item.system.refillCode}}<span class="refill" data-tooltip="{{localize (lookup @root.config.refill item.system.refill)}}">{{item.system.refillCode}}</span>{{/if}}
+          {{/if}}
+        </span>
+        <span class="col-tags">
+          {{#if item.system.harm}}<span class="stat harm">{{localize "TLC.Gear.HarmN" n=item.system.harm}}</span>{{/if}}
+          {{#if item.system.armor}}<span class="stat armor">{{localize "TLC.Gear.ArmorN" n=item.system.armor}}</span>{{/if}}
+          {{#if item.system.heal}}<span class="stat heal">{{localize "TLC.Gear.HealN" n=item.system.heal}}</span>{{/if}}
+          {{#if item.system.tags}}<span class="tags">{{item.system.tags}}</span>{{/if}}
+          {{#if item.system.traits}}<span class="traits">{{item.system.traits}}</span>{{/if}}
+        </span>
+        <span class="item-controls col-controls">
+          {{#if @root.editable}}
+            {{#iff ../owner "==" "traveler"}}
+              {{#if item.system.harm}}<a class="rollable" data-roll-type="attack" data-item-id="{{item.id}}" data-tooltip="{{localize 'TLC.Gear.Attack'}}"><i class="fas fa-crosshairs"></i></a>{{/if}}
+              {{#if item.system.armor}}<a class="gear-armor" data-tooltip="{{localize 'TLC.Gear.ArmorToggle'}}"><i class="fas fa-shield-halved"></i></a>{{/if}}
+              {{#unless item.system.unlimited}}
+                <a class="gear-use" data-tooltip="{{localize 'TLC.Gear.Use'}}"><i class="fas fa-hand-pointer"></i></a>
+                <a class="gear-refill" data-tooltip="{{localize 'TLC.Gear.Refill.Action'}}"><i class="fas fa-rotate-left"></i></a>
+              {{/unless}}
+              {{#if ../vehicle}}<a class="gear-to-vehicle" data-tooltip="{{localize 'TLC.Gear.ToVehicle'}}"><i class="fas fa-car-side"></i></a>{{/if}}
+            {{/iff}}
+            {{#iff ../owner "==" "vehicle"}}
+              {{#unless item.system.unlimited}}<a class="vehicle-gear-use" data-tooltip="{{localize 'TLC.Gear.Use'}}"><i class="fas fa-hand-pointer"></i></a>{{/unless}}
+              <a class="gear-to-crew" data-tooltip="{{localize 'TLC.Vehicle.GiveTo'}}"><i class="fas fa-person-walking-luggage"></i></a>
+            {{/iff}}
+            {{#iff ../owner "==" "npc"}}
+              {{#unless item.system.unlimited}}<a class="npc-gear-use" data-tooltip="{{localize 'TLC.Gear.Use'}}"><i class="fas fa-hand-pointer"></i></a>{{/unless}}
+            {{/iff}}
+          {{/if}}
+          <a class="item-show" data-tooltip="{{localize 'TLC.Item.Show'}}"><i class="fas fa-comment"></i></a>
+          {{#if @root.editable}}
+            <a class="item-edit" data-tooltip="{{localize 'TLC.Item.Edit'}}"><i class="fas fa-edit"></i></a>
+            <a class="item-delete" data-tooltip="{{localize 'TLC.Item.Delete'}}"><i class="fas fa-trash"></i></a>
+          {{/if}}
+        </span>
+      </div>
+      {{#if item.system.description}}<div class="item-summary">{{{item.system.description}}}</div>{{/if}}
+    </li>
+  {{else}}
+    <li class="empty hint">{{localize "TLC.Gear.Empty"}}</li>
+  {{/each}}
+</ol>

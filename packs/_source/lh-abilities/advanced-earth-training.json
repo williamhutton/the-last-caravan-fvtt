@@ -1,0 +1,38 @@
+{
+  "_id": "FEbH2H5GJUBLEMYj",
+  "_key": "!items!FEbH2H5GJUBLEMYj",
+  "name": "Advanced Earth Training",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Singer",
+    "requires": "lostHighway",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 1
+    },
+    "per": "region",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>Once per Region, gain 2 supply or add 3 ticks to a clock that requires human knowledge. Explain how. Gain 2 heroism if you mention a silly piece of human culture with grave seriousness (e.g. Mickey Mouse, Twinkies, or lyrics to “Major Tom”).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

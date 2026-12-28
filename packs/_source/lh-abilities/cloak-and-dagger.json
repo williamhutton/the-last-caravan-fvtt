@@ -1,0 +1,38 @@
+{
+  "_id": "46rHaFnvtZPzIqNf",
+  "_key": "!items!46rHaFnvtZPzIqNf",
+  "name": "Cloak and Dagger",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Veil",
+    "requires": "lostHighway",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 1
+    },
+    "per": "encounter",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 0,
+    "trigger": "",
+    "description": "<p>You can pass through human settlements without drawing attention until the Atlas fills your 4-part <i>alien unmasked</i> clock. Choose one:</p><ul><li>Once per Encounter, you can activate a cloaking device that makes you invisible until your alien unmasked clock is filled</li><li>Until you enter a new Region, your anatomy shifts to match that of a particular human you've met or studied</li></ul>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1300,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

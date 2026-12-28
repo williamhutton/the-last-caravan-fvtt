@@ -1,0 +1,40 @@
+{
+  "_id": "9FgL1H10weDwZFfK",
+  "_key": "!items!9FgL1H10weDwZFfK",
+  "name": "High-density meal bars",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "uncommon",
+    "size": 1,
+    "uses": {
+      "spent": 0,
+      "max": 1
+    },
+    "refill": "expended",
+    "tags": "Food",
+    "traits": "During the Travel Phase, eat this on the go to cancel a Toll",
+    "harm": 0,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Utilities: Rare Finds</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

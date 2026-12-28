@@ -1,0 +1,38 @@
+{
+  "_id": "VZJ78MoNEECtPUy9",
+  "_key": "!items!VZJ78MoNEECtPUy9",
+  "name": "We Do Not Break",
+  "type": "ability",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "key": "",
+    "imprint": "Survivor",
+    "requires": "lostHighway",
+    "active": false,
+    "uses": {
+      "value": 0,
+      "max": 1
+    },
+    "per": "region",
+    "heroismBonus": 0,
+    "inventoryBonus": 0,
+    "armorBonus": 1,
+    "trigger": "",
+    "description": "<p>You have <b>+1 Armor</b>. Once per Region, you and up to two others in your shadow take no harm from an explosive or Harmonic attack. Describe the permanent mark it leaves on you.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

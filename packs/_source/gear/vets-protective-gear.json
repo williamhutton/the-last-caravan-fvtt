@@ -1,0 +1,40 @@
+{
+  "_id": "9K1fw0lGPg5RyBnO",
+  "_key": "!items!9K1fw0lGPg5RyBnO",
+  "name": "Vets' protective gear",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "imprint",
+    "size": 2,
+    "uses": {
+      "spent": 0,
+      "max": 5
+    },
+    "refill": "normal",
+    "tags": "",
+    "traits": "Armor 1",
+    "harm": 0,
+    "armor": 1,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>Suggested starting item: Vets caravan.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 6000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

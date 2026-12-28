@@ -1,0 +1,45 @@
+{
+  "_id": "FDbjTvfpABJZHYpp",
+  "_key": "!actors!FDbjTvfpABJZHYpp",
+  "name": "Nester Whelps",
+  "type": "npc",
+  "img": "systems/tlc/ui/npcs/nester-whelps.webp",
+  "system": {
+    "faction": "",
+    "tier": 1,
+    "health": {
+      "value": 0,
+      "max": 2
+    },
+    "armor": 0,
+    "inventorySize": 0,
+    "abilities": "Poison Spit\nHypnotic Iridescent Wings\nHealth: 1-3 based on size",
+    "kind": "creature",
+    "description": "<p>Hungry young Nesters that spawn in groups of about twenty.</p>"
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Nester Whelps",
+    "actorLink": false,
+    "texture": {
+      "src": "systems/tlc/ui/npcs/nester-whelps-token.webp"
+    },
+    "disposition": -1,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 1700,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

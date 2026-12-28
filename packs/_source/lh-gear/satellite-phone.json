@@ -1,0 +1,40 @@
+{
+  "_id": "ag4sOhaQmgj6SzR6",
+  "_key": "!items!ag4sOhaQmgj6SzR6",
+  "name": "Satellite phone",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "basic",
+    "size": 1,
+    "uses": {
+      "spent": 0,
+      "max": 6
+    },
+    "refill": "normal",
+    "tags": "Programming*",
+    "traits": "Do Science or Rig & Repair Stuff to gain 1 rumor (all uses expended on a failure)",
+    "harm": 0,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Personal Effects: Sentimental Items</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

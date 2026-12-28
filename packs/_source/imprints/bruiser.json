@@ -1,0 +1,103 @@
+{
+  "_id": "qz4x9EkuMvGr5SzJ",
+  "_key": "!items!qz4x9EkuMvGr5SzJ",
+  "name": "Bruiser",
+  "type": "imprint",
+  "img": "systems/tlc/ui/imprints/bruiser.webp",
+  "system": {
+    "requires": "",
+    "key": "bruiser",
+    "tagline": "a tough fighter and protector",
+    "color": "#e8927c",
+    "token": "systems/tlc/ui/imprints/bruiser-token.webp",
+    "gambitSet": "standard",
+    "gambits": {
+      "boss": 1,
+      "science": 0,
+      "drive": 1,
+      "fight": 2,
+      "harmonize": 0,
+      "lie": 0,
+      "rig": 0,
+      "search": 0,
+      "sneak": 0,
+      "aim": 0,
+      "talk": 0,
+      "distract": 0,
+      "teeth": 0,
+      "chase": 0,
+      "dig": 0,
+      "friends": 0,
+      "sniff": 0
+    },
+    "trackLabel": "harm",
+    "harmMax": 8,
+    "turningPoint": 4,
+    "hardTruth": false,
+    "inventorySlots": true,
+    "inventoryBase": 7,
+    "startingHeroism": 1,
+    "inadequacyLabel": "",
+    "triggers": [
+      "Choose violence",
+      "Protect another traveler from danger",
+      "Strategize about an upcoming dangerous situation"
+    ],
+    "abilities": [
+      {
+        "id": "4iXuPoTMt7bc8bv9",
+        "uuid": "Compendium.tlc.abilities.Item.4iXuPoTMt7bc8bv9",
+        "name": "Impossible Endurance",
+        "type": "ability"
+      },
+      {
+        "id": "KUWZ5YAsVjIBGQSo",
+        "uuid": "Compendium.tlc.abilities.Item.KUWZ5YAsVjIBGQSo",
+        "name": "Double Barrel",
+        "type": "ability"
+      },
+      {
+        "id": "qMM9QRUzzjgCrOdW",
+        "uuid": "Compendium.tlc.abilities.Item.qMM9QRUzzjgCrOdW",
+        "name": "Get Behind Me!",
+        "type": "ability"
+      },
+      {
+        "id": "jVEV70TtvXvCawst",
+        "uuid": "Compendium.tlc.abilities.Item.jVEV70TtvXvCawst",
+        "name": "Lugger",
+        "type": "ability"
+      },
+      {
+        "id": "wB0gaQ5hA7BVddpY",
+        "uuid": "Compendium.tlc.abilities.Item.wB0gaQ5hA7BVddpY",
+        "name": "Rally Driver",
+        "type": "ability"
+      },
+      {
+        "id": "ZHuLOB4HgYiIttul",
+        "uuid": "Compendium.tlc.abilities.Item.ZHuLOB4HgYiIttul",
+        "name": "Witness Me!",
+        "type": "ability"
+      }
+    ],
+    "transformsInto": "",
+    "starterItems": "40-lb dumbbell, Double-barreled shotgun, Fireproof gloves, Fishing rod, Sledgehammer, Stimulants",
+    "description": "<p>Bruisers take hits and deal them out without going down. Play one if you want to fight your way out of trouble.</p><p>Recommended first ability: <b>Impossible Endurance</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

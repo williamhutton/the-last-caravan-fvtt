@@ -1,0 +1,168 @@
+{
+  "_id": "CNHVzazTt68yzITW",
+  "_key": "!tables!CNHVzazTt68yzITW",
+  "name": "Meet and Greet: The Rostrum",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "<p>Behaviors and goals.</p>",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "k2M7K85scOfKwKjA",
+  "sort": 2400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "r5Cm08gFHh7Ln1QB",
+      "_key": "!tables.results!CNHVzazTt68yzITW.r5Cm08gFHh7Ln1QB",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A teenager from the Rostrum arrives to offer the locals benefits if they become “official Rostrum citizens.”",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "D1F1YtW05VYsXDCy",
+      "_key": "!tables.results!CNHVzazTt68yzITW.D1F1YtW05VYsXDCy",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "This Rostrum-allied town is well resourced, with functional shops handling real money.",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "qEtB6LRu2sDeDmsn",
+      "_key": "!tables.results!CNHVzazTt68yzITW.qEtB6LRu2sDeDmsn",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A Rostrum convoy with cheerful civilians and soldiers holds a feast. They listen to local needs and give help.",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "K89KCaQZRnfxVfqy",
+      "_key": "!tables.results!CNHVzazTt68yzITW.K89KCaQZRnfxVfqy",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Recruiters tell tales of anti-alien heroism, enticing fighters to their cause. “You got the courage to kill an alien?”",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "zDHV9g2BfHskDrW8",
+      "_key": "!tables.results!CNHVzazTt68yzITW.zDHV9g2BfHskDrW8",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A gas-guzzling Rostrum patrol rides into town with machine guns to do an inspection for “hidden aliens.”",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "O7y1HP5bDq8N7CLv",
+      "_key": "!tables.results!CNHVzazTt68yzITW.O7y1HP5bDq8N7CLv",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "A local mayor orders your arrest, suspecting you stole from Rostrum citizens. She confiscates your weapons.",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

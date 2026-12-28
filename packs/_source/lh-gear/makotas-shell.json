@@ -1,0 +1,40 @@
+{
+  "_id": "3BELw5gIiGKyPf8x",
+  "_key": "!items!3BELw5gIiGKyPf8x",
+  "name": "Makota's Shell",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "alien",
+    "size": 5,
+    "uses": {
+      "spent": 0,
+      "max": 4
+    },
+    "refill": "expended",
+    "tags": "Alien*",
+    "traits": "This priceless shield made from the shell of a legendary Ek-ik-mak can cancel 2 harm you would take.",
+    "harm": 0,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>From the <i>Lost Highway</i> inventory table <b>Alien Artifacts: Artifacts</b>.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

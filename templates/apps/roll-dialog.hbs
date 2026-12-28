@@ -1,0 +1,117 @@
+<div class="roller-body">
+  <div class="form-group roll-type">
+    <label>{{localize "TLC.Roll.TypeLabel"}}</label>
+    <select name="type">
+      {{#each types}}<option value="{{this.value}}" {{#if this.selected}}selected{{/if}}>{{this.label}}</option>{{/each}}
+    </select>
+  </div>
+
+  <div class="optional" data-types="gambit,attack,clock">
+    <div class="form-group">
+      <label>{{localize "TLC.Gambits.Gambit"}}</label>
+      <select name="gambit">
+        {{#each gambits}}<option value="{{this.key}}" {{#if this.selected}}selected{{/if}}>{{this.label}}{{#if @root.traveler}} ({{this.dots}}){{/if}}</option>{{/each}}
+      </select>
+    </div>
+    <div class="form-group">
+      <label>{{localize "TLC.Roll.Strength"}}</label>
+      <input type="number" name="dice" value="{{dice}}" min="0" />
+    </div>
+    {{#if traveler}}
+      <div class="form-group">
+        <label>{{localize "TLC.Roll.HeroismDiceLabel"}} <span class="hint">({{localize "TLC.Roll.HeroismHave" n=heroism}})</span></label>
+        <input type="number" name="heroism" value="0" min="0" max="{{heroism}}" />
+      </div>
+      <div class="form-group">
+        <label>{{localize "TLC.Status.Undaunted"}} <span class="hint">(+1d)</span></label>
+        <input type="checkbox" name="undaunted" {{checked undaunted}} />
+      </div>
+      {{#if shattered}}<p class="warning">{{localize "TLC.Roll.ShatteredWarning"}}</p>{{/if}}
+      {{#if passengerLeft}}
+        <div class="form-group">
+          <label>{{localize "TLC.Roll.Passenger"}} <span class="hint">({{localize "TLC.Roll.PassengerLeft" n=passengerLeft}})</span></label>
+          <select name="passenger">
+            <option value="">—</option>
+            {{#each passengers}}<option value="{{this.index}}">{{this.name}}</option>{{/each}}
+          </select>
+        </div>
+      {{/if}}
+    {{/if}}
+    <div class="form-group">
+      <label>{{localize "TLC.Roll.OtherDice"}} <span class="hint">{{localize "TLC.Roll.OtherDiceHint"}}</span></label>
+      <input type="number" name="bonus" value="0" />
+    </div>
+  </div>
+
+  <div class="optional" data-types="attack">
+    <div class="form-group">
+      <label>{{localize "TLC.Roll.Attack.Weapon"}}</label>
+      <select name="weapon">
+        {{#each weapons}}<option value="{{this.id}}" {{#if this.selected}}selected{{/if}} {{#if this.depleted}}class="depleted"{{/if}}>{{this.label}}</option>{{else}}<option value="">{{localize "TLC.Roll.Attack.NoWeapons"}}</option>{{/each}}
+      </select>
+    </div>
+    <div class="form-group">
+      <label>{{localize "TLC.Roll.Attack.MarkUse"}}</label>
+      <input type="checkbox" name="markUse" checked />
+    </div>
+    {{#if traveler}}
+      <div class="form-group">
+        <label>{{localize "TLC.Roll.Attack.HeroismHarm"}} <span class="hint">({{localize "TLC.Roll.Attack.HeroismHarmHint" n=maxHarmHeroism}})</span></label>
+        <input type="number" name="extraHarm" value="0" min="0" max="{{maxHarmHeroism}}" />
+      </div>
+    {{/if}}
+  </div>
+
+  <div class="optional" data-types="clock">
+    <div class="form-group">
+      <label>{{localize "TLC.Roll.Clock.Target"}}</label>
+      <select name="target">
+        <option value="">{{localize "TLC.Roll.Clock.None"}}</option>
+        {{#each targets}}<option value="{{this.value}}" {{#if this.selected}}selected{{/if}}>{{this.group}} — {{this.label}}</option>{{/each}}
+      </select>
+    </div>
+    <div class="form-group">
+      <label>{{localize "TLC.Roll.Clock.Apply"}}</label>
+      <input type="checkbox" name="applyTicks" checked />
+    </div>
+    <p class="hint">{{localize "TLC.Roll.Clock.Hint"}}</p>
+  </div>
+
+  <div class="optional" data-types="turningPoint">
+    <p class="hint">{{localize "TLC.TurningPoint.RollHint"}}</p>
+  </div>
+
+  <div class="optional" data-types="resist">
+    <div class="form-group">
+      <label>{{localize "TLC.Npc.Tier"}}</label>
+      <input type="number" name="tier" value="{{tier}}" min="1" />
+    </div>
+    <p class="hint">{{localize "TLC.Roll.Resist.Hint"}}</p>
+  </div>
+
+  <div class="optional" data-types="clash">
+    <div class="clash-grid">
+      <input type="text" name="labelA" placeholder="{{localize 'TLC.Roll.Clash.SideA'}}" />
+      <input type="number" name="poolA" value="{{tier}}" min="0" />
+      <input type="text" name="labelB" placeholder="{{localize 'TLC.Roll.Clash.SideB'}}" />
+      <input type="number" name="poolB" value="1" min="0" />
+    </div>
+    <p class="hint">{{localize "TLC.Roll.Clash.Hint"}}</p>
+  </div>
+
+  <div class="optional" data-types="dice">
+    <p class="hint">{{localize "TLC.Roll.DiceHint"}}</p>
+  </div>
+
+  <div class="form-group">
+    <label>{{localize "TLC.Roll.Note"}}</label>
+    <input type="text" name="note" value="{{note}}" />
+  </div>
+
+  <div class="roll-summary">
+    <span>{{localize "TLC.Roll.Rolling"}}</span> <b class="roll-summary-dice"></b>
+  </div>
+  <footer class="form-footer">
+    <button type="submit"><i class="fas fa-dice"></i> {{localize "TLC.Roll.Roll"}}</button>
+  </footer>
+</div>

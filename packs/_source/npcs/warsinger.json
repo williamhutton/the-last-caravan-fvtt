@@ -1,0 +1,206 @@
+{
+  "_id": "YbxrP20Cl12CkeJR",
+  "_key": "!actors!YbxrP20Cl12CkeJR",
+  "name": "Warsinger",
+  "type": "npc",
+  "img": "systems/tlc/ui/npcs/warsinger.webp",
+  "system": {
+    "faction": "Anthemic Throne / other alien faction",
+    "tier": 4,
+    "health": {
+      "value": 0,
+      "max": 7
+    },
+    "armor": 1,
+    "inventorySize": 5,
+    "abilities": "Mind Control (Close)\nProtect Allies (Armor 2)\nTelekinetic Shove (Harm 2, Near)\nTerror Visions (Frighten, Near)",
+    "kind": "alien",
+    "description": "<p>An Aernian of vast Harmonic power, trained for war.</p>"
+  },
+  "items": [
+    {
+      "_id": "rFvTk5bX4WiVvlib",
+      "_key": "!actors.items!YbxrP20Cl12CkeJR.rFvTk5bX4WiVvlib",
+      "name": "Harmonic blade",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "alien",
+        "size": 3,
+        "uses": {
+          "spent": 0,
+          "max": 3
+        },
+        "refill": "rare",
+        "tags": "Alien*, Military*",
+        "traits": "Close, Harm 2, Pulls, Targets 2",
+        "harm": 2,
+        "armor": 0,
+        "heal": 0,
+        "targets": 2,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "x3I872jfJ9pL1SJ1",
+      "_key": "!actors.items!YbxrP20Cl12CkeJR.x3I872jfJ9pL1SJ1",
+      "name": "Harmonic glove",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "alien",
+        "size": 2,
+        "uses": {
+          "spent": 0,
+          "max": 3
+        },
+        "refill": "rare",
+        "tags": "Alien*",
+        "traits": "Telekinetic; see the alien artifacts in chapter 6",
+        "harm": 0,
+        "armor": 0,
+        "heal": 0,
+        "targets": 0,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "RP98hoTrohAd74yg",
+      "_key": "!actors.items!YbxrP20Cl12CkeJR.RP98hoTrohAd74yg",
+      "name": "Song amplifier",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "alien",
+        "size": 1,
+        "uses": {
+          "spent": 0,
+          "max": 3
+        },
+        "refill": "expended",
+        "tags": "Alien*",
+        "traits": "Harm 1, Near, Targets 4",
+        "harm": 1,
+        "armor": 0,
+        "heal": 0,
+        "targets": 4,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 300,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "zwAZ2XFkc2vimnZq",
+      "_key": "!actors.items!YbxrP20Cl12CkeJR.zwAZ2XFkc2vimnZq",
+      "name": "Storm of voices",
+      "type": "gear",
+      "img": "systems/tlc/ui/gear/backpack.webp",
+      "system": {
+        "category": "alien",
+        "size": 0,
+        "uses": {
+          "spent": 0,
+          "max": 1
+        },
+        "refill": "expended",
+        "tags": "Alien*",
+        "traits": "See the alien artifacts in chapter 6",
+        "harm": 0,
+        "armor": 0,
+        "heal": 0,
+        "targets": 0,
+        "capacity": 0,
+        "armorActive": false,
+        "description": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 400,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Warsinger",
+    "actorLink": false,
+    "texture": {
+      "src": "systems/tlc/ui/npcs/warsinger-token.webp"
+    },
+    "disposition": -1,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 400,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

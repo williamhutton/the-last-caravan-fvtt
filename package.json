@@ -1,0 +1,20 @@
+{
+  "name": "the-last-caravan-fvtt",
+  "version": "0.1.0",
+  "description": "The Last Caravan game system for Foundry VTT",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "^3.0.4",
+    "prettier": "^3.8.4",
+    "sass": "^1.101.0"
+  },
+  "scripts": {
+    "build": "npm run build:css && npm run build:packs",
+    "build:css": "sass --load-path scss --style compressed scss/tlc.scss css/tlc.css",
+    "watch:css": "sass --load-path scss --style compressed -w scss/tlc.scss css/tlc.css",
+    "build:packs": "node scripts/build-packs.mjs",
+    "format": "prettier --write \"**/*.{mjs,js,json,scss}\""
+  }
+}

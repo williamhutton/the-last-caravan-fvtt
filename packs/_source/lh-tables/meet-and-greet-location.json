@@ -1,0 +1,168 @@
+{
+  "_id": "vqPRksFJgEGvU9gZ",
+  "_key": "!tables!vqPRksFJgEGvU9gZ",
+  "name": "Meet and Greet: Location",
+  "img": "systems/tlc/ui/dice-black.svg",
+  "description": "",
+  "formula": "1d6",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "k2M7K85scOfKwKjA",
+  "sort": 2600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "tlc": {
+      "requires": "lostHighway"
+    }
+  },
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  },
+  "results": [
+    {
+      "_id": "jd8k1SWFuanKmk4K",
+      "_key": "!tables.results!vqPRksFJgEGvU9gZ.jd8k1SWFuanKmk4K",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Bustling marketplace",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "0WrW8IubiqRFQyJZ",
+      "_key": "!tables.results!vqPRksFJgEGvU9gZ.0WrW8IubiqRFQyJZ",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Lawkeeper's station",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "AkcPtvXkOdwxqpHa",
+      "_key": "!tables.results!vqPRksFJgEGvU9gZ.AkcPtvXkOdwxqpHa",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Melancholy monument",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "XVTt978akd8toM8t",
+      "_key": "!tables.results!vqPRksFJgEGvU9gZ.XVTt978akd8toM8t",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "The Undercity or backstreets",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "DwHygEejfcs6auDQ",
+      "_key": "!tables.results!vqPRksFJgEGvU9gZ.DwHygEejfcs6auDQ",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "The community's most hidden secret",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    },
+    {
+      "_id": "YLhuwKXLWtAnQBYj",
+      "_key": "!tables.results!vqPRksFJgEGvU9gZ.YLhuwKXLWtAnQBYj",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "description": "Empty church",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "tlc",
+        "systemVersion": "0.1.0",
+        "coreVersion": "14.368",
+        "createdTime": 1765000000000,
+        "modifiedTime": 1765000000000,
+        "lastModifiedBy": "tlcbuild00000000"
+      }
+    }
+  ]
+}

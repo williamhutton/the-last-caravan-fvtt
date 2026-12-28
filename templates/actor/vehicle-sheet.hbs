@@ -1,0 +1,287 @@
+<form class="{{cssClass}} vehicle-form" autocomplete="off">
+  <header class="sheet-header vehicle-header">
+    <img class="profile-img" src="{{actor.img}}" data-edit="img" title="{{actor.name}}" />
+    <div class="header-main">
+      <div class="vehicle-title">{{localize "TLC.Vehicle.Title"}}</div>
+      <div class="tagline">{{localize "TLC.Vehicle.Tagline"}}</div>
+      <div class="bio-grid">
+        <label>{{localize "TLC.Traveler.Name"}}</label>
+        <input class="line-input name-input" name="name" type="text" value="{{actor.name}}" />
+        <label>{{localize "TLC.Traveler.Age"}}</label>
+        <input class="line-input" name="system.age" type="text" value="{{system.age}}" />
+        <label>{{localize "TLC.Traveler.Look"}}</label>
+        <input class="line-input span-3" name="system.look" type="text" value="{{system.look}}" />
+        <label>{{localize "TLC.Vehicle.Origin"}}</label>
+        <input class="line-input span-3" name="system.origin" type="text" value="{{system.origin}}" />
+      </div>
+    </div>
+  </header>
+  <div class="tread-rule"></div>
+
+  <nav class="sheet-tabs tabs" data-group="primary">
+    <a class="item" data-tab="main">{{localize "TLC.Tabs.Vehicle"}}</a>
+    <a class="item" data-tab="travel">{{localize "TLC.Tabs.Road"}}</a>
+    <a class="item" data-tab="caravan">{{localize "TLC.Tabs.Caravan"}}</a>
+    <a class="item" data-tab="notes">{{localize "TLC.Tabs.Notes"}}</a>
+  </nav>
+
+  <section class="sheet-body">
+    <div class="tab main" data-group="primary" data-tab="main">
+      <div class="gauges">
+        <div class="gauge fuel">
+          <h4>{{localize "TLC.Vehicle.Fuel"}}</h4>
+          {{tlcTrack key="system.fuel.value" value=system.fuel.value max=system.fuel.max cls="fuel-track"}}
+          <span class="gauge-note">{{localize "TLC.Vehicle.FuelBurn" n=system.fuelBurn}}</span>
+        </div>
+        <div class="gauge clock-gauge">
+          <h4>{{localize "TLC.Vehicle.Wear"}}</h4>
+          {{tlcClock system.wear.value system.wear.max key="system.wear.value" cls="wear"}}
+          <span class="gauge-note">{{#if system.wear.destroyed}}<b class="warning">{{localize "TLC.Vehicle.Destroyed"}}</b>{{else}}{{localize "TLC.Vehicle.WearNote"}}{{/if}}</span>
+        </div>
+        <div class="gauge clock-gauge">
+          <h4 class="rollable" data-roll-type="clock" data-target="vehicle:{{actor.id}}:repair" data-gambit="rig">{{localize "TLC.Vehicle.Repair"}}</h4>
+          {{tlcClock system.repair.value system.repair.max key="system.repair.value"}}
+          <span class="gauge-note">{{localize "TLC.Vehicle.RepairNote"}}</span>
+        </div>
+        <div class="gauge clock-gauge">
+          <h4 class="rollable" data-roll-type="clock" data-target="vehicle:{{actor.id}}:modification" data-gambit="rig">{{localize "TLC.Vehicle.Modification"}}</h4>
+          {{tlcClock system.modification.value system.modification.max key="system.modification.value"}}
+          <input class="line-input mod-target" type="text" name="system.modification.target" value="{{system.modification.target}}" placeholder="{{localize 'TLC.Vehicle.ModTarget'}}" />
+        </div>
+        <div class="gauge supply">
+          <h4>{{localize "TLC.Vehicle.Supply"}}</h4>
+          {{tlcTrack key="system.supply.value" value=system.supply.value max=system.supply.max shape="box" cls="supply-track"}}
+          <span class="gauge-note">{{localize "TLC.Vehicle.SupplyNeed" n=system.supplyNeed}}</span>
+        </div>
+      </div>
+
+      <div class="vehicle-grid">
+        <div class="frames panel">
+          <h3 class="panel-title">{{localize "TLC.Vehicle.Frame.Title"}}</h3>
+          <ul class="frame-list">
+            {{#each frames}}
+              <li class="frame {{#if this.selected}}selected{{/if}}">
+                <label><input type="radio" name="system.frame" value="{{this.key}}" {{checked this.selected}} /> <b>{{this.label}}</b></label>
+                <span class="frame-stats">{{this.stats}}</span>
+              </li>
+            {{/each}}
+          </ul>
+          <div class="frame-derived">
+            <span>{{localize "TLC.Vehicle.Seats"}}: <b>{{system.seats}}</b></span>
+            <span>{{localize "TLC.Vehicle.Storage"}}: <b class="{{#if system.storage.over}}warning{{/if}}">{{system.storage.used}}/{{system.storage.max}}</b></span>
+          </div>
+          <div class="config-grid small">
+            <label>{{localize "TLC.Vehicle.WearBonus"}}</label><input type="number" name="system.wear.bonus" value="{{source.wear.bonus}}" />
+            <label>{{localize "TLC.Vehicle.StorageBonus"}}</label><input type="number" name="system.storageBonus" value="{{source.storageBonus}}" />
+            <label>{{localize "TLC.Vehicle.SeatBonus"}}</label><input type="number" name="system.seatBonus" value="{{source.seatBonus}}" />
+            <label>{{localize "TLC.Vehicle.RepairSize"}}</label><input type="number" name="system.repair.max" value="{{source.repair.max}}" min="1" />
+            <label>{{localize "TLC.Vehicle.ModSize"}}</label><input type="number" name="system.modification.max" value="{{source.modification.max}}" min="1" />
+          </div>
+        </div>
+
+        <div class="panel storage-panel">
+          <h3 class="panel-title">{{localize "TLC.Vehicle.Storage"}}
+            <span class="title-note">{{system.storage.used}}/{{system.storage.max}}</span>
+            {{#if editable}}<a class="item-create title-control" data-type="gear" data-tooltip="{{localize 'TLC.Gear.Add'}}"><i class="fas fa-plus"></i></a>{{/if}}
+          </h3>
+          {{> "systems/tlc/templates/actor/parts/gear-list.hbs" gear=storageItems owner="vehicle"}}
+          <p class="panel-note">{{localize "TLC.Vehicle.StorageNote"}}</p>
+        </div>
+
+        <div class="panel notebook pros-cons">
+          <div class="pc-col">
+            <h3 class="hand-title">{{localize "TLC.Vehicle.Pros"}}</h3>
+            {{> "systems/tlc/templates/actor/parts/feature-list.hbs" features=features.pro kind="pro"}}
+          </div>
+          <div class="pc-col">
+            <h3 class="hand-title">{{localize "TLC.Vehicle.Cons"}}</h3>
+            {{> "systems/tlc/templates/actor/parts/feature-list.hbs" features=cons kind="con"}}
+          </div>
+          {{#if editable}}
+            <div class="pc-buttons">
+              <button type="button" class="inspect"><i class="fas fa-magnifying-glass"></i> {{localize "TLC.Inspect.Button"}}</button>
+              <a class="item-create" data-type="feature" data-system-kind="pro"><i class="fas fa-plus"></i> {{localize "TLC.Feature.Kind.pro"}}</a>
+              <a class="item-create" data-type="feature" data-system-kind="minor"><i class="fas fa-plus"></i> {{localize "TLC.Vehicle.Con"}}</a>
+            </div>
+          {{/if}}
+        </div>
+
+        <div class="panel mods-panel">
+          <h3 class="panel-title">{{localize "TLC.Vehicle.Mods"}}
+            {{#if editable}}<a class="item-create title-control" data-type="feature" data-system-kind="mod"><i class="fas fa-plus"></i></a>{{/if}}
+          </h3>
+          {{> "systems/tlc/templates/actor/parts/feature-list.hbs" features=features.mod kind="mod"}}
+          <p class="panel-note">{{localize "TLC.Vehicle.ModsNote"}}</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab travel" data-group="primary" data-tab="travel">
+      <div class="road-grid">
+        <div class="panel region-panel">
+          <h3 class="panel-title">{{localize "TLC.Region.Title"}}</h3>
+          <div class="config-grid">
+            <label>{{localize "TLC.Region.Name"}}</label><input type="text" name="system.region.name" value="{{system.region.name}}" />
+            <label>{{localize "TLC.Region.NoiseIncrease"}}</label><input type="number" name="system.region.noiseIncrease" value="{{system.region.noiseIncrease}}" min="0" />
+            <label>{{localize "TLC.Region.WayOut"}}</label><input type="text" name="system.region.wayOut" value="{{system.region.wayOut}}" />
+            <label>{{localize "TLC.Region.WayOutDone"}}</label><input type="checkbox" name="system.region.wayOutDone" {{checked system.region.wayOutDone}} />
+          </div>
+          {{#if system.region.wayOutDone}}<p class="panel-note">{{localize "TLC.Region.ExtraDetours"}}</p>{{/if}}
+        </div>
+
+        <div class="panel noise-panel">
+          <h3 class="panel-title">{{localize "TLC.Noise.Title"}}</h3>
+          {{tlcTrack key="system.noise.value" value=system.noise.value max=system.noise.max cls="noise-track"}}
+          <p class="toll"><b>{{localize "TLC.Noise.Tolls"}}:</b> {{tollText}}</p>
+        </div>
+
+        <div class="panel travel-panel">
+          <h3 class="panel-title">{{localize "TLC.Travel.Phase"}}
+            <span class="title-note">{{localize "TLC.Travel.Left" left=system.travel.left max=system.travel.max}}</span>
+          </h3>
+          <div class="travel-buttons">
+            {{#each travelActions}}
+              <button type="button" class="travel-action" data-action="{{this.key}}" data-tooltip="{{this.hint}}" {{#unless @root.editable}}disabled{{/unless}}>{{this.label}}</button>
+            {{/each}}
+          </div>
+          <p class="panel-note">{{localize "TLC.Travel.PassengerDice" n=passengerDiceLeft}}</p>
+          {{#if editable}}
+            <div class="panel-buttons">
+              <a class="travel-extra"><i class="fas fa-plus"></i> {{localize "TLC.Travel.Extra"}}</a>
+              <a class="travel-reset"><i class="fas fa-rotate-left"></i> {{localize "TLC.Travel.Reset"}}</a>
+            </div>
+          {{/if}}
+        </div>
+
+        <div class="panel upkeep-panel">
+          <h3 class="panel-title">{{localize "TLC.Upkeep.Title"}}</h3>
+          <ol class="upkeep-steps">
+            <li>{{localize "TLC.Upkeep.Step1"}}</li>
+            <li>{{localize "TLC.Upkeep.Step2"}}</li>
+            <li>{{localize "TLC.Upkeep.Step3" n=system.supplyNeed}}</li>
+            <li>{{localize "TLC.Upkeep.Step4"}}</li>
+          </ol>
+          {{#if system.hunger}}<p class="warning">{{localize "TLC.Upkeep.HungerStreak" n=system.hunger}}</p>{{/if}}
+          {{#if editable}}<button type="button" class="run-upkeep"><i class="fas fa-gas-pump"></i> {{localize "TLC.Upkeep.Run"}}</button>{{/if}}
+        </div>
+
+        <div class="panel crew-reset-panel">
+          <h3 class="panel-title">{{localize "TLC.Reset.Crew"}}</h3>
+          <div class="reset-buttons">
+            <button type="button" class="crew-reset" data-scope="encounter" {{#unless editable}}disabled{{/unless}}>{{localize "TLC.Reset.encounter"}}</button>
+            <button type="button" class="crew-reset" data-scope="detour" {{#unless editable}}disabled{{/unless}}>{{localize "TLC.Reset.detour"}}</button>
+            <button type="button" class="crew-reset" data-scope="phase" {{#unless editable}}disabled{{/unless}}>{{localize "TLC.Reset.phase"}}</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab caravan" data-group="primary" data-tab="caravan">
+      <div class="panel caravan-panel">
+        <h3 class="panel-title">{{localize "TLC.Caravan.Title"}}</h3>
+        <div class="config-grid">
+          <label>{{localize "TLC.Caravan.Type.Title"}}</label>
+          <select name="system.caravan.type">
+            {{#each caravanTypes}}<option value="{{this.key}}" {{#if this.selected}}selected{{/if}}>{{this.label}}</option>{{/each}}
+          </select>
+          <label>{{localize "TLC.Caravan.Hook"}}</label>
+          <input type="text" name="system.caravan.hook" value="{{system.caravan.hook}}" />
+        </div>
+      </div>
+
+      <div class="panel crew-panel">
+        <h3 class="panel-title">{{localize "TLC.Caravan.Crew"}}</h3>
+        <ol class="crew-list">
+          {{#each crew}}
+            <li class="crew {{#if this.worsening}}worsening{{/if}}" data-crew-id="{{this.id}}">
+              <img src="{{this.img}}" />
+              <a class="actor-open" data-uuid="{{this.uuid}}">{{this.name}}</a>
+              {{#if this.missing}}<em class="hint">{{localize "TLC.Caravan.Missing"}}</em>{{else}}
+                <span class="crew-stat"><i class="fas fa-heart-crack"></i> {{this.harm}}</span>
+                <span class="crew-stat"><i class="fas fa-star"></i> {{this.heroism}}</span>
+                {{#if this.status}}<span class="status-badge">{{this.status}}</span>{{/if}}
+              {{/if}}
+              {{#if @root.editable}}<a class="crew-remove"><i class="fas fa-user-minus"></i></a>{{/if}}
+            </li>
+          {{else}}
+            <li class="empty hint">{{localize "TLC.Caravan.CrewEmpty"}}</li>
+          {{/each}}
+        </ol>
+      </div>
+
+      <div class="panel passengers-panel">
+        <h3 class="panel-title">{{localize "TLC.Vehicle.Passengers"}}
+          <span class="title-note">{{system.passengerCount}}</span>
+          {{#if editable}}<a class="array-add title-control" data-array="passengers" data-defaults='{"name":"","pro":"","con":"","notes":""}'><i class="fas fa-plus"></i></a>{{/if}}
+        </h3>
+        <div class="passenger-table">
+          <span class="th">{{localize "TLC.Traveler.Name"}}</span><span class="th">{{localize "TLC.Feature.Kind.pro"}}</span><span class="th">{{localize "TLC.Vehicle.Con"}}</span><span class="th">{{localize "TLC.Notes"}}</span><span></span>
+          {{#each passengers}}
+            <input type="text" name="system.passengers.{{this.index}}.name" value="{{this.name}}" />
+            <input type="text" name="system.passengers.{{this.index}}.pro" value="{{this.pro}}" />
+            <input type="text" name="system.passengers.{{this.index}}.con" value="{{this.con}}" />
+            <input type="text" name="system.passengers.{{this.index}}.notes" value="{{this.notes}}" />
+            <span data-array="passengers" data-index="{{this.index}}">{{#if @root.editable}}<a class="array-delete"><i class="fas fa-trash"></i></a>{{/if}}</span>
+          {{/each}}
+        </div>
+        <p class="panel-note">{{localize "TLC.Vehicle.PassengersNote"}}</p>
+      </div>
+
+      <div class="caravan-grid">
+        <div class="panel factions-panel">
+          <h3 class="panel-title">{{localize "TLC.Faction.Plural"}}
+            {{#if editable}}<a class="array-add title-control" data-array="factions" data-defaults='{"name":"","uuid":"","rapport":0,"tokens":0}'><i class="fas fa-plus"></i></a>{{/if}}
+          </h3>
+          <div class="faction-table">
+            <span class="th">{{localize "TLC.Traveler.Name"}}</span><span class="th">{{localize "TLC.Rapport.Title"}}</span><span class="th">{{localize "TLC.Faction.Tokens"}}*</span><span></span>
+            {{#each factions}}
+              <span class="faction-name">
+                {{#if this.uuid}}<a class="actor-open" data-uuid="{{this.uuid}}"><i class="fas fa-link"></i></a>{{/if}}
+                <input type="text" name="system.factions.{{this.index}}.name" value="{{this.name}}" />
+              </span>
+              <select name="system.factions.{{this.index}}.rapport" data-dtype="Number">
+                {{#each this.rapportOptions}}<option value="{{this.v}}" {{#if this.selected}}selected{{/if}}>{{this.label}}</option>{{/each}}
+              </select>
+              <span class="token-boxes" data-index="{{this.index}}">
+                <a class="faction-token pip box {{#iff this.tokens ">=" 1}}active{{/iff}}" data-box="0"></a>
+                <a class="faction-token pip box {{#iff this.tokens ">=" 2}}active{{/iff}}" data-box="1"></a>
+              </span>
+              <span data-array="factions" data-index="{{this.index}}">{{#if @root.editable}}<a class="array-delete"><i class="fas fa-trash"></i></a>{{/if}}</span>
+            {{/each}}
+          </div>
+          <div class="panel-note token-note">
+            <b>*{{localize "TLC.Faction.TokenSpend"}}</b>
+            <ul class="arrow-list">
+              <li>{{localize "TLC.Faction.Token.Cache"}}</li>
+              <li>{{localize "TLC.Faction.Token.Aid"}}</li>
+              <li>{{localize "TLC.Faction.Token.Expert"}}</li>
+              <li>{{localize "TLC.Faction.Token.Access"}}</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="panel notebook regions-panel">
+          <h3 class="hand-title">{{localize "TLC.Region.Visited"}}
+            {{#if editable}}<a class="array-add title-control" data-array="regions" data-defaults='{"name":"","done":true}'><i class="fas fa-plus"></i></a>{{/if}}
+          </h3>
+          <ol class="region-list">
+            {{#each regions}}
+              <li data-array="regions" data-index="{{this.index}}">
+                <input type="checkbox" name="system.regions.{{this.index}}.done" {{checked this.done}} />
+                <input type="text" class="hand-input" name="system.regions.{{this.index}}.name" value="{{this.name}}" />
+                {{#if @root.editable}}<a class="array-delete"><i class="fas fa-trash"></i></a>{{/if}}
+              </li>
+            {{/each}}
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab notes" data-group="primary" data-tab="notes">
+      <div class="panel notes-panel">
+        <h3 class="panel-title">{{localize "TLC.Notes"}}</h3>
+        {{editor enrichedDescription target="system.description" button=true engine="prosemirror" editable=editable collaborate=false}}
+      </div>
+    </div>
+  </section>
+</form>

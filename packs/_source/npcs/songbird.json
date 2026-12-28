@@ -1,0 +1,45 @@
+{
+  "_id": "xQxyKjqBwOHhTzkw",
+  "_key": "!actors!xQxyKjqBwOHhTzkw",
+  "name": "Songbird",
+  "type": "npc",
+  "img": "systems/tlc/ui/actors/character.svg",
+  "system": {
+    "faction": "",
+    "tier": 1,
+    "health": {
+      "value": 0,
+      "max": 2
+    },
+    "armor": 0,
+    "inventorySize": 0,
+    "abilities": "Accidental Machine Activation\nMournful Song\nSoothing Song",
+    "kind": "creature",
+    "description": "<p>A crow-sized luminous reptile whose songs can share memories and wake Harmonic machinery.</p>"
+  },
+  "items": [],
+  "effects": [],
+  "prototypeToken": {
+    "name": "Songbird",
+    "actorLink": false,
+    "texture": {
+      "src": "systems/tlc/ui/actors/character-token.svg"
+    },
+    "disposition": -1,
+    "displayName": 30
+  },
+  "folder": null,
+  "sort": 1800,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "_id": "QBO2tacl0hsjenpT",
+  "_key": "!items!QBO2tacl0hsjenpT",
+  "name": "Utility backpack",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "uncommon",
+    "size": 0,
+    "uses": {
+      "spent": 0,
+      "max": 0
+    },
+    "refill": "unlimited",
+    "tags": "",
+    "traits": "+2 Inventory capacity, Limit 1 per traveler",
+    "harm": 0,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 2,
+    "armorActive": false,
+    "description": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 6600,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "_id": "6WBY4jABOrLsmqIM",
+  "_key": "!items!6WBY4jABOrLsmqIM",
+  "name": "Sniper rifle",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "rare",
+    "size": 3,
+    "uses": {
+      "spent": 0,
+      "max": 4
+    },
+    "refill": "normal",
+    "tags": "Firearm, Military*",
+    "traits": "Far, Harm 3, not at Close range",
+    "harm": 3,
+    "armor": 0,
+    "heal": 0,
+    "targets": 0,
+    "capacity": 0,
+    "armorActive": false,
+    "description": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 7000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "_id": "C1oiHqfJd4XFRKhW",
+  "_key": "!items!C1oiHqfJd4XFRKhW",
+  "name": "Sledgehammer",
+  "type": "gear",
+  "img": "systems/tlc/ui/gear/backpack.webp",
+  "system": {
+    "category": "imprint",
+    "size": 3,
+    "uses": {
+      "spent": 0,
+      "max": 4
+    },
+    "refill": "expended",
+    "tags": "Melee",
+    "traits": "Awkward, Close, Harm 2, Targets 2",
+    "harm": 2,
+    "armor": 0,
+    "heal": 0,
+    "targets": 2,
+    "capacity": 0,
+    "armorActive": false,
+    "description": "<p>Suggested starting item: Bruiser.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 2200,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "tlc",
+    "systemVersion": "0.1.0",
+    "coreVersion": "14.368",
+    "createdTime": 1765000000000,
+    "modifiedTime": 1765000000000,
+    "lastModifiedBy": "tlcbuild00000000"
+  }
+}
